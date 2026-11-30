@@ -1,7 +1,50 @@
 {
-  "generated": "2026-11-29T15:29:14.835246+00:00Z",
+  "generated": "2026-11-30T18:53:05.293746+00:00Z",
   "count": 211,
   "publications": [
+    {
+      "id": "2611.37783v1",
+      "title": "Hints for a QCD critical end-point from simulations on a finite lattice",
+      "summary": "A novel approach is introduced to lattice QCD to study the finite density phase structure. In particular, we calculate the constraint effective potential of the Polyakov loop based on the density-of-states formalism at finite baryo-chemical potential. The superior convergence of this resummed expansion opens unexplored regions of the phase diagram. It allows extrapolations through a transition. We simulate three low temperatures with the lattice spacing of $a=0.2$~fm and compute the NNLO potential. The behavior at $T=120$~MeV is consistent with a crossover, at 80~MeV we see signs typical for a first order transition. At $T=96$~MeV we see a flat potential as expected near a critical point.",
+      "authors": [
+        "Szabolcs Borsanyi",
+        "Zoltan Fodor",
+        "Jana N. Guenther",
+        "Piyush Kumar",
+        "Paolo Parotto",
+        "Attila Pasztor",
+        "David Pesznyak",
+        "Chik Him Wong"
+      ],
+      "pdf": "https://arxiv.org/pdf/2611.37783v1",
+      "link": "https://arxiv.org/abs/2611.37783v1",
+      "published": "2026-11-27T17:19:27Z",
+      "categories": [
+        "hep-lat",
+        "nucl-th"
+      ]
+    },
+    {
+      "id": "2611.35427v1",
+      "title": "Trivializing maps for the O(3) model in 2D",
+      "summary": "We construct trivializing maps for the two-dimensional nonlinear O(3) sigma model from gradient flow. Trivializing maps, proposed to accelerate lattice Monte Carlo simulations, are changes of variables that trivialize the path-integral measure. We compute the flow action perturbatively in the flow time through second order, organized by eigenfunctions of the Lie Laplacian, and derive adjoint-sensitivity equations for transformed-HMC forces and parameter gradients. Numerical experiments confirm the expected scaling of the flow-time truncations and show their limitations at large volumes and near criticality. In exact transformed HMC the map substantially reduces autocorrelation times in trajectory units at fixed trajectory length, but the cost of the transformed force and endpoint action prevents a wall-clock speedup in the present implementation. Nonperturbative tuning of the flow-action coefficients reduces the action mismatch by 12-28% for L >= 6 and extends the usable volume window at fixed xi/L by one step in L, but does not overcome the exponential decay of the reweighting effective sample size with volume within the perturbative operator basis. Surrogate effective actions, fitted by minimizing a Kullback-Leibler divergence or the variance of the action mismatch, extend this window modestly but fail as multi-timestepping force surrogates, because these scalar objectives impose no direct constraint on the force. The results provide a framework for trivializing flows in nonlinear sigma models and identify the bottlenecks to be addressed before applying this approach to lattice QCD.",
+      "authors": [
+        "Christopher Chamness",
+        "Daniel Kovner",
+        "Kostas Orginos"
+      ],
+      "pdf": "https://arxiv.org/pdf/2611.35427v1",
+      "link": "https://arxiv.org/abs/2611.35427v1",
+      "published": "2026-11-26T02:22:40Z",
+      "categories": [
+        "hep-lat"
+      ],
+      "inspire": {
+        "control_number": "3234447",
+        "inspire_url": "https://inspirehep.net/literature/3234447",
+        "citation_count": 0
+      }
+    },
     {
       "id": "2611.33280v1",
       "title": "Parton structure of mesonic states with tensor networks",
@@ -1810,7 +1853,7 @@
       "inspire": {
         "control_number": "3191798",
         "inspire_url": "https://inspirehep.net/literature/3191798",
-        "citation_count": 2
+        "citation_count": 1
       }
     },
     {
@@ -1878,8 +1921,8 @@
       }
     },
     {
-      "id": "2608.05752v1",
-      "title": "QCD Chiral Crossover Line from Lee-Yang Edge Singularities",
+      "id": "2608.05752v2",
+      "title": "QCD chiral crossover line from Lee-Yang edge singularities",
       "summary": "We propose a universality-based reconstruction of the QCD chiral crossover line from Lee-Yang edge singularities in the complex baryon chemical potential plane. The framework maps lattice-extracted complex Lee-Yang-zero estimates, treated as proxies for edge singularities, to the universal chiral Lee-Yang edge and thereby determines the $μ_B$ dependence of both the chiral critical line in the light-quark chiral limit and the pseudo-critical crossover line at physical quark masses. As an illustration, we apply the framework to Lee-Yang-zero estimates recently obtained by the Wuppertal-Budapest collaboration from high-statistics lattice QCD simulations. Without imposing the previously determined small-$μ_B$ expansion of the crossover line as input, the reconstructed curvature is consistent with existing continuum lattice-QCD results at small $μ_B$. The fitted chiral-limit transition temperature is also compatible with existing chiral-scaling analyses. These results demonstrate that lattice information on Lee-Yang singularities, combined with universal chiral scaling, provides a quantitatively consistent constraint on the QCD crossover line within the present temperature window and establishes a framework that can be systematically improved with future Lee-Yang-zero determinations.",
       "authors": [
         "Heng-Tong Ding",
@@ -1887,8 +1930,8 @@
         "Peter Petreczky",
         "Kai-Fan Ye"
       ],
-      "pdf": "https://arxiv.org/pdf/2608.05752v1",
-      "link": "https://arxiv.org/abs/2608.05752v1",
+      "pdf": "https://arxiv.org/pdf/2608.05752v2",
+      "link": "https://arxiv.org/abs/2608.05752v2",
       "published": "2026-08-06T08:37:17Z",
       "categories": [
         "hep-lat",
@@ -1899,7 +1942,17 @@
       "inspire": {
         "control_number": "3188145",
         "inspire_url": "https://inspirehep.net/literature/3188145",
-        "citation_count": 1
+        "doi": "10.1016/j.physletb.2026.141210",
+        "publication_info": [
+          {
+            "journal_title": "Phys.Lett.B",
+            "journal_volume": "884",
+            "artid": "141210",
+            "year": 2027
+          }
+        ],
+        "citation_count": 1,
+        "journal_ref": "Phys.Lett.B, 884, artid 141210, 2027"
       }
     },
     {
@@ -2261,9 +2314,9 @@
       }
     },
     {
-      "id": "2607.17294v3",
+      "id": "2607.17294v4",
       "title": "Scalar glueball-$s\\bar{s}$ mixing in one flavor lattice QCD",
-      "summary": "We investigate the mixing between the lowest-lying scalar glueball and the $s\\overline{s}$ meson in $N_f=1$ lattice quantum chromodynamics (QCD) utilizing an anisotropic $16^3 \\times 128$ lattice ensemble at a lattice spacing $a_s\\approx 0.148\\,\\rm{fm}$. By solving a generalized eigenvalue problem (GEVP) for the optimized glueball and $s\\overline{s}$ scalar operators in the $J^\\text{PC} = 0^{++}$ channel, the masses of the two lowest-lying eigenstates are determined to be $m_1 = 1.290(20)\\,\\mathrm{GeV}$ and $m_2 = 1.777(49)\\,\\mathrm{GeV}$. By extracting the couplings of these mass eigenstates to the glueball and $s\\bar{s}$ operators, we determine a substantial mixing angle $|θ| \\approx 40.7(2.7)^\\circ$ and a large mixing energy $x_s = 239(24)$ MeV. These results indicate a strong glueball-$s\\bar{s}$ mixing in the scalar sector, providing important non-perturbative inputs for understanding the nature of the experimental isoscalar scalar mesons. The continuum limit of the mixing energy and its quark mass dependence need to be investigated in the future.",
+      "summary": "We investigate the mixing between the lowest-lying scalar glueball and the $s\\overline{s}$ meson in $N_f=1$ lattice quantum chromodynamics (QCD) utilizing an anisotropic $16^3 \\times 128$ lattice ensemble at a lattice spacing $a_s\\approx 0.148\\,\\mathrm{fm}$. By solving a generalized eigenvalue problem (GEVP) for the optimized glueball and $s\\overline{s}$ scalar operators in the $J^\\mathrm{PC} = 0^{++}$ channel, the masses of the two lowest-lying eigenstates are determined to be $m_1 = 1.296(20)\\,\\mathrm{GeV}$ and $m_2 = 1.768(48)\\,\\mathrm{GeV}$. By extracting the couplings of these mass eigenstates to the glueball and $s\\bar{s}$ operators, we determine a substantial mixing angle $|θ| = 40.5(2.2)^\\circ$. Within a phenomenological two-state mixing model, we obtain a model-dependent mixing energy $|x_s| = 231(14)$ MeV. The quoted uncertainties combine statistical errors and those from the analysis procedure variation. These results indicate a strong glueball-$s\\bar{s}$ mixing in the scalar sector, providing important non-perturbative inputs for understanding the nature of the experimental isoscalar scalar mesons. The continuum limit of the mixing energy and its quark mass dependence need to be investigated in the future.",
       "authors": [
         "Long-Cheng Gui",
         "Wei Sun",
@@ -2272,8 +2325,8 @@
         "Geng Li",
         "Zhaofeng Liu"
       ],
-      "pdf": "https://arxiv.org/pdf/2607.17294v3",
-      "link": "https://arxiv.org/abs/2607.17294v3",
+      "pdf": "https://arxiv.org/pdf/2607.17294v4",
+      "link": "https://arxiv.org/abs/2607.17294v4",
       "published": "2026-07-19T15:25:05Z",
       "categories": [
         "hep-lat",
@@ -4719,43 +4772,8 @@
             "journal_issue": "4"
           }
         ],
-        "citation_count": 4,
+        "citation_count": 5,
         "journal_ref": "Phys.Rev.A, 114, artid 042462, 2026"
-      }
-    },
-    {
-      "id": "2603.10255v1",
-      "title": "Topological structure of the entanglement radius of Yang-Mills flux tubes",
-      "summary": "We expand on recent work arXiv:2601.17199 demonstrating the existence of a novel entanglement radius $ξ_0$ characterizing flux tube entanglement entropy (FTE$^2$) in (2+1)D Yang-Mills theory. This physical scale corresponds to the intrinsic thickness of the flux tube that must be fully severed by an entangling region for color degrees of freedom in the flux tube to contribute non-zero FTE$^2$. We consider here geometries of the entanglement region $V$ on the lattice where the length of the region cross-cutting the flux tube is of the same magnitude as $ξ_0$. Our results further the conclusions of arXiv:2601.17199 by adding detailed new information on the topological structure of the entanglement radius of color flux tubes.",
-      "authors": [
-        "Rocco Amorosso",
-        "Sergey Syritsyn",
-        "Raju Venugopalan"
-      ],
-      "pdf": "https://arxiv.org/pdf/2603.10255v1",
-      "link": "https://arxiv.org/abs/2603.10255v1",
-      "published": "2026-03-10T22:17:24Z",
-      "categories": [
-        "hep-lat",
-        "hep-th",
-        "nucl-th"
-      ],
-      "inspire": {
-        "control_number": "3128414",
-        "inspire_url": "https://inspirehep.net/literature/3128414",
-        "doi": "10.22323/1.518.0184",
-        "publication_info": [
-          {
-            "journal_title": "PoS",
-            "journal_volume": "LATTICE2025",
-            "page_start": "184",
-            "artid": "184",
-            "year": 2026
-          },
-          {}
-        ],
-        "citation_count": 3,
-        "journal_ref": "PoS, LATTICE2025, artid 184, p. 184, 2026"
       }
     },
     {
@@ -5684,30 +5702,6 @@
         "control_number": "3112889",
         "inspire_url": "https://inspirehep.net/literature/3112889",
         "citation_count": 0
-      }
-    },
-    {
-      "id": "2601.17199v1",
-      "title": "Entanglement Enabled Tomography of Flux Tubes in (2+1)D Yang-Mills Theory",
-      "summary": "We investigate the entangling properties of the color flux tube between a static quark-antiquark pair in pure gauge Yang-Mills theory. In earlier works, we defined a gauge-invariant flux tube entanglement entropy (FTE$^2$), the excess entanglement entropy of a region of gluon fields that can be attributed to the color flux tube, and demonstrated that it is finite in the continuum limit. FTE$^2$ was shown to have two contributions, one from the vibrations of the QCD string, and the other from its internal (color) degrees of freedom. In this work, we further explore the internal color component in (2+1)D Yang-Mills theory for $SU(N_c)$ gauge groups, varying $2\\le N_c\\le5$. We identify a novel physical scale in the theory, the entanglement radius $ξ_0$. This radius characterizes the transverse extent of the flux tube that must be completely severed by an entangling region to capture the entanglement entropy of color degrees of freedom. The key feature underlying this phenomenon is its topological nature. This is revealed through systematic studies of multi-slab entangling regions in which FTE$^2$ changes sharply when boundaries of the slabs completely cross-cut the flux tube. We find that $ξ_0$ increases approximately linearly with $N_c$ and is independent of both Rényi replica number and the inter-quark separation length. We also study FTE$^2$ as a function of the entangling region's transverse displacement from the static quark pair and observe behavior consistent with a previously identified intrinsic width $λ$ of the flux tube, with an extracted value in agreement with the inverse mass of the lightest glueball for the gauge groups studied.",
-      "authors": [
-        "Rocco Amorosso",
-        "Sergey Syritsyn",
-        "Raju Venugopalan"
-      ],
-      "pdf": "https://arxiv.org/pdf/2601.17199v1",
-      "link": "https://arxiv.org/abs/2601.17199v1",
-      "published": "2026-01-23T22:08:30Z",
-      "categories": [
-        "hep-th",
-        "hep-lat",
-        "hep-ph",
-        "nucl-th"
-      ],
-      "inspire": {
-        "control_number": "3111342",
-        "inspire_url": "https://inspirehep.net/literature/3111342",
-        "citation_count": 1
       }
     },
     {
