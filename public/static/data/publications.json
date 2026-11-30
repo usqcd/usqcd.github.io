@@ -1,7 +1,50 @@
 {
-  "generated": "2026-11-29T15:29:14.897936+00:00Z",
+  "generated": "2026-11-30T18:53:05.337272+00:00Z",
   "count": 211,
   "publications": [
+    {
+      "id": "2611.37783v1",
+      "title": "Hints for a QCD critical end-point from simulations on a finite lattice",
+      "summary": "A novel approach is introduced to lattice QCD to study the finite density phase structure. In particular, we calculate the constraint effective potential of the Polyakov loop based on the density-of-states formalism at finite baryo-chemical potential. The superior convergence of this resummed expansion opens unexplored regions of the phase diagram. It allows extrapolations through a transition. We simulate three low temperatures with the lattice spacing of $a=0.2$~fm and compute the NNLO potential. The behavior at $T=120$~MeV is consistent with a crossover, at 80~MeV we see signs typical for a first order transition. At $T=96$~MeV we see a flat potential as expected near a critical point.",
+      "authors": [
+        "Szabolcs Borsanyi",
+        "Zoltan Fodor",
+        "Jana N. Guenther",
+        "Piyush Kumar",
+        "Paolo Parotto",
+        "Attila Pasztor",
+        "David Pesznyak",
+        "Chik Him Wong"
+      ],
+      "pdf": "https://arxiv.org/pdf/2611.37783v1",
+      "link": "https://arxiv.org/abs/2611.37783v1",
+      "published": "2026-11-27T17:19:27Z",
+      "categories": [
+        "hep-lat",
+        "nucl-th"
+      ]
+    },
+    {
+      "id": "2611.35427v1",
+      "title": "Trivializing maps for the O(3) model in 2D",
+      "summary": "We construct trivializing maps for the two-dimensional nonlinear O(3) sigma model from gradient flow. Trivializing maps, proposed to accelerate lattice Monte Carlo simulations, are changes of variables that trivialize the path-integral measure. We compute the flow action perturbatively in the flow time through second order, organized by eigenfunctions of the Lie Laplacian, and derive adjoint-sensitivity equations for transformed-HMC forces and parameter gradients. Numerical experiments confirm the expected scaling of the flow-time truncations and show their limitations at large volumes and near criticality. In exact transformed HMC the map substantially reduces autocorrelation times in trajectory units at fixed trajectory length, but the cost of the transformed force and endpoint action prevents a wall-clock speedup in the present implementation. Nonperturbative tuning of the flow-action coefficients reduces the action mismatch by 12-28% for L >= 6 and extends the usable volume window at fixed xi/L by one step in L, but does not overcome the exponential decay of the reweighting effective sample size with volume within the perturbative operator basis. Surrogate effective actions, fitted by minimizing a Kullback-Leibler divergence or the variance of the action mismatch, extend this window modestly but fail as multi-timestepping force surrogates, because these scalar objectives impose no direct constraint on the force. The results provide a framework for trivializing flows in nonlinear sigma models and identify the bottlenecks to be addressed before applying this approach to lattice QCD.",
+      "authors": [
+        "Christopher Chamness",
+        "Daniel Kovner",
+        "Kostas Orginos"
+      ],
+      "pdf": "https://arxiv.org/pdf/2611.35427v1",
+      "link": "https://arxiv.org/abs/2611.35427v1",
+      "published": "2026-11-26T02:22:40Z",
+      "categories": [
+        "hep-lat"
+      ],
+      "inspire": {
+        "control_number": "3234447",
+        "inspire_url": "https://inspirehep.net/literature/3234447",
+        "citation_count": 0
+      }
+    },
     {
       "id": "2611.33280v1",
       "title": "Parton structure of mesonic states with tensor networks",
@@ -81,58 +124,6 @@
       "inspire": {
         "control_number": "3231847",
         "inspire_url": "https://inspirehep.net/literature/3231847",
-        "citation_count": 0
-      }
-    },
-    {
-      "id": "2611.27586v1",
-      "title": "From Resonance Properties to High-Energy Behavior: The $R$ Ratio from Lattice QCD",
-      "summary": "We investigate resonance properties and inclusive spectral behavior through Bayesian reconstruction of the $R$-ratio from Euclidean lattice correlators near the physical pion mass. Without additional Gaussian smearing, the reconstructed spectrum already captures the smooth high-energy behavior observed in experiment. Direct integration of the $ρ$ peak determines $f_ρ$ with approximately $1\\%$ statistical precision and close agreement with the experimental reference, providing access to resonance properties without resolving individual finite-volume levels. With a common Gaussian width of $σ=0.6$~GeV, the lattice and experimental $R$-ratios show good overall agreement over $0.25$--$2.50$~GeV. Comparisons among ensembles with spatial extents up to approximately $10$~fm demonstrate that finite-volume effects can be controlled across these complementary observables. These results demonstrate a unified framework for studying resonance and inclusive physics from lattice QCD, with potential applications to other hadronic channels, inclusive decay rates, and hadronic tensors.",
-      "authors": [
-        "Nan Wang",
-        "Long-cheng Gui",
-        "Jun Hua",
-        "Jian Liang",
-        "Keh-Fei Liu",
-        "Jun Shi",
-        "Gen Wang"
-      ],
-      "pdf": "https://arxiv.org/pdf/2611.27586v1",
-      "link": "https://arxiv.org/abs/2611.27586v1",
-      "published": "2026-11-20T13:17:06Z",
-      "categories": [
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3231848",
-        "inspire_url": "https://inspirehep.net/literature/3231848",
-        "citation_count": 0
-      }
-    },
-    {
-      "id": "2611.26854v1",
-      "title": "Optimized solver algorithms for computing $\\mathrm{Tr}(A^{-1})$",
-      "summary": "Estimating the trace of the inverse of a large quark matrix is a longstanding problem in lattice QCD. The standard approach is Hutchinson's method, which uses random noise vectors to estimate the trace to a desired statistical tolerance. Each noise vector $b$ requires solving a system of linear equations $Ax = b$. In this work, we introduce a new class of Krylov solvers for this task, called Twin methods. Twin methods generate the Krylov polynomial once then reuse it on all other right-hand sides. This reduces the number of basic linear algebra operations in the algorithm and therefore lowers the trace computation time. We apply the Twin approach to BiCG and BiCGStab and test them on lattice QCD matrices of varying size and in a range of computing contexts. We also present a more economical estimation of $\\mathrm{Tr}(A^{-1})$ which implements a polynomial approximation of $A^{-1}$ and a singular value deflation. In this scheme, the solvers are applied to only a few noise vectors, and the remainder are treated by the polynomial and the deflation. In our tests, the polynomial approximation combined with the deflation yield a 17-fold speedup in the time required to compute the trace over standard Hutchinson's method.",
-      "authors": [
-        "Benjamin Luke",
-        "Sudip Shiwakoti",
-        "Shayan Nadeem",
-        "Ronald Morgan",
-        "Walter Wilcox"
-      ],
-      "pdf": "https://arxiv.org/pdf/2611.26854v1",
-      "link": "https://arxiv.org/abs/2611.26854v1",
-      "published": "2026-11-19T22:17:09Z",
-      "categories": [
-        "hep-lat",
-        "math.NA"
-      ],
-      "inspire": {
-        "control_number": "3231657",
-        "inspire_url": "https://inspirehep.net/literature/3231657",
-        "publication_info": [
-          {}
-        ],
         "citation_count": 0
       }
     }
