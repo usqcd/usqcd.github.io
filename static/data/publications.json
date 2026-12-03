@@ -1,5 +1,125 @@
 {
-  "generated": "2026-12-02T01:43:28.458316+00:00Z",
-  "count": 0,
-  "publications": []
+  "generated": "2026-12-03T06:45:40.022949+00:00Z",
+  "count": 213,
+  "publications": [
+    {
+      "id": "2612.04059v1",
+      "title": "Lattice QCD Determination of Isovector Nucleon Unpolarized TMDPDF and Its EIC Lepton-Jet Signatures",
+      "summary": "We present a systematic lattice-QCD determination of the isovector unpolarized quark and antiquark TMDPDFs of the nucleon. Using five $N_f=2+1$ ensembles, including a physical-pion-mass ensemble, with three lattice spacings and nucleon momenta up to $3.0~{\\rm GeV}$, we perform a joint extrapolation to the continuum, physical-pion-mass, and infinite-momentum limits. The resulting quark TMDPDF provides first-principles constraints up to $b_\\perp\\simeq1~{\\rm fm}$, where substantial differences remain among phenomenological extractions. We identify the proton--neutron difference in laboratory-frame winner-take-all lepton--jet production at the future Electron--Ion Collider (EIC) as a particularly clean and sensitive channel for testing these differences. We predict both the absolute angular spectrum and the normalized distribution using the lattice-determined TMDPDFs and those from phenomenological extractions as nonperturbative inputs. The resulting predictions exhibit distinguishable differences that can be tested by future EIC measurements. These observables probe complementary aspects of the isovector transverse structure, providing a direct experimental test of competing TMDPDF determinations and an important benchmark for first-principles QCD calculations.",
+      "authors": [
+        "Jin-Xin Tan",
+        "Zhi-Chao Gong",
+        "Jun Hua",
+        "Xiangdong Ji",
+        "Zheyuan Peng",
+        "Andreas Schäfer",
+        "Han-Zhang Wang",
+        "Wei Wang",
+        "Jun Zeng",
+        "Jian-Hui Zhang",
+        "Jia-Lu Zhang",
+        "Qi-An Zhang"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.04059v1",
+      "link": "https://arxiv.org/abs/2612.04059v1",
+      "published": "2026-12-02T15:58:30Z",
+      "categories": [
+        "hep-lat"
+      ]
+    },
+    {
+      "id": "2612.03935v1",
+      "title": "QCD equation of state and search for a critical endpoint at T=108 MeV",
+      "summary": "We calculate net baryon number susceptibilities through fourth order in $(2+1)$-flavor lattice QCD at $T\\simeq108$ MeV using HISQ ensembles with physical quark masses and a fixed lattice spacing $a \\approx 0.18$ fm. The simulations cover 24 values of the imaginary baryon chemical potential in the range $0\\leq\\operatorname{Im}(μ_B/T)\\leqπ$. We analyze the data using ansätze motivated by the hadron resonance gas and multi-point Padé approximants. Within the two-term hadronic parametrization, the fitted coefficient of the second fugacity term is consistent with zero. The Padé pole structures resemble those obtained from analytic hadron resonance gas mock data and do not provide an unambiguous signal of a critical endpoint within the sensitivity of the present analysis. Analytic continuation of the fitted hadronic ansätze yields estimates for the pressure difference, net baryon number density, and baryon number susceptibility at real chemical potentials up to $μ_B\\simeq800$ MeV, with uncertainties increasing substantially at large chemical potential.",
+      "authors": [
+        "D. A. Clarke",
+        "H. -T. Ding",
+        "J. -B. Gu",
+        "S. -T. Li",
+        "Swagato Mukherjee",
+        "P. Petreczky",
+        "C. Schmidt",
+        "H. -T. Shu",
+        "K. -F. Ye"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.03935v1",
+      "link": "https://arxiv.org/abs/2612.03935v1",
+      "published": "2026-12-02T14:41:22Z",
+      "categories": [
+        "hep-lat",
+        "nucl-th"
+      ]
+    },
+    {
+      "id": "2612.02695v1",
+      "title": "$O(R^2)$ Contributions to Euclidean Correlation Functions in Quantum Gravity",
+      "summary": "We calculate Euclidean correlation functions through partial NNLO in the low energy effective theory of gravity, focusing on insertions of $O(R^2)$ operators. We show that all such operator insertions in our correlation functions vanish at this order in pure gravity, but they do not all vanish when one or more minimally coupled scalar fields is added to the theory. We discuss how lattice gravity calculations, when combined with our results, might be used to determine the coefficient of the $\\sqrt{-g}R^2$ operator in the low energy effective theory.",
+      "authors": [
+        "Jack Laiho",
+        "Kenny Ratliff"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.02695v1",
+      "link": "https://arxiv.org/abs/2612.02695v1",
+      "published": "2026-12-01T20:04:58Z",
+      "categories": [
+        "hep-th",
+        "hep-lat"
+      ]
+    },
+    {
+      "id": "2612.01827v1",
+      "title": "A Variational Approach to Quantum Field Theory",
+      "summary": "In strongly coupled field theories, perturbation theory cannot be employed to study the low-energy spectrum. Thus, non-perturbative techniques are required. We employ the variational method, a rigorous, non-perturbative approach which provides variational upper bounds on the energy eigenstates of the theory. An essential step in the variational method is the choice of trial wave function. In this work, we study the viability of employing a neural network as our variational ansatz. As a first step towards phenomenologically interesting strongly coupled theories like quantum chromodynamics, we study scalar field theories with quartic couplings.",
+      "authors": [
+        "Martí Rovira",
+        "Vincenzo Greco",
+        "Robert Perry",
+        "Assumpta Parreño"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.01827v1",
+      "link": "https://arxiv.org/abs/2612.01827v1",
+      "published": "2026-12-01T13:53:27Z",
+      "categories": [
+        "hep-th",
+        "hep-lat",
+        "nucl-th"
+      ],
+      "inspire": {
+        "control_number": "3236481",
+        "inspire_url": "https://inspirehep.net/literature/3236481",
+        "citation_count": 0
+      }
+    },
+    {
+      "id": "2612.00467v1",
+      "title": "Higher partial waves and the tensor force in two-nucleon scattering at a heavy SU(3) flavor-symmetric point",
+      "summary": "We present a lattice QCD determination of the isosinglet two-nucleon partial waves beyond the $S$ wave at an SU(3) flavor-symmetric point with $m_π= m_K \\approx 714$ MeV. Working with the Lüscher quantization condition for coupled partial waves across several non-zero total momenta, we separate the measured levels into the two isosinglet parity sectors, the even-parity spin-triplet sector (${}^3S_1$-${}^3D_1$, ${}^3D_2$, ${}^3D_3$) and the odd-parity spin-singlet sector (${}^1P_1$, ${}^1F_3$), and fit each with a family of $K$-matrix parametrizations. The $J=1$ mixing angle in the Blatt-Biedenharn convention is determined to be $ε_1 = h p^{*2}/m_N^2$ with $h = 7.6(1.8)$. The ${}^3S_1$ channel is attractive but does not bind, with a virtual state at $E^* - 2m_N = -7.5^{+1.6}_{-2.2}$ MeV, corresponding to a scattering length $a({}^3S_1) = -1.35^{+0.15}_{-0.17}$ fm. The $D$ waves are weak, below $10^\\circ$ over the fitted range. In the odd-parity sector ${}^1P_1$ is repulsive, reaching $δ\\approx -66^\\circ$ at the top of the fitted range, while the ${}^1F_3$ wave is consistent with zero, with $|δ({}^1F_3)| < 3.1^\\circ$ at the top of the fitted range.",
+      "authors": [
+        "John Meneghini",
+        "Joseph Moscoso",
+        "John Bulava",
+        "M. A. Clark",
+        "Andrew Hanlon",
+        "Ben Hörz",
+        "Malcolm Lazarow",
+        "Colin Morningstar",
+        "Amy Nicholson",
+        "Fernando Romero-López",
+        "Pavlos Vranas",
+        "André Walker-Loud"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.00467v1",
+      "link": "https://arxiv.org/abs/2612.00467v1",
+      "published": "2026-11-30T22:25:55Z",
+      "categories": [
+        "hep-lat",
+        "nucl-th"
+      ],
+      "inspire": {
+        "control_number": "3236254",
+        "inspire_url": "https://inspirehep.net/literature/3236254",
+        "citation_count": 0
+      }
+    }
+  ]
 }
