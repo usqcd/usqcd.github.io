@@ -1,7 +1,75 @@
 {
-  "generated": "2026-12-03T06:45:39.983804+00:00Z",
-  "count": 213,
+  "generated": "2026-12-04T14:40:20.452404+00:00Z",
+  "count": 221,
   "publications": [
+    {
+      "id": "2612.06247v1",
+      "title": "H-dibaryon bound state from QCD with $m_π/M_N = 1/2$",
+      "summary": "A determination of the H-dibaryon binding energy and associated scattering phase shifts in quantum chromodynamics (QCD) is presented in the limit of exact SU(3) flavor symmetry at a quark mass corresponding to $m_π/M_N=1/2$. Lattice QCD calculations on 11 ensembles of gauge-field configurations spanning a factor of two in lattice spacing and a factor of three in spatial extent are used to constrain near-threshold continuum-limit scattering amplitudes. Discretization effects are included in the analysis of finite-volume quantization conditions through corrections to scattering parameters as well as through additive corrections to finite-volume energies, which can also straightforwardly incorporate quark-mass mistuning and other nuisance effects. Spectral bounds computed from Lanczos spectroscopy methods provide rigorous constraints on the finite-volume energies under the assumption that no more than one bound state is present. No assumptions about the size of excited-state effects or interpolating-operator overlaps are required. The Lüscher method is used to extract S-wave and D-wave scattering phase shifts and the H-dibaryon is identified as a bound-state pole in the baryon-baryon scattering amplitude at this set of quark masses.",
+      "authors": [
+        "William Detmold",
+        "Yang Fu",
+        "Anthony V. Grebe",
+        "Daniel C. Hackett",
+        "Jakob Hoffmann",
+        "Marc Illa",
+        "Robert J. Perry",
+        "Phiala E. Shanahan",
+        "Michael L. Wagman"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.06247v1",
+      "link": "https://arxiv.org/abs/2612.06247v1",
+      "published": "2026-12-03T18:41:57Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph",
+        "nucl-th"
+      ],
+      "inspire": {
+        "control_number": "3237572",
+        "inspire_url": "https://inspirehep.net/literature/3237572",
+        "citation_count": 0
+      }
+    },
+    {
+      "id": "2612.06189v1",
+      "title": "Roadmap for proving the Yang--Mills gap with the Tensor Renormalization Group",
+      "summary": "We show that the Tensor Renormalization Group (TRG) approach to lattice gauge theory provides a conceptual framework that physicists and mathematicians can use to attempt to prove rigorously the existence (or absence) of an energy gap in the infinite volume and continuum limit of specific lattice models. We outline a roadmap, starting with basic aspects: convergence of sums over representations, regularity and analyticity in couplings and sources, existence of a transfer matrix acting on a Hilbert space, and limits where the gap is obvious. Showing that the gap is maintained at arbitrarily small coupling and infinite volume, and that a continuum limit can be reached, is a more difficult task which involves renormalization---a task that the TRG is designed to handle. The fact that the TRG has an exact coarse graining and that it controllably connects the standard path integral with the Hamiltonian approach suggests that numerical experiments can be made with truncated forms of the transfer matrix to guide more rigorous work regarding the low energy eigenstates. The TRG allows the calculation of the partition function at complex $β$. We explain that the presence of a gap could be established by showing that the zeros of the partition function do not pinch the real axis when the volume becomes infinite. As a first practical step, we suggest numerical tests for the 2D O(3) model using the TRG to follow the gap from low $β$ into the crossover region and possibly larger $β$. In this process, we can locate Fisher zeros and test that their behavior at large $L$ follows the asymptotic-freedom scaling: a spacing $\\ln(2)/2π$ in the real part of the zero when $L$ is doubled and convergence towards a constant nonzero imaginary part.",
+      "authors": [
+        "Yannick Meurice"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.06189v1",
+      "link": "https://arxiv.org/abs/2612.06189v1",
+      "published": "2026-12-03T18:11:31Z",
+      "categories": [
+        "hep-lat",
+        "hep-th"
+      ],
+      "inspire": {
+        "control_number": "3237566",
+        "inspire_url": "https://inspirehep.net/literature/3237566",
+        "citation_count": 0
+      }
+    },
+    {
+      "id": "2612.04614v1",
+      "title": "Experiences with optimization - based methods for extracting properties of Minkowski spectral functions from Euclidean lattice data",
+      "summary": "A recent literature by Lawrence; Abbott, Fields, Jay, Oare, and Saccardi; and Mutzel and Tilloy describes techniques for extracting properties of Minkowski spectral functions from Euclidean lattice data, using the lens of optimization problems. I describe what I see from a simple application of the method to ideal and real lattice data sets. The method can produce very tight bounds on energy-weighted spectral functions, bounds which often become exact as the fluctuations in the data sets fall to zero.",
+      "authors": [
+        "Thomas DeGrand"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.04614v1",
+      "link": "https://arxiv.org/abs/2612.04614v1",
+      "published": "2026-12-02T20:44:32Z",
+      "categories": [
+        "hep-lat"
+      ],
+      "inspire": {
+        "control_number": "3237386",
+        "inspire_url": "https://inspirehep.net/literature/3237386",
+        "citation_count": 0
+      }
+    },
     {
       "id": "2612.04059v1",
       "title": "Lattice QCD Determination of Isovector Nucleon Unpolarized TMDPDF and Its EIC Lepton-Jet Signatures",
@@ -25,7 +93,12 @@
       "published": "2026-12-02T15:58:30Z",
       "categories": [
         "hep-lat"
-      ]
+      ],
+      "inspire": {
+        "control_number": "3237074",
+        "inspire_url": "https://inspirehep.net/literature/3237074",
+        "citation_count": 0
+      }
     },
     {
       "id": "2612.03935v1",
@@ -48,7 +121,12 @@
       "categories": [
         "hep-lat",
         "nucl-th"
-      ]
+      ],
+      "inspire": {
+        "control_number": "3237037",
+        "inspire_url": "https://inspirehep.net/literature/3237037",
+        "citation_count": 0
+      }
     },
     {
       "id": "2612.02695v1",
@@ -64,7 +142,12 @@
       "categories": [
         "hep-th",
         "hep-lat"
-      ]
+      ],
+      "inspire": {
+        "control_number": "3236784",
+        "inspire_url": "https://inspirehep.net/literature/3236784",
+        "citation_count": 0
+      }
     },
     {
       "id": "2612.01827v1",
@@ -145,7 +228,7 @@
       "inspire": {
         "control_number": "3235386",
         "inspire_url": "https://inspirehep.net/literature/3235386",
-        "citation_count": 0
+        "citation_count": 1
       }
     },
     {
@@ -224,7 +307,7 @@
       "inspire": {
         "control_number": "3233493",
         "inspire_url": "https://inspirehep.net/literature/3233493",
-        "citation_count": 0
+        "citation_count": 1
       }
     },
     {
@@ -762,7 +845,7 @@
         "publication_info": [
           {}
         ],
-        "citation_count": 0
+        "citation_count": 1
       }
     },
     {
@@ -938,7 +1021,7 @@
             "year": 2027
           }
         ],
-        "citation_count": 1,
+        "citation_count": 2,
         "journal_ref": "Prog.Part.Nucl.Phys., 152, artid 104274, 2027"
       }
     },
@@ -1325,7 +1408,7 @@
       "inspire": {
         "control_number": "3208418",
         "inspire_url": "https://inspirehep.net/literature/3208418",
-        "citation_count": 2
+        "citation_count": 3
       }
     },
     {
@@ -1352,6 +1435,32 @@
         "control_number": "3208480",
         "inspire_url": "https://inspirehep.net/literature/3208480",
         "citation_count": 2
+      }
+    },
+    {
+      "id": "2609.28634v2",
+      "title": "Non-stabilizerness and entanglement in $(2+1)$-dimensional SU(2) lattice gauge theory using tensor networks",
+      "summary": "We study non-stabilizerness (magic) in the ground state of $(2+1)$-dimensional $\\mathrm{SU}(2)$ Hamiltonian lattice gauge theory with matter, formulated in the dressed-site basis in the hardcore-gluon truncation and restricted to the zero baryon-number sector. Using matrix product states, we compute three facets of magic: the second-order stabilizer Rényi entropy (SRE) $M_2$, its non-local component $M_2^{\\rm NL}$, estimated by the SRE $M_2(\\tildeψ)$ of the computational-basis Schmidt representative $\\tildeψ$, and a lower bound in terms of the anti-flatness $F$ of the entanglement spectrum. We also prove a stronger form of the sandwich relation: $-\\log_2(1-4F)\\le M_2^{\\rm NL}\\le M_2$; the lower bound rests on a stronger inequality that we obtain for arbitrary Schmidt bases and rank, with an optimal constant. Combined with recent results, this yields the unconditional bracket $\\max\\{-\\log_2(1-4F),\\,M_2(\\tildeψ)-4\\}\\le M_2^{\\rm NL}\\le M_2(\\tildeψ)$. We emphasize a structural distinction that makes the non-local quantities the physically preferred diagnostics: whereas the full SRE depends on the (non-unique) encoding of the gauge-invariant local Hilbert space into qubits, the non-local magic, its estimate $M_2(\\tildeψ)$, and the anti-flatness are invariant under site-local re-encodings and are therefore intrinsic to the state and bipartition. By varying the gauge coupling for two values of the fermion mass on lattices up to $8\\times 8$ ($\\sim 288$ qubits) with bond dimension up to $128$, we find that the non-local magic, as estimated by $M_2(\\tildeψ)$, furnishes a sharper and more bond-dimension-friendly probe of the gauge-matter delocalization crossover compared to the full SRE or the gauge-invariant entanglement entropy, retaining a clear signal at bond dimensions well below those needed to converge the ground state itself.",
+      "authors": [
+        "Raghav G. Jha",
+        "Jaber I. Taher",
+        "Muhammad Asaduzzaman",
+        "Goksu C. Toga",
+        "Bojko N. Bakalov",
+        "Alexander F. Kemper"
+      ],
+      "pdf": "https://arxiv.org/pdf/2609.28634v2",
+      "link": "https://arxiv.org/abs/2609.28634v2",
+      "published": "2026-09-23T18:00:03Z",
+      "categories": [
+        "quant-ph",
+        "hep-lat",
+        "hep-th"
+      ],
+      "inspire": {
+        "control_number": "3207145",
+        "inspire_url": "https://inspirehep.net/literature/3207145",
+        "citation_count": 8
       }
     },
     {
@@ -1814,7 +1923,7 @@
       "inspire": {
         "control_number": "3194679",
         "inspire_url": "https://inspirehep.net/literature/3194679",
-        "citation_count": 4
+        "citation_count": 5
       }
     },
     {
@@ -1955,6 +2064,28 @@
       }
     },
     {
+      "id": "2608.11144v1",
+      "title": "QCD Vacuum in an Inhomogeneous Magnetic Field",
+      "summary": "The effect of an inhomogeneous magnetic field on the QCD vacuum is addressed using the framework of chiral perturbation theory. The magnetic field is chosen to be localized along one spatial direction, with a profile for which the underlying quantum mechanical problem is exactly solvable. Particular attention is paid to regularization and renormalization using dimensional regularization. While the non-vanishing gradient of the magnetic field requires additional operators in chiral perturbation theory, their effect occurs at next-to-next-to-leading order in the chiral expansion. Consequently, the magnetic field dependence of equilibrium vacuum observables can be determined at next-to-leading order without undetermined parameters. We compute the zero-temperature free energy and chiral condensate for the inhomogeneous background, both as integrated quantities as well as spatially resolved local observables. Comparison with locally constant approximations enables a direct probe of the spatial response and nonlocal structure of the magnetized QCD vacuum. We additionally derive the induced vacuum current associated with the inhomogeneity of the magnetic field.",
+      "authors": [
+        "Prabal Adhikari",
+        "Brian C. Tiburzi"
+      ],
+      "pdf": "https://arxiv.org/pdf/2608.11144v1",
+      "link": "https://arxiv.org/abs/2608.11144v1",
+      "published": "2026-08-11T17:03:58Z",
+      "categories": [
+        "hep-ph",
+        "hep-lat",
+        "nucl-th"
+      ],
+      "inspire": {
+        "control_number": "3190078",
+        "inspire_url": "https://inspirehep.net/literature/3190078",
+        "citation_count": 0
+      }
+    },
+    {
       "id": "2608.10457v2",
       "title": "Vacuum polarization in QED with an electromagnetic background from the lattice",
       "summary": "We propose a framework to determine the vacuum polarization functions in QED in the presence of an electromagnetic background field in the spacelike region on the lattice. This method consists in reweighting lattice Monte Carlo data generated without the background with the fermion determinant ratio evaluated in the continuous spacetime using worldline formalism. This proposal can be further extended to other applications in lattice gauge theory, such as QCD in finite chemical potential.",
@@ -2027,7 +2158,7 @@
             "year": 2027
           }
         ],
-        "citation_count": 1,
+        "citation_count": 2,
         "journal_ref": "Phys.Lett.B, 884, artid 141210, 2027"
       }
     },
@@ -2891,7 +3022,7 @@
             "journal_issue": "16"
           }
         ],
-        "citation_count": 1,
+        "citation_count": 2,
         "journal_ref": "Phys.Rev.Lett., 137, artid 161901, 2026"
       }
     },
@@ -3023,7 +3154,24 @@
       "inspire": {
         "control_number": "3168689",
         "inspire_url": "https://inspirehep.net/literature/3168689",
-        "citation_count": 9
+        "doi": "10.1103/kbxl-ppgc",
+        "publication_info": [
+          {
+            "journal_title": "Phys.Rev.Lett.",
+            "journal_volume": "137",
+            "artid": "231904",
+            "year": 2026,
+            "journal_issue": "23"
+          },
+          {
+            "journal_title": "Phys.Rev.Lett.",
+            "journal_volume": "137",
+            "artid": "231904",
+            "year": 2026
+          }
+        ],
+        "citation_count": 9,
+        "journal_ref": "Phys.Rev.Lett., 137, artid 231904, 2026"
       }
     },
     {
@@ -3078,7 +3226,7 @@
       "inspire": {
         "control_number": "3168353",
         "inspire_url": "https://inspirehep.net/literature/3168353",
-        "citation_count": 0
+        "citation_count": 1
       }
     },
     {
@@ -3106,6 +3254,31 @@
         "control_number": "3168328",
         "inspire_url": "https://inspirehep.net/literature/3168328",
         "citation_count": 1
+      }
+    },
+    {
+      "id": "2606.09971v1",
+      "title": "Magic and entanglement in 1+1-dimensional SU(2) lattice gauge theory",
+      "summary": "Entanglement and non-stabilizerness (magic) quantify two distinct departures of quantum systems from classical description: the former measures non-local correlations, while the latter measures the deviation from stabilizer states that can be efficiently simulated classically. Understanding magic in physically relevant quantum field theories is essential for identifying where quantum advantage may be realized in the early fault-tolerant quantum computing era. We calculate the gauge-invariant entanglement entropy and stabilizer Rényi entropy of the ground state of the (1+1)-dimensional SU(2) lattice gauge theory formulated in a dressed-site basis that enforces Gauss's law exactly. Using tensor networks, we obtain results for system sizes up to $L=100$ (300 qubits). We find a crossover denoted by $g_{\\star}$ where the ground state passes from a more magic-rich regime into a regime with less magic; this is also tracked by the sharpest change of both the entanglement entropy and lattice particle density. Our large-scale study of non-stabilizerness and entanglement entropy in a non-Abelian lattice gauge theory with matter provides new insight into the interplay of magic and entanglement in gauge theories, both of which are relevant for classical and early fault-tolerant quantum simulations.",
+      "authors": [
+        "Raghav G. Jha",
+        "Goksu C. Toga",
+        "Jaber I. Taher",
+        "Bojko N. Bakalov",
+        "Alexander F. Kemper"
+      ],
+      "pdf": "https://arxiv.org/pdf/2606.09971v1",
+      "link": "https://arxiv.org/abs/2606.09971v1",
+      "published": "2026-06-08T18:00:00Z",
+      "categories": [
+        "quant-ph",
+        "hep-lat",
+        "hep-th"
+      ],
+      "inspire": {
+        "control_number": "3167073",
+        "inspire_url": "https://inspirehep.net/literature/3167073",
+        "citation_count": 16
       }
     },
     {
@@ -3154,7 +3327,7 @@
       "inspire": {
         "control_number": "3164198",
         "inspire_url": "https://inspirehep.net/literature/3164198",
-        "citation_count": 11
+        "citation_count": 12
       }
     },
     {
@@ -3205,7 +3378,17 @@
       "inspire": {
         "control_number": "3158986",
         "inspire_url": "https://inspirehep.net/literature/3158986",
-        "citation_count": 6
+        "doi": "10.1016/j.physletb.2026.141189",
+        "publication_info": [
+          {
+            "journal_title": "Phys.Lett.B",
+            "journal_volume": "884",
+            "artid": "141189",
+            "year": 2027
+          }
+        ],
+        "citation_count": 6,
+        "journal_ref": "Phys.Lett.B, 884, artid 141189, 2027"
       }
     },
     {
@@ -3240,7 +3423,7 @@
             "journal_issue": "7"
           }
         ],
-        "citation_count": 14,
+        "citation_count": 15,
         "journal_ref": "Phys.Rev.D, 114, artid 074510, 2026"
       }
     },
@@ -3656,7 +3839,7 @@
       "inspire": {
         "control_number": "3154615",
         "inspire_url": "https://inspirehep.net/literature/3154615",
-        "citation_count": 7
+        "citation_count": 8
       }
     },
     {
@@ -3715,7 +3898,7 @@
       "inspire": {
         "control_number": "3149743",
         "inspire_url": "https://inspirehep.net/literature/3149743",
-        "citation_count": 14
+        "citation_count": 15
       }
     },
     {
@@ -3922,6 +4105,39 @@
         ],
         "citation_count": 1,
         "journal_ref": "Phys.Rev.D, 114, artid 034513, 2026"
+      }
+    },
+    {
+      "id": "2604.10314v2",
+      "title": "Pion Weak Decay in a Magnetic Field",
+      "summary": "Pion decay width in a uniform magnetic background, constructed within chiral perturbation theory, is compared with lattice QCD for which results are available in the muon channel. While the results are consistent for large magnetic fields, the discrepancy observed for weak magnetic fields is largely due to differences in the pion decay constants.",
+      "authors": [
+        "Prabal Adhikari",
+        "Brian C. Tiburzi"
+      ],
+      "pdf": "https://arxiv.org/pdf/2604.10314v2",
+      "link": "https://arxiv.org/abs/2604.10314v2",
+      "published": "2026-04-11T18:35:15Z",
+      "categories": [
+        "hep-ph",
+        "hep-lat"
+      ],
+      "inspire": {
+        "control_number": "3144011",
+        "inspire_url": "https://inspirehep.net/literature/3144011",
+        "doi": "10.5506/APhysPolBSupp.19.4-A1",
+        "publication_info": [
+          {
+            "journal_title": "Acta Phys.Polon.Supp.",
+            "journal_volume": "19",
+            "page_start": "4",
+            "year": 2026,
+            "journal_issue": "4",
+            "page_end": "A1"
+          }
+        ],
+        "citation_count": 0,
+        "journal_ref": "Acta Phys.Polon.Supp., 19, p. 4, 2026"
       }
     },
     {
@@ -4580,6 +4796,31 @@
       }
     },
     {
+      "id": "2603.17971v2",
+      "title": "CaRBM: A Fixed-Depth Quantum Algorithm with Partial Correction for Thermal State Preparation",
+      "summary": "We introduce the CaRBM algorithm for fixed-depth thermal state preparation. Our algorithm is based on thermal state purification and uses the Restricted Boltzmann Machine (RBM) block-encoding scheme to implement the imaginary-time propagator $e^{-βH}$, which is implemented in the quantum circuit in a fixed-depth manner via Cartan decomposition. Our algorithm performs best at high temperatures, with the success probability of the block encoding decreasing as the temperature decreases. To increase the success probability, we have devised a correction scheme for the block-encoding that increases the temperature range our algorithm reliably probes. We demonstrate our algorithm by calculating the partition function zeros of the XXZ model and the phase diagram of the Gross-Neveu model, which is a model of strongly interacting relativistic fermions.",
+      "authors": [
+        "Omar Alsheikh",
+        "A. F. Kemper",
+        "Ermal Rrapaj",
+        "Evan J. Rule",
+        "Goksu C. Toga"
+      ],
+      "pdf": "https://arxiv.org/pdf/2603.17971v2",
+      "link": "https://arxiv.org/abs/2603.17971v2",
+      "published": "2026-03-18T17:38:05Z",
+      "categories": [
+        "quant-ph",
+        "cond-mat.stat-mech",
+        "hep-lat"
+      ],
+      "inspire": {
+        "control_number": "3130964",
+        "inspire_url": "https://inspirehep.net/literature/3130964",
+        "citation_count": 1
+      }
+    },
+    {
       "id": "2603.17900v1",
       "title": "$K π$ scattering as a step towards $B \\to K^* \\ell^+ \\ell^-$ from Lattice QCD",
       "summary": "Rare $b\\to s\\ell^+\\ell^-$ decays provide some of the most sensitive tests of the Standard Model and require precise and systematically improvable hadronic input from lattice QCD. For the phenomenologically important channel $B\\to K^*\\ell^+\\ell^-$ this entails a first-principles treatment of a resonant $Kπ$ final state together with controlled heavy-quark dynamics. We present the status of a new exploratory lattice calculation that combines a variational determination of finite-volume $Kπ$ states with the $1+J\\to2$ finite-volume formalism to access the relevant matrix elements. The computation is carried out on an RBC/UKQCD domain-wall fermion ensemble with $a^{-1} \\approx 2.7\\,\\mathrm{GeV}$ and employs a dual heavy-quark strategy, using both a relativistic heavy-quark action tuned to the physical $b$ mass and domain-wall heavy masses extrapolating from charm. All correlation functions are computed using (stochastic) distillation, providing a versatile setup that supports a broad range of heavy-to-light transitions into resonant final states. We show first two-point results for the $K^*\\leftrightarrow Kπ$ system and discuss the accessible kinematic region, which allows for a controlled study at high $q^2$. The outlook for extending the calculation to lower $q^2$ and for incorporating effects from charmonium resonances is outlined.",
@@ -5166,7 +5407,7 @@
           },
           {}
         ],
-        "citation_count": 3,
+        "citation_count": 4,
         "journal_ref": "PoS, LATTICE2025, artid 075, p. 075, 2026"
       }
     },
