@@ -1,7 +1,75 @@
 {
-  "generated": "2026-12-03T06:45:40.022949+00:00Z",
-  "count": 213,
+  "generated": "2026-12-04T14:40:20.499630+00:00Z",
+  "count": 221,
   "publications": [
+    {
+      "id": "2612.06247v1",
+      "title": "H-dibaryon bound state from QCD with $m_π/M_N = 1/2$",
+      "summary": "A determination of the H-dibaryon binding energy and associated scattering phase shifts in quantum chromodynamics (QCD) is presented in the limit of exact SU(3) flavor symmetry at a quark mass corresponding to $m_π/M_N=1/2$. Lattice QCD calculations on 11 ensembles of gauge-field configurations spanning a factor of two in lattice spacing and a factor of three in spatial extent are used to constrain near-threshold continuum-limit scattering amplitudes. Discretization effects are included in the analysis of finite-volume quantization conditions through corrections to scattering parameters as well as through additive corrections to finite-volume energies, which can also straightforwardly incorporate quark-mass mistuning and other nuisance effects. Spectral bounds computed from Lanczos spectroscopy methods provide rigorous constraints on the finite-volume energies under the assumption that no more than one bound state is present. No assumptions about the size of excited-state effects or interpolating-operator overlaps are required. The Lüscher method is used to extract S-wave and D-wave scattering phase shifts and the H-dibaryon is identified as a bound-state pole in the baryon-baryon scattering amplitude at this set of quark masses.",
+      "authors": [
+        "William Detmold",
+        "Yang Fu",
+        "Anthony V. Grebe",
+        "Daniel C. Hackett",
+        "Jakob Hoffmann",
+        "Marc Illa",
+        "Robert J. Perry",
+        "Phiala E. Shanahan",
+        "Michael L. Wagman"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.06247v1",
+      "link": "https://arxiv.org/abs/2612.06247v1",
+      "published": "2026-12-03T18:41:57Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph",
+        "nucl-th"
+      ],
+      "inspire": {
+        "control_number": "3237572",
+        "inspire_url": "https://inspirehep.net/literature/3237572",
+        "citation_count": 0
+      }
+    },
+    {
+      "id": "2612.06189v1",
+      "title": "Roadmap for proving the Yang--Mills gap with the Tensor Renormalization Group",
+      "summary": "We show that the Tensor Renormalization Group (TRG) approach to lattice gauge theory provides a conceptual framework that physicists and mathematicians can use to attempt to prove rigorously the existence (or absence) of an energy gap in the infinite volume and continuum limit of specific lattice models. We outline a roadmap, starting with basic aspects: convergence of sums over representations, regularity and analyticity in couplings and sources, existence of a transfer matrix acting on a Hilbert space, and limits where the gap is obvious. Showing that the gap is maintained at arbitrarily small coupling and infinite volume, and that a continuum limit can be reached, is a more difficult task which involves renormalization---a task that the TRG is designed to handle. The fact that the TRG has an exact coarse graining and that it controllably connects the standard path integral with the Hamiltonian approach suggests that numerical experiments can be made with truncated forms of the transfer matrix to guide more rigorous work regarding the low energy eigenstates. The TRG allows the calculation of the partition function at complex $β$. We explain that the presence of a gap could be established by showing that the zeros of the partition function do not pinch the real axis when the volume becomes infinite. As a first practical step, we suggest numerical tests for the 2D O(3) model using the TRG to follow the gap from low $β$ into the crossover region and possibly larger $β$. In this process, we can locate Fisher zeros and test that their behavior at large $L$ follows the asymptotic-freedom scaling: a spacing $\\ln(2)/2π$ in the real part of the zero when $L$ is doubled and convergence towards a constant nonzero imaginary part.",
+      "authors": [
+        "Yannick Meurice"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.06189v1",
+      "link": "https://arxiv.org/abs/2612.06189v1",
+      "published": "2026-12-03T18:11:31Z",
+      "categories": [
+        "hep-lat",
+        "hep-th"
+      ],
+      "inspire": {
+        "control_number": "3237566",
+        "inspire_url": "https://inspirehep.net/literature/3237566",
+        "citation_count": 0
+      }
+    },
+    {
+      "id": "2612.04614v1",
+      "title": "Experiences with optimization - based methods for extracting properties of Minkowski spectral functions from Euclidean lattice data",
+      "summary": "A recent literature by Lawrence; Abbott, Fields, Jay, Oare, and Saccardi; and Mutzel and Tilloy describes techniques for extracting properties of Minkowski spectral functions from Euclidean lattice data, using the lens of optimization problems. I describe what I see from a simple application of the method to ideal and real lattice data sets. The method can produce very tight bounds on energy-weighted spectral functions, bounds which often become exact as the fluctuations in the data sets fall to zero.",
+      "authors": [
+        "Thomas DeGrand"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.04614v1",
+      "link": "https://arxiv.org/abs/2612.04614v1",
+      "published": "2026-12-02T20:44:32Z",
+      "categories": [
+        "hep-lat"
+      ],
+      "inspire": {
+        "control_number": "3237386",
+        "inspire_url": "https://inspirehep.net/literature/3237386",
+        "citation_count": 0
+      }
+    },
     {
       "id": "2612.04059v1",
       "title": "Lattice QCD Determination of Isovector Nucleon Unpolarized TMDPDF and Its EIC Lepton-Jet Signatures",
@@ -25,7 +93,12 @@
       "published": "2026-12-02T15:58:30Z",
       "categories": [
         "hep-lat"
-      ]
+      ],
+      "inspire": {
+        "control_number": "3237074",
+        "inspire_url": "https://inspirehep.net/literature/3237074",
+        "citation_count": 0
+      }
     },
     {
       "id": "2612.03935v1",
@@ -48,76 +121,10 @@
       "categories": [
         "hep-lat",
         "nucl-th"
-      ]
-    },
-    {
-      "id": "2612.02695v1",
-      "title": "$O(R^2)$ Contributions to Euclidean Correlation Functions in Quantum Gravity",
-      "summary": "We calculate Euclidean correlation functions through partial NNLO in the low energy effective theory of gravity, focusing on insertions of $O(R^2)$ operators. We show that all such operator insertions in our correlation functions vanish at this order in pure gravity, but they do not all vanish when one or more minimally coupled scalar fields is added to the theory. We discuss how lattice gravity calculations, when combined with our results, might be used to determine the coefficient of the $\\sqrt{-g}R^2$ operator in the low energy effective theory.",
-      "authors": [
-        "Jack Laiho",
-        "Kenny Ratliff"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.02695v1",
-      "link": "https://arxiv.org/abs/2612.02695v1",
-      "published": "2026-12-01T20:04:58Z",
-      "categories": [
-        "hep-th",
-        "hep-lat"
-      ]
-    },
-    {
-      "id": "2612.01827v1",
-      "title": "A Variational Approach to Quantum Field Theory",
-      "summary": "In strongly coupled field theories, perturbation theory cannot be employed to study the low-energy spectrum. Thus, non-perturbative techniques are required. We employ the variational method, a rigorous, non-perturbative approach which provides variational upper bounds on the energy eigenstates of the theory. An essential step in the variational method is the choice of trial wave function. In this work, we study the viability of employing a neural network as our variational ansatz. As a first step towards phenomenologically interesting strongly coupled theories like quantum chromodynamics, we study scalar field theories with quartic couplings.",
-      "authors": [
-        "Martí Rovira",
-        "Vincenzo Greco",
-        "Robert Perry",
-        "Assumpta Parreño"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.01827v1",
-      "link": "https://arxiv.org/abs/2612.01827v1",
-      "published": "2026-12-01T13:53:27Z",
-      "categories": [
-        "hep-th",
-        "hep-lat",
-        "nucl-th"
       ],
       "inspire": {
-        "control_number": "3236481",
-        "inspire_url": "https://inspirehep.net/literature/3236481",
-        "citation_count": 0
-      }
-    },
-    {
-      "id": "2612.00467v1",
-      "title": "Higher partial waves and the tensor force in two-nucleon scattering at a heavy SU(3) flavor-symmetric point",
-      "summary": "We present a lattice QCD determination of the isosinglet two-nucleon partial waves beyond the $S$ wave at an SU(3) flavor-symmetric point with $m_π= m_K \\approx 714$ MeV. Working with the Lüscher quantization condition for coupled partial waves across several non-zero total momenta, we separate the measured levels into the two isosinglet parity sectors, the even-parity spin-triplet sector (${}^3S_1$-${}^3D_1$, ${}^3D_2$, ${}^3D_3$) and the odd-parity spin-singlet sector (${}^1P_1$, ${}^1F_3$), and fit each with a family of $K$-matrix parametrizations. The $J=1$ mixing angle in the Blatt-Biedenharn convention is determined to be $ε_1 = h p^{*2}/m_N^2$ with $h = 7.6(1.8)$. The ${}^3S_1$ channel is attractive but does not bind, with a virtual state at $E^* - 2m_N = -7.5^{+1.6}_{-2.2}$ MeV, corresponding to a scattering length $a({}^3S_1) = -1.35^{+0.15}_{-0.17}$ fm. The $D$ waves are weak, below $10^\\circ$ over the fitted range. In the odd-parity sector ${}^1P_1$ is repulsive, reaching $δ\\approx -66^\\circ$ at the top of the fitted range, while the ${}^1F_3$ wave is consistent with zero, with $|δ({}^1F_3)| < 3.1^\\circ$ at the top of the fitted range.",
-      "authors": [
-        "John Meneghini",
-        "Joseph Moscoso",
-        "John Bulava",
-        "M. A. Clark",
-        "Andrew Hanlon",
-        "Ben Hörz",
-        "Malcolm Lazarow",
-        "Colin Morningstar",
-        "Amy Nicholson",
-        "Fernando Romero-López",
-        "Pavlos Vranas",
-        "André Walker-Loud"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.00467v1",
-      "link": "https://arxiv.org/abs/2612.00467v1",
-      "published": "2026-11-30T22:25:55Z",
-      "categories": [
-        "hep-lat",
-        "nucl-th"
-      ],
-      "inspire": {
-        "control_number": "3236254",
-        "inspire_url": "https://inspirehep.net/literature/3236254",
+        "control_number": "3237037",
+        "inspire_url": "https://inspirehep.net/literature/3237037",
         "citation_count": 0
       }
     }
