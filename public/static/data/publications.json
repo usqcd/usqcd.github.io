@@ -1,7 +1,52 @@
 {
-  "generated": "2026-12-07T19:00:42.534670+00:00Z",
-  "count": 217,
+  "generated": "2026-12-08T18:03:01.120870+00:00Z",
+  "count": 223,
   "publications": [
+    {
+      "id": "2612.11254v1",
+      "title": "Unpolarized, Helicity, and Transversity TMDPDFs of Proton: Lattice QCD results with Chiral Fermions at Physical Quark Masses",
+      "summary": "We determine the proton isovector transverse-momentum-dependent parton distribution functions (TMDPDFs) in the unpolarized, helicity, and transversity channels from lattice QCD at physical quark masses. The nonperturbative Coulomb-gauge-fixed quasi-TMD beam functions are perturbatively matched to light-cone distributions using the nonperturbative Collins-Soper kernel, extracted from pion quasi-TMD wave functions, and the nonperturbative intrinsic soft function, obtained by combining those wave functions with a large-momentum pion form factor. All physical results are obtained using a unitary chiral-fermion setup for the same $2+1$-flavor physical-mass domain-wall fermion ensemble, reaching a transverse separation $b_T$ as large as 1.25 fm or $(160\\ {\\rm MeV})^{-1}$. For moderate values of longitudinal-momentum fraction $x$, all three TMDPDFs exhibit similar falloff in $b_T$, despite their different magnitudes. The soft-function-subtracted TMDPDFs show an exponential decay for large $b_T$. At small-$b_T$ behavior of the TMDPDF is constrained through perturbative matching to the corresponding collinear PDF, which is computed using the same lattice QCD setup. These allow us to obtain the transverse-momentum ($k_T$) dependence of TMDPDFs. The resulting TMDPDFs provide the first complete lattice QCD calculations of spin-dependent three-dimensional momentum structures of proton, where all the necessary nonperturbative ingredients are computed using the same unitary physical-mass setup.",
+      "authors": [
+        "Xiang Gao",
+        "Jinchen He",
+        "Swagato Mukherjee",
+        "Peter Petreczky",
+        "Yong Zhao"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.11254v1",
+      "link": "https://arxiv.org/abs/2612.11254v1",
+      "published": "2026-12-07T15:06:45Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph",
+        "nucl-th"
+      ]
+    },
+    {
+      "id": "2612.09134v1",
+      "title": "Collective energy transport in the Schwinger model from tensor networks",
+      "summary": "We investigate the real-time propagation of energy following localized perturbations of the vacuum in the massless one flavor Schwinger model using matrix product states. Combined with analytical predictions from bosonization, we study how microscopic current excitations build the collective stress response. At finite gauge coupling, the continuum extrapolated energy flux agrees with the contribution of two Schwinger bosons, with mass dependent dispersion producing increasing departures from the conformal prediction at larger propagation distances. As the coupling decreases, the response approaches the conformal stress kernel encoded by the Polyakov action, which admits a description through exchange of a collective scalar associated with the trace anomaly. We further probe the relation between current and stress excitations by applying two ordered current pulses and measuring the induced energy flux. The resulting mixed response depends on the momentum sharing between the pulses, with characteristic frequencies and relative amplitudes consistent with the bosonized prediction. These results provide a novel real-time test of the relation between current bosonization and collective energy transport in a gauge theory.",
+      "authors": [
+        "João Barata",
+        "Swagato Mukherjee",
+        "Andrey V. Sadofyev",
+        "Curtis Zhou"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.09134v1",
+      "link": "https://arxiv.org/abs/2612.09134v1",
+      "published": "2026-12-05T19:24:54Z",
+      "categories": [
+        "hep-ph",
+        "hep-lat",
+        "nucl-th",
+        "quant-ph"
+      ],
+      "inspire": {
+        "control_number": "3239130",
+        "inspire_url": "https://inspirehep.net/literature/3239130",
+        "citation_count": 0
+      }
+    },
     {
       "id": "2612.06247v1",
       "title": "H-dibaryon bound state from QCD with $m_π/M_N = 1/2$",
@@ -67,64 +112,6 @@
       "inspire": {
         "control_number": "3237386",
         "inspire_url": "https://inspirehep.net/literature/3237386",
-        "citation_count": 0
-      }
-    },
-    {
-      "id": "2612.04059v1",
-      "title": "Lattice QCD Determination of Isovector Nucleon Unpolarized TMDPDF and Its EIC Lepton-Jet Signatures",
-      "summary": "We present a systematic lattice-QCD determination of the isovector unpolarized quark and antiquark TMDPDFs of the nucleon. Using five $N_f=2+1$ ensembles, including a physical-pion-mass ensemble, with three lattice spacings and nucleon momenta up to $3.0~{\\rm GeV}$, we perform a joint extrapolation to the continuum, physical-pion-mass, and infinite-momentum limits. The resulting quark TMDPDF provides first-principles constraints up to $b_\\perp\\simeq1~{\\rm fm}$, where substantial differences remain among phenomenological extractions. We identify the proton--neutron difference in laboratory-frame winner-take-all lepton--jet production at the future Electron--Ion Collider (EIC) as a particularly clean and sensitive channel for testing these differences. We predict both the absolute angular spectrum and the normalized distribution using the lattice-determined TMDPDFs and those from phenomenological extractions as nonperturbative inputs. The resulting predictions exhibit distinguishable differences that can be tested by future EIC measurements. These observables probe complementary aspects of the isovector transverse structure, providing a direct experimental test of competing TMDPDF determinations and an important benchmark for first-principles QCD calculations.",
-      "authors": [
-        "Jin-Xin Tan",
-        "Zhi-Chao Gong",
-        "Jun Hua",
-        "Xiangdong Ji",
-        "Zheyuan Peng",
-        "Andreas Schäfer",
-        "Han-Zhang Wang",
-        "Wei Wang",
-        "Jun Zeng",
-        "Jian-Hui Zhang",
-        "Jia-Lu Zhang",
-        "Qi-An Zhang"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.04059v1",
-      "link": "https://arxiv.org/abs/2612.04059v1",
-      "published": "2026-12-02T15:58:30Z",
-      "categories": [
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3237074",
-        "inspire_url": "https://inspirehep.net/literature/3237074",
-        "citation_count": 0
-      }
-    },
-    {
-      "id": "2612.03935v1",
-      "title": "QCD equation of state and search for a critical endpoint at T=108 MeV",
-      "summary": "We calculate net baryon number susceptibilities through fourth order in $(2+1)$-flavor lattice QCD at $T\\simeq108$ MeV using HISQ ensembles with physical quark masses and a fixed lattice spacing $a \\approx 0.18$ fm. The simulations cover 24 values of the imaginary baryon chemical potential in the range $0\\leq\\operatorname{Im}(μ_B/T)\\leqπ$. We analyze the data using ansätze motivated by the hadron resonance gas and multi-point Padé approximants. Within the two-term hadronic parametrization, the fitted coefficient of the second fugacity term is consistent with zero. The Padé pole structures resemble those obtained from analytic hadron resonance gas mock data and do not provide an unambiguous signal of a critical endpoint within the sensitivity of the present analysis. Analytic continuation of the fitted hadronic ansätze yields estimates for the pressure difference, net baryon number density, and baryon number susceptibility at real chemical potentials up to $μ_B\\simeq800$ MeV, with uncertainties increasing substantially at large chemical potential.",
-      "authors": [
-        "D. A. Clarke",
-        "H. -T. Ding",
-        "J. -B. Gu",
-        "S. -T. Li",
-        "Swagato Mukherjee",
-        "P. Petreczky",
-        "C. Schmidt",
-        "H. -T. Shu",
-        "K. -F. Ye"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.03935v1",
-      "link": "https://arxiv.org/abs/2612.03935v1",
-      "published": "2026-12-02T14:41:22Z",
-      "categories": [
-        "hep-lat",
-        "nucl-th"
-      ],
-      "inspire": {
-        "control_number": "3237037",
-        "inspire_url": "https://inspirehep.net/literature/3237037",
         "citation_count": 0
       }
     }
