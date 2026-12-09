@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T18:03:01.120870+00:00Z",
+  "generated": "2026-12-09T20:20:43.612317+00:00Z",
   "count": 223,
   "publications": [
     {
@@ -20,7 +20,12 @@
         "hep-lat",
         "hep-ph",
         "nucl-th"
-      ]
+      ],
+      "inspire": {
+        "control_number": "3239605",
+        "inspire_url": "https://inspirehep.net/literature/3239605",
+        "citation_count": 0
+      }
     },
     {
       "id": "2612.09134v1",
