@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T18:03:01.055388+00:00Z",
+  "generated": "2026-12-09T20:20:43.544775+00:00Z",
   "count": 223,
   "publications": [
     {
@@ -20,7 +20,12 @@
         "hep-lat",
         "hep-ph",
         "nucl-th"
-      ]
+      ],
+      "inspire": {
+        "control_number": "3239605",
+        "inspire_url": "https://inspirehep.net/literature/3239605",
+        "citation_count": 0
+      }
     },
     {
       "id": "2612.09134v1",
@@ -323,7 +328,7 @@
       "inspire": {
         "control_number": "3233807",
         "inspire_url": "https://inspirehep.net/literature/3233807",
-        "citation_count": 0
+        "citation_count": 1
       }
     },
     {
@@ -352,7 +357,7 @@
       "inspire": {
         "control_number": "3233493",
         "inspire_url": "https://inspirehep.net/literature/3233493",
-        "citation_count": 1
+        "citation_count": 2
       }
     },
     {
@@ -650,7 +655,7 @@
       "inspire": {
         "control_number": "3226653",
         "inspire_url": "https://inspirehep.net/literature/3226653",
-        "citation_count": 0
+        "citation_count": 1
       }
     },
     {
@@ -797,7 +802,7 @@
       "inspire": {
         "control_number": "3221770",
         "inspire_url": "https://inspirehep.net/literature/3221770",
-        "citation_count": 2
+        "citation_count": 3
       }
     },
     {
@@ -1632,7 +1637,7 @@
       "inspire": {
         "control_number": "3202510",
         "inspire_url": "https://inspirehep.net/literature/3202510",
-        "citation_count": 2
+        "citation_count": 3
       }
     },
     {
@@ -1945,7 +1950,7 @@
       "inspire": {
         "control_number": "3195314",
         "inspire_url": "https://inspirehep.net/literature/3195314",
-        "citation_count": 1
+        "citation_count": 2
       }
     },
     {
@@ -2309,7 +2314,7 @@
       "inspire": {
         "control_number": "3185267",
         "inspire_url": "https://inspirehep.net/literature/3185267",
-        "citation_count": 6
+        "citation_count": 7
       }
     },
     {
@@ -2597,7 +2602,7 @@
             "year": 2026
           }
         ],
-        "citation_count": 1,
+        "citation_count": 2,
         "journal_ref": "Phys.Lett.B, 883, artid 141144, 2026"
       }
     },
@@ -2659,7 +2664,18 @@
       "inspire": {
         "control_number": "3180567",
         "inspire_url": "https://inspirehep.net/literature/3180567",
-        "citation_count": 3
+        "doi": "10.1103/y942-mxtx",
+        "publication_info": [
+          {
+            "journal_title": "Phys.Rev.Lett.",
+            "journal_volume": "137",
+            "artid": "241905",
+            "year": 2026,
+            "journal_issue": "24"
+          }
+        ],
+        "citation_count": 3,
+        "journal_ref": "Phys.Rev.Lett., 137, artid 241905, 2026"
       }
     },
     {
@@ -3884,7 +3900,7 @@
       "inspire": {
         "control_number": "3154615",
         "inspire_url": "https://inspirehep.net/literature/3154615",
-        "citation_count": 8
+        "citation_count": 7
       }
     },
     {
@@ -3943,7 +3959,7 @@
       "inspire": {
         "control_number": "3149743",
         "inspire_url": "https://inspirehep.net/literature/3149743",
-        "citation_count": 15
+        "citation_count": 14
       }
     },
     {
@@ -4259,7 +4275,7 @@
             "year": 2026
           }
         ],
-        "citation_count": 7,
+        "citation_count": 8,
         "journal_ref": "Annals Phys., 495, artid 170730, 2026"
       }
     },
@@ -4461,7 +4477,7 @@
             "journal_issue": "9"
           }
         ],
-        "citation_count": 13,
+        "citation_count": 14,
         "journal_ref": "Phys.Rev.D, 114, artid 094503, p. 9, 2026"
       }
     },
@@ -4500,7 +4516,7 @@
             "journal_issue": "19"
           }
         ],
-        "citation_count": 14,
+        "citation_count": 15,
         "journal_ref": "Phys.Rev.Lett., 137, artid 191905, p. 19, 2026"
       }
     },
@@ -4550,7 +4566,7 @@
       "inspire": {
         "control_number": "3136536",
         "inspire_url": "https://inspirehep.net/literature/3136536",
-        "citation_count": 22
+        "citation_count": 23
       }
     },
     {
@@ -4614,7 +4630,7 @@
           },
           {}
         ],
-        "citation_count": 3,
+        "citation_count": 4,
         "journal_ref": "PoS, LATTICE2025, artid 098, p. 098, 2026"
       }
     },
@@ -4836,7 +4852,7 @@
             "journal_issue": "11"
           }
         ],
-        "citation_count": 5,
+        "citation_count": 6,
         "journal_ref": "Phys.Rev.D, 113, artid 114521, 2026"
       }
     },
