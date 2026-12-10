@@ -1,7 +1,31 @@
 {
-  "generated": "2026-12-09T20:20:43.544775+00:00Z",
-  "count": 223,
+  "generated": "2026-12-10T22:20:21.723599+00:00Z",
+  "count": 219,
   "publications": [
+    {
+      "id": "2612.14556v1",
+      "title": "Pseudoscalar Systems below 2.6 GeV from Lattice QCD with $N_f=1$ Strange Quarks",
+      "summary": "The spectrum of pseudoscalar systems below 2.6 GeV is investigated in lattice QCD with one flavor of dynamical strange quarks. We introduce interpolating operators resembling $s\\bar{s}$ mesons, glueballs, and the two- or three-meson systems permitted in the pseudoscalar channel, from which the energy eigenstates and their operator couplings are derived. A state $X$ of a mass about 2.6 GeV couples almost exclusively to the pseudoscalar gluonic operator, but couples little to $s\\bar{s}$ and multi-meson operators. In this sense, the state $X$ is dominated by the lowest pseudoscalar glueball and has little $s\\bar{s}$ component. If $X(2370)$ observed by BESIII corresponds to the $X$ state, its isolated appearance and its decay properties can be understood. Its much larger production rate than that of the pure pseudoscalar glueball is attributed to the glueball-charmonium mixing. This work serves as a proof-of-concept study and the systematic uncertainties need to be under control by more sophisticated lattice setups.",
+      "authors": [
+        "Qingyang Liu",
+        "Ying Chen",
+        "Long-Cheng Gui",
+        "Ming Gong",
+        "Wei Sun"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.14556v1",
+      "link": "https://arxiv.org/abs/2612.14556v1",
+      "published": "2026-12-09T08:28:07Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph"
+      ],
+      "inspire": {
+        "control_number": "3240492",
+        "inspire_url": "https://inspirehep.net/literature/3240492",
+        "citation_count": 0
+      }
+    },
     {
       "id": "2612.11254v1",
       "title": "Unpolarized, Helicity, and Transversity TMDPDFs of Proton: Lattice QCD results with Chiral Fermions at Physical Quark Masses",
@@ -385,31 +409,6 @@
       }
     },
     {
-      "id": "2611.27586v1",
-      "title": "From Resonance Properties to High-Energy Behavior: The $R$ Ratio from Lattice QCD",
-      "summary": "We investigate resonance properties and inclusive spectral behavior through Bayesian reconstruction of the $R$-ratio from Euclidean lattice correlators near the physical pion mass. Without additional Gaussian smearing, the reconstructed spectrum already captures the smooth high-energy behavior observed in experiment. Direct integration of the $ρ$ peak determines $f_ρ$ with approximately $1\\%$ statistical precision and close agreement with the experimental reference, providing access to resonance properties without resolving individual finite-volume levels. With a common Gaussian width of $σ=0.6$~GeV, the lattice and experimental $R$-ratios show good overall agreement over $0.25$--$2.50$~GeV. Comparisons among ensembles with spatial extents up to approximately $10$~fm demonstrate that finite-volume effects can be controlled across these complementary observables. These results demonstrate a unified framework for studying resonance and inclusive physics from lattice QCD, with potential applications to other hadronic channels, inclusive decay rates, and hadronic tensors.",
-      "authors": [
-        "Nan Wang",
-        "Long-cheng Gui",
-        "Jun Hua",
-        "Jian Liang",
-        "Keh-Fei Liu",
-        "Jun Shi",
-        "Gen Wang"
-      ],
-      "pdf": "https://arxiv.org/pdf/2611.27586v1",
-      "link": "https://arxiv.org/abs/2611.27586v1",
-      "published": "2026-11-20T13:17:06Z",
-      "categories": [
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3231848",
-        "inspire_url": "https://inspirehep.net/literature/3231848",
-        "citation_count": 0
-      }
-    },
-    {
       "id": "2611.26854v1",
       "title": "Optimized solver algorithms for computing $\\mathrm{Tr}(A^{-1})$",
       "summary": "Estimating the trace of the inverse of a large quark matrix is a longstanding problem in lattice QCD. The standard approach is Hutchinson's method, which uses random noise vectors to estimate the trace to a desired statistical tolerance. Each noise vector $b$ requires solving a system of linear equations $Ax = b$. In this work, we introduce a new class of Krylov solvers for this task, called Twin methods. Twin methods generate the Krylov polynomial once then reuse it on all other right-hand sides. This reduces the number of basic linear algebra operations in the algorithm and therefore lowers the trace computation time. We apply the Twin approach to BiCG and BiCGStab and test them on lattice QCD matrices of varying size and in a range of computing contexts. We also present a more economical estimation of $\\mathrm{Tr}(A^{-1})$ which implements a polynomial approximation of $A^{-1}$ and a singular value deflation. In this scheme, the solvers are applied to only a few noise vectors, and the remainder are treated by the polynomial and the deflation. In our tests, the polynomial approximation combined with the deflation yield a 17-fold speedup in the time required to compute the trace over standard Hutchinson's method.",
@@ -655,7 +654,7 @@
       "inspire": {
         "control_number": "3226653",
         "inspire_url": "https://inspirehep.net/literature/3226653",
-        "citation_count": 1
+        "citation_count": 2
       }
     },
     {
@@ -1186,33 +1185,6 @@
       }
     },
     {
-      "id": "2610.11071v1",
-      "title": "Analog quantum simulation of $φ^4$ field theory with a superconducting transmission line",
-      "summary": "Understanding the dynamics of interacting quantum fields remains a fundamental challenge. We propose a superconducting transmission line for analog quantum simulation of $(1+1)$-dimensional $φ^4$ field theory. The transmission line comprises fluxonium-like circuit elements whose continuous and unbounded phase variables encode a scalar field without Hilbert-space truncation. Their anharmonic potentials provide strong interactions. Tuning the circuit parameters provides access to two distinct regimes. In the first, the transmission line emulates $φ^4$ field theory with a single-well potential. We confirm this correspondence through lattice Monte Carlo calculations of the low-energy spectra of both the circuit and lattice $φ^4$ theory. This regime enables scattering experiments between counter-propagating particle wave packets. The second parameter set yields a double-well potential that emulates $φ^4$ theory in the symmetry-broken phase and hosts degenerate vacua. Interfaces between the two vacua form topological kinks, and the transmission line can simulate kink-antikink collisions. We present state preparation and measurement protocols for both collision experiments, enabling spatially resolved, real-time studies of particle and soliton scattering in an interacting quantum field theory.",
-      "authors": [
-        "Ilan T. Rosen",
-        "Neill C. Warrington",
-        "Max Hays",
-        "Christopher McNally",
-        "Joshua Lin",
-        "Stephen Sorokanich",
-        "Julian Bender"
-      ],
-      "pdf": "https://arxiv.org/pdf/2610.11071v1",
-      "link": "https://arxiv.org/abs/2610.11071v1",
-      "published": "2026-10-08T01:30:42Z",
-      "categories": [
-        "quant-ph",
-        "cond-mat.mes-hall",
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3212867",
-        "inspire_url": "https://inspirehep.net/literature/3212867",
-        "citation_count": 0
-      }
-    },
-    {
       "id": "2610.10350v1",
       "title": "Finite-size scaling analysis of three dimensional Z(2) and O(2) spin models with non-vanishing symmetry breaking parameter",
       "summary": "We present results from a detailed finite-size scaling analysis of the $3$-$d$, $Z(2)$ and $O(2)$ spin models in an external field $H$. Using high statistics Monte Carlo data, we obtain the leading finite-size scaling correction to the infinite volume scaling functions. We show that these corrections are proportional to $\\widetilde{z}_L^2=1/(H L^{3/(1+1/δ))})^{2}$. This provides the parametric form for finite-size corrections to bulk thermodynamic observables as well as the pseudo-critical temperatures determined at non-vanishing $H$. In particular, it allows to eliminate systematic errors in the analysis of the chiral phase transition temperature in (2+1)-flavor QCD, that arose from the previously not well-controlled ansatz for infinite volume extrapolations. We also establish the validity range of this leading order correction and point out that there are significant differences between the $3$-$d$, $O(2)$ and $Z(2)$ universality classes.",
@@ -1591,7 +1563,7 @@
       "inspire": {
         "control_number": "3204867",
         "inspire_url": "https://inspirehep.net/literature/3204867",
-        "citation_count": 8
+        "citation_count": 9
       }
     },
     {
@@ -1638,31 +1610,6 @@
         "control_number": "3202510",
         "inspire_url": "https://inspirehep.net/literature/3202510",
         "citation_count": 3
-      }
-    },
-    {
-      "id": "2609.10486v1",
-      "title": "Faster Quantum Monte Carlo Simulation by Random Compilation",
-      "summary": "Quantum Monte Carlo (QMC) algorithms are among the most powerful classical methods for simulating quantum systems, yet their accuracy is often limited by the systematic errors in the approximations used, such as Trotterization. Here we introduce randomly compiled quantum Monte Carlo (RC-QMC) as a general framework that suppresses these systematic errors by averaging over a family of approximations rather than relying on a single fixed one. This strategy is grounded in the concept of randomized compiling from quantum computing, which suppresses errors by sampling over quantum gates, at essentially no additional computational cost. Consequently, our framework achieves a computational advantage over standard QMC methods when estimating a target state to a desired level of accuracy. We illustrate this advantage on two key Monte Carlo algorithms: (1) path integral quantum Monte Carlo for estimating thermal states, and (2) the quantum trajectories method for simulating open system dynamics. In aggregate, these results represent a cross-fertilization of quantum and classical algorithms, are readily generalizable to other QMC methods, and suggest wider applications in classical simulation.",
-      "authors": [
-        "John M. Martyn",
-        "Joshua Lin",
-        "Neill C. Warrington",
-        "Isaac L. Chuang",
-        "Andrew J. Daley"
-      ],
-      "pdf": "https://arxiv.org/pdf/2609.10486v1",
-      "link": "https://arxiv.org/abs/2609.10486v1",
-      "published": "2026-09-09T17:25:26Z",
-      "categories": [
-        "quant-ph",
-        "cond-mat.str-el",
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3202065",
-        "inspire_url": "https://inspirehep.net/literature/3202065",
-        "citation_count": 2
       }
     },
     {
@@ -1898,32 +1845,6 @@
       "inspire": {
         "control_number": "3195773",
         "inspire_url": "https://inspirehep.net/literature/3195773",
-        "citation_count": 1
-      }
-    },
-    {
-      "id": "2608.23685v1",
-      "title": "Direct lattice QCD calculation of the $θ$-induced CP-violating pion-nucleon coupling",
-      "summary": "We present the first direct lattice QCD determination of the $θ$-induced CP-violating pion-nucleon-nucleon coupling $\\tilde g_{πNN}$. Using overlap valence fermions on three $2+1$-flavor domain-wall ensembles at a single lattice spacing, we calculate the forward proton matrix element of the isovector pseudoscalar density in the $θ$-vacuum to first order in $\\barθ$. The parity-mixing effect in the external nucleon states is included in the extraction. The cluster-decomposition error-reduction method is used to improve the statistical precision. A simultaneous extrapolation in the valence- and sea-pion masses, with model averaging over 7 forms based on the Akaike information criterion, gives $\\tilde g_{πNN}=0.0306(56)(124)\\,\\barθ$ at the physical point. The first uncertainty includes the statistical and matrix-element-fit systematic uncertainties, whereas the second reflects the spread among the extrapolation forms. Within these uncertainties, the result is consistent with the indirect determination based on the strong neutron-proton mass splitting. The present precision is limited primarily by the extrapolation from the relatively heavy sea-pion masses.",
-      "authors": [
-        "Chuan-Yang Li",
-        "Jun Hua",
-        "Jian Liang",
-        "Keh-Fei Liu",
-        "Long-cheng Gui",
-        "Jun Shi",
-        "Nan Wang"
-      ],
-      "pdf": "https://arxiv.org/pdf/2608.23685v1",
-      "link": "https://arxiv.org/abs/2608.23685v1",
-      "published": "2026-08-24T18:00:02Z",
-      "categories": [
-        "hep-lat",
-        "hep-ph"
-      ],
-      "inspire": {
-        "control_number": "3195614",
-        "inspire_url": "https://inspirehep.net/literature/3195614",
         "citation_count": 1
       }
     },
@@ -2602,7 +2523,7 @@
             "year": 2026
           }
         ],
-        "citation_count": 2,
+        "citation_count": 3,
         "journal_ref": "Phys.Lett.B, 883, artid 141144, 2026"
       }
     },
@@ -2674,7 +2595,7 @@
             "journal_issue": "24"
           }
         ],
-        "citation_count": 3,
+        "citation_count": 4,
         "journal_ref": "Phys.Rev.Lett., 137, artid 241905, 2026"
       }
     },
@@ -3690,38 +3611,6 @@
       }
     },
     {
-      "id": "2605.04163v2",
-      "title": "Pressure-Energy Equations of State of the Nucleon",
-      "summary": "The pressure-energy equations of state in the nucleon are derived from the gravitational form factors, which parametrize matrix elements of the energy-momentum tensor (EMT), together with EMT conservation. The pressure and energy densities naturally separate into two distinct components. The static pressure distribution, arising from the Lorentz trace part of the EMT, as manifested in the spatial stress $\\frac{1}{3} T^{ii}$, is equal to minus the corresponding trace part of the energy density. This relation may be interpreted as a consequence of the full or partial depletion of the gluon and quark condensates through the pressure-volume relation. The resulting trace anomaly- and sigma term-induced pressure is shown, through its volume scaling, to play a pivotal role in QCD confinement. In contrast, the dynamic pressure distribution, associated with the traceless part of the stress tensor equals $1/d$ of the corresponding traceless part of the energy density, where $d$ is the spatial dimension. These static and dynamic components together satisfy the pressure-balance condition in the nucleon. We further show that the same pressure-energy equations of state hold for vortices in type-II superconductors, where the static pressure-energy relation originates from the depletion of the Cooper-pair condensate. Moreover, these equations of state are identical to those of the $Λ{\\rm CDM}$ cosmological model, where the static pressure-energy relation is generated by the cosmological constant.",
-      "authors": [
-        "Keh-Fei Liu"
-      ],
-      "pdf": "https://arxiv.org/pdf/2605.04163v2",
-      "link": "https://arxiv.org/abs/2605.04163v2",
-      "published": "2026-05-05T18:01:23Z",
-      "categories": [
-        "hep-ph",
-        "hep-lat",
-        "hep-th"
-      ],
-      "inspire": {
-        "control_number": "3152352",
-        "inspire_url": "https://inspirehep.net/literature/3152352",
-        "doi": "10.1103/1hsy-xvqx",
-        "publication_info": [
-          {
-            "journal_title": "Phys.Rev.D",
-            "journal_volume": "114",
-            "artid": "034042",
-            "year": 2026,
-            "journal_issue": "3"
-          }
-        ],
-        "citation_count": 2,
-        "journal_ref": "Phys.Rev.D, 114, artid 034042, 2026"
-      }
-    },
-    {
       "id": "2605.03234v2",
       "title": "Parton Distribution Functions from Large Momentum Expansion of Current-Current Correlators",
       "summary": "The universality of the large momentum expansion allows computing parton distribution functions (PDFs) starting from any Euclidean correlator with appropriate large momentum Fourier Components. Here we consider current-current correlators which have been used in short-distance expansion to obtain moments of PDFs. The advantage of such correlators is that they have simple renormalization properties and do not have linear power divergences as in quasi-PDF. However, in lattice calculations, four-point functions are needed. Here we present an expansion formula with current-current correlators up to the next-to-leading order, and preliminary numerical calculations with four-point functions.",
@@ -3826,7 +3715,7 @@
             "journal_issue": "1"
           }
         ],
-        "citation_count": 6,
+        "citation_count": 7,
         "journal_ref": "Chin.Phys.C, 51, artid 011001, 2027"
       }
     },
@@ -4094,7 +3983,7 @@
             "journal_issue": "4"
           }
         ],
-        "citation_count": 13,
+        "citation_count": 14,
         "journal_ref": "Phys.Rev.X, 16, artid 041054, 2026"
       }
     },
