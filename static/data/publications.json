@@ -1,7 +1,31 @@
 {
-  "generated": "2026-12-09T20:20:43.612317+00:00Z",
-  "count": 223,
+  "generated": "2026-12-10T22:20:21.788224+00:00Z",
+  "count": 219,
   "publications": [
+    {
+      "id": "2612.14556v1",
+      "title": "Pseudoscalar Systems below 2.6 GeV from Lattice QCD with $N_f=1$ Strange Quarks",
+      "summary": "The spectrum of pseudoscalar systems below 2.6 GeV is investigated in lattice QCD with one flavor of dynamical strange quarks. We introduce interpolating operators resembling $s\\bar{s}$ mesons, glueballs, and the two- or three-meson systems permitted in the pseudoscalar channel, from which the energy eigenstates and their operator couplings are derived. A state $X$ of a mass about 2.6 GeV couples almost exclusively to the pseudoscalar gluonic operator, but couples little to $s\\bar{s}$ and multi-meson operators. In this sense, the state $X$ is dominated by the lowest pseudoscalar glueball and has little $s\\bar{s}$ component. If $X(2370)$ observed by BESIII corresponds to the $X$ state, its isolated appearance and its decay properties can be understood. Its much larger production rate than that of the pure pseudoscalar glueball is attributed to the glueball-charmonium mixing. This work serves as a proof-of-concept study and the systematic uncertainties need to be under control by more sophisticated lattice setups.",
+      "authors": [
+        "Qingyang Liu",
+        "Ying Chen",
+        "Long-Cheng Gui",
+        "Ming Gong",
+        "Wei Sun"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.14556v1",
+      "link": "https://arxiv.org/abs/2612.14556v1",
+      "published": "2026-12-09T08:28:07Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph"
+      ],
+      "inspire": {
+        "control_number": "3240492",
+        "inspire_url": "https://inspirehep.net/literature/3240492",
+        "citation_count": 0
+      }
+    },
     {
       "id": "2612.11254v1",
       "title": "Unpolarized, Helicity, and Transversity TMDPDFs of Proton: Lattice QCD results with Chiral Fermions at Physical Quark Masses",
@@ -98,25 +122,6 @@
       "inspire": {
         "control_number": "3237566",
         "inspire_url": "https://inspirehep.net/literature/3237566",
-        "citation_count": 0
-      }
-    },
-    {
-      "id": "2612.04614v1",
-      "title": "Experiences with optimization - based methods for extracting properties of Minkowski spectral functions from Euclidean lattice data",
-      "summary": "A recent literature by Lawrence; Abbott, Fields, Jay, Oare, and Saccardi; and Mutzel and Tilloy describes techniques for extracting properties of Minkowski spectral functions from Euclidean lattice data, using the lens of optimization problems. I describe what I see from a simple application of the method to ideal and real lattice data sets. The method can produce very tight bounds on energy-weighted spectral functions, bounds which often become exact as the fluctuations in the data sets fall to zero.",
-      "authors": [
-        "Thomas DeGrand"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.04614v1",
-      "link": "https://arxiv.org/abs/2612.04614v1",
-      "published": "2026-12-02T20:44:32Z",
-      "categories": [
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3237386",
-        "inspire_url": "https://inspirehep.net/literature/3237386",
         "citation_count": 0
       }
     }
