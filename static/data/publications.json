@@ -1,7 +1,57 @@
 {
-  "generated": "2026-12-10T22:20:21.788224+00:00Z",
-  "count": 219,
+  "generated": "2026-12-11T23:11:38.870809+00:00Z",
+  "count": 226,
   "publications": [
+    {
+      "id": "2612.17273v1",
+      "title": "Neural Wavefunctions in Quantum Field Theory II: Spontaneous Symmetry Breaking",
+      "summary": "We use Variational Monte Carlo with Neural Quantum States (NQS) to study real scalar $φ^4$ theory in $1+1$ dimensions with a lattice regulator and take its continuum limit. In the continuum limit, divergent short-wavelength contributions to the energy eclipse long-wavelength contributions, which is one of the key challenges of the variational method in continuum quantum field theories. We overcome this obstacle by developing a coarse-graining procedure for the NQS that enables more efficient optimization of the variational wavefunction at long wavelengths. With this new ansatz, we are able to compute continuum observables in the symmetric and broken phases, locate the continuum critical point separating the two phases, and determine critical exponents.",
+      "authors": [
+        "Paulo F. Bedaque",
+        "Hersh Kumar",
+        "Suryansh Rajawat",
+        "Gregory W. Ridgway"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.17273v1",
+      "link": "https://arxiv.org/abs/2612.17273v1",
+      "published": "2026-12-10T18:42:11Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph",
+        "quant-ph"
+      ],
+      "inspire": {
+        "control_number": "3241165",
+        "inspire_url": "https://inspirehep.net/literature/3241165",
+        "citation_count": 0
+      }
+    },
+    {
+      "id": "2612.15940v1",
+      "title": "Quantum computation of $NN$ scattering in 1+1D à la RESOs",
+      "summary": "We present a detailed account of the first implementation of real-time estimators for scattering observables (RESOs) on quantum hardware, whose results were previously presented in Ref. arXiv:2609.31889. We study a one-dimensional analog of the pionless effective field theory of nucleons, tuned to introduce a bound deuteron state. The theory is placed in a discretized periodic finite volume, allowing for an efficient representation of the Hamiltonian that is amenable to simulating real-time evolution in terms of a circuit acting on qubits. After Trotterizing the time-evolution operator, we evaluate real-time correlators of this theory using IBM's quantum computer. The calculation is performed for a range of volumes requiring up to 109 qubits. After Fourier transforming the spacetime correlators and averaging over three total momenta, we obtain physical scattering amplitudes from the ratio of the real and imaginary parts of the correlator. The results are benchmarked with analytic and classical computing determinations of these correlation functions using the same regulators. The quantum hardware results agree with the continuum results in the kinematic region where discretization and Trotterization errors are expected to be within 25%.",
+      "authors": [
+        "Ivan M. Burbano",
+        "Anthony N. Ciavarella",
+        "Thomas R. Richardson",
+        "Ermal Rrapaj",
+        "Raúl A. Briceño",
+        "André Walker-Loud"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.15940v1",
+      "link": "https://arxiv.org/abs/2612.15940v1",
+      "published": "2026-12-10T00:42:46Z",
+      "categories": [
+        "quant-ph",
+        "hep-lat",
+        "nucl-th"
+      ],
+      "inspire": {
+        "control_number": "3240979",
+        "inspire_url": "https://inspirehep.net/literature/3240979",
+        "citation_count": 0
+      }
+    },
     {
       "id": "2612.14556v1",
       "title": "Pseudoscalar Systems below 2.6 GeV from Lattice QCD with $N_f=1$ Strange Quarks",
@@ -73,55 +123,6 @@
       "inspire": {
         "control_number": "3239130",
         "inspire_url": "https://inspirehep.net/literature/3239130",
-        "citation_count": 0
-      }
-    },
-    {
-      "id": "2612.06247v1",
-      "title": "H-dibaryon bound state from QCD with $m_π/M_N = 1/2$",
-      "summary": "A determination of the H-dibaryon binding energy and associated scattering phase shifts in quantum chromodynamics (QCD) is presented in the limit of exact SU(3) flavor symmetry at a quark mass corresponding to $m_π/M_N=1/2$. Lattice QCD calculations on 11 ensembles of gauge-field configurations spanning a factor of two in lattice spacing and a factor of three in spatial extent are used to constrain near-threshold continuum-limit scattering amplitudes. Discretization effects are included in the analysis of finite-volume quantization conditions through corrections to scattering parameters as well as through additive corrections to finite-volume energies, which can also straightforwardly incorporate quark-mass mistuning and other nuisance effects. Spectral bounds computed from Lanczos spectroscopy methods provide rigorous constraints on the finite-volume energies under the assumption that no more than one bound state is present. No assumptions about the size of excited-state effects or interpolating-operator overlaps are required. The Lüscher method is used to extract S-wave and D-wave scattering phase shifts and the H-dibaryon is identified as a bound-state pole in the baryon-baryon scattering amplitude at this set of quark masses.",
-      "authors": [
-        "William Detmold",
-        "Yang Fu",
-        "Anthony V. Grebe",
-        "Daniel C. Hackett",
-        "Jakob Hoffmann",
-        "Marc Illa",
-        "Robert J. Perry",
-        "Phiala E. Shanahan",
-        "Michael L. Wagman"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.06247v1",
-      "link": "https://arxiv.org/abs/2612.06247v1",
-      "published": "2026-12-03T18:41:57Z",
-      "categories": [
-        "hep-lat",
-        "hep-ph",
-        "nucl-th"
-      ],
-      "inspire": {
-        "control_number": "3237572",
-        "inspire_url": "https://inspirehep.net/literature/3237572",
-        "citation_count": 0
-      }
-    },
-    {
-      "id": "2612.06189v1",
-      "title": "Roadmap for proving the Yang--Mills gap with the Tensor Renormalization Group",
-      "summary": "We show that the Tensor Renormalization Group (TRG) approach to lattice gauge theory provides a conceptual framework that physicists and mathematicians can use to attempt to prove rigorously the existence (or absence) of an energy gap in the infinite volume and continuum limit of specific lattice models. We outline a roadmap, starting with basic aspects: convergence of sums over representations, regularity and analyticity in couplings and sources, existence of a transfer matrix acting on a Hilbert space, and limits where the gap is obvious. Showing that the gap is maintained at arbitrarily small coupling and infinite volume, and that a continuum limit can be reached, is a more difficult task which involves renormalization---a task that the TRG is designed to handle. The fact that the TRG has an exact coarse graining and that it controllably connects the standard path integral with the Hamiltonian approach suggests that numerical experiments can be made with truncated forms of the transfer matrix to guide more rigorous work regarding the low energy eigenstates. The TRG allows the calculation of the partition function at complex $β$. We explain that the presence of a gap could be established by showing that the zeros of the partition function do not pinch the real axis when the volume becomes infinite. As a first practical step, we suggest numerical tests for the 2D O(3) model using the TRG to follow the gap from low $β$ into the crossover region and possibly larger $β$. In this process, we can locate Fisher zeros and test that their behavior at large $L$ follows the asymptotic-freedom scaling: a spacing $\\ln(2)/2π$ in the real part of the zero when $L$ is doubled and convergence towards a constant nonzero imaginary part.",
-      "authors": [
-        "Yannick Meurice"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.06189v1",
-      "link": "https://arxiv.org/abs/2612.06189v1",
-      "published": "2026-12-03T18:11:31Z",
-      "categories": [
-        "hep-lat",
-        "hep-th"
-      ],
-      "inspire": {
-        "control_number": "3237566",
-        "inspire_url": "https://inspirehep.net/literature/3237566",
         "citation_count": 0
       }
     }
