@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T23:11:38.805973+00:00Z",
-  "count": 226,
+  "generated": "2026-12-12T21:59:18.113846+00:00Z",
+  "count": 225,
   "publications": [
     {
       "id": "2612.17273v1",
@@ -3318,39 +3318,6 @@
         ],
         "citation_count": 10,
         "journal_ref": "Phys.Rev.Lett., 137, artid 231904, 2026"
-      }
-    },
-    {
-      "id": "2606.15564v1",
-      "title": "Spatial String Tension at High Temperatures and Quantitative Tests of Dimensionally Reduced Effective Theories",
-      "summary": "We calculate the spatial string tension in 2+1 flavour QCD in $(3{+}1)$ dimensions within a temperature range of $[166\\,\\mathrm{MeV},\\,1000\\,\\mathrm{MeV}]$ using spatial Wilson loops with HYP smearing. We use the Highly Improved Staggered Quark action for fermions and the tree-level Symanzik improved gauge action for gluons at two lattice spacings corresponding to temporal extents $N_τ= 8$ and $10$. We then compare our results with dimensionally reduced effective theories at high temperatures (EQCD and MQCD) to test the onset of dimensional reduction in QCD.",
-      "authors": [
-        "Vishal Rao",
-        "Peter Petreczky",
-        "Prasad Hegde"
-      ],
-      "pdf": "https://arxiv.org/pdf/2606.15564v1",
-      "link": "https://arxiv.org/abs/2606.15564v1",
-      "published": "2026-06-14T02:59:55Z",
-      "categories": [
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3168685",
-        "inspire_url": "https://inspirehep.net/literature/3168685",
-        "doi": "10.22323/1.518.0100",
-        "publication_info": [
-          {
-            "journal_title": "PoS",
-            "journal_volume": "LATTICE2025",
-            "page_start": "100",
-            "artid": "100",
-            "year": 2026
-          },
-          {}
-        ],
-        "citation_count": 0,
-        "journal_ref": "PoS, LATTICE2025, artid 100, p. 100, 2026"
       }
     },
     {
