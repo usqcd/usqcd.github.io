@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T21:59:18.113846+00:00Z",
-  "count": 225,
+  "generated": "2026-12-13T21:54:21.493699+00:00Z",
+  "count": 214,
   "publications": [
     {
       "id": "2612.17273v1",
@@ -1427,37 +1427,6 @@
       }
     },
     {
-      "id": "2609.37130v1",
-      "title": "Progress on $Sp(4)$ lattice theories with Grid: Möbius domain wall fermions and continuum extrapolations",
-      "summary": "We present preliminary results obtained in the first extensive study of the Möbius domain wall fermion (MDWF) lattice formulation of the four-dimensional Sp(4) gauge theory coupled to two dynamical fermions transforming in the fundamental representation. This theory is important for extensions of the Standard Model, as it provides the microscopic origin for both composite Higgs and dark matter models based on the SU(4)/Sp(4) coset. We scan the space of bare lattice parameters, including those entering the MDWF, and monitor spurious effects, such as the residual mass. We identify optimised regions of parameter space in which lattice artefacts affecting the global symmetries of the theory are suppressed. We then perform preliminary measurements of the lightest pseudoscalar and vector meson masses, together with the pseudoscalar decay constant. We demonstrate the potential of the MDWF formulation to enable continuum-limit extrapolations with reduced lattice discretisation effects.",
-      "authors": [
-        "Gianmarco Simonetti",
-        "Ed Bennett",
-        "Peter A. Boyle",
-        "Luigi Del Debbio",
-        "Niccolò Forzano",
-        "Ryan C. Hill",
-        "Deog Ki Hong",
-        "Jong-Wan Lee",
-        "C. -J. David Lin",
-        "Biagio Lucini",
-        "Maurizio Piai",
-        "Davide Vadacchino",
-        "Alexis Verney-Provatas"
-      ],
-      "pdf": "https://arxiv.org/pdf/2609.37130v1",
-      "link": "https://arxiv.org/abs/2609.37130v1",
-      "published": "2026-09-29T09:35:15Z",
-      "categories": [
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3209224",
-        "inspire_url": "https://inspirehep.net/literature/3209224",
-        "citation_count": 2
-      }
-    },
-    {
       "id": "2609.36010v1",
       "title": "A parameter independent analysis of the QCD chiral phase transition and its universal critical behaviour",
       "summary": "We make use of unique properties of scaling functions to estimate the chiral phase transition temperature and corresponding universal critical parameters of this phase transition directly from (2+1)-flavor QCD simulations with highly improved staggered fermions on lattices with temporal extent $N_τ=8$. Working with an improved chiral order parameter for quantifying chiral symmetry breaking, we analyze the finite-volume dependence of this observable for a wide range of lattice volumes and light quark masses, and quantitatively estimate the deviations from the expected universal scaling behaviour as a function of the light-to-strange quark mass ratio.",
@@ -1480,34 +1449,6 @@
       "inspire": {
         "control_number": "3209077",
         "inspire_url": "https://inspirehep.net/literature/3209077",
-        "citation_count": 0
-      }
-    },
-    {
-      "id": "2609.35371v1",
-      "title": "The Peskin-Takeuchi $S$ parameter and vector meson decay constants in $N_f=8$ QCD",
-      "summary": "We use lattice gauge theory to investigate the Peskin-Takeuchi S parameter in SU(3) gauge theory with eight light fundamental fermions (eight-flavor QCD), a candidate for walking technicolor. We develop a new approach to computing S using the first time moment of current correlators, in addition to the conventional vacuum-polarization method, and obtain consistent results. Finite-volume (FV) corrections are estimated using data at multiple lattice volumes and a formula motivated by chiral perturbation theory. At the smallest fermion mass, the one-doublet contribution is S = 0.281(5)(17), smaller than the value $\\sim 0.35$ in scaled-up 2+1-flavor QCD (without subtracting the SM contribution). However, contrary to naive expectations, S toward smaller fermion masses is not necessarily suppressed once FV corrections are included. The resulting Gasser-Leutwyler parameter $L_{10}^r(M_ρ)$ is similar to that in real-world QCD. We also determine the vector and axial-vector meson decay constants, $F_ρ$ and $F_{a_1}$. The ratio $F_ρ/F_π$ is stable against the fermion mass and consistent with the KSRF estimate, implying a $ρππ$ coupling similar to that in real-world QCD. We predict the techni-rho decay width into weak bosons to be $Γ_ρ/M_ρ\\lesssim 0.24/N$, where N is the number of weak doublets. We further find that the rho- and $a_1$-dominated Weinberg spectral-function and Das-Mathur-Okubo sum rules are satisfied, yielding S and $L_{10}^r(M_ρ)$ consistent with our main results. We discuss implications for BSM model building.",
-      "authors": [
-        "Yasumichi Aoki",
-        "Tatsumi Aoyama",
-        "Ed Bennett",
-        "Toshihide Maskawaa",
-        "Kohtaroh Miura",
-        "Hiroshi Ohki",
-        "Enrico Rinaldi",
-        "Akihiro Shibata",
-        "Koichi Yamawaki",
-        "Takeshi Yamazaki"
-      ],
-      "pdf": "https://arxiv.org/pdf/2609.35371v1",
-      "link": "https://arxiv.org/abs/2609.35371v1",
-      "published": "2026-09-28T15:11:24Z",
-      "categories": [
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3208961",
-        "inspire_url": "https://inspirehep.net/literature/3208961",
         "citation_count": 0
       }
     },
@@ -1609,37 +1550,6 @@
         "control_number": "3204905",
         "inspire_url": "https://inspirehep.net/literature/3204905",
         "citation_count": 0
-      }
-    },
-    {
-      "id": "2609.19930v1",
-      "title": "Symplectic lattice gauge theories in the Grid framework: domain wall fermions and continuum extrapolations",
-      "summary": "We report the results of the first numerical lattice study using domain-wall fermions in the Sp(4) gauge theory coupled to two flavours of (Dirac) fermions, transforming in the fundamental representation of the gauge group. This theory plays a prominent role in the literature on extensions of the Standard Model with composite dynamics. It provides a short-distance completion for a class of composite Higgs models, or, alternatively, of dark matter models based on the strongly interacting massive particle paradigm. We adopt the Möbius formulation of domain-wall fermions (MDWF), implemented within the Grid software environment. We report the results of extensive tests of the algorithm implementation, and of the optimisation of the choices of algorithmic parameters appearing in the MDWF action. We then measure masses and decay constants of the lightest flavoured mesons in ensembles with moderately large fermion masses and several choices of lattice coupling, and perform an extrapolation to the continuum. We compare our results for the physical observables to published measurements obtained in the same field theory, but derived on the lattice by employing Wilson fermions. We demonstrate that, with the deployment of moderate computational resources, the MDWF formulation can yield order-of-magnitude gains in the approach to the continuum limit, in regions of physical parameter space relevant to phenomenological applications of this theory.",
-      "authors": [
-        "Ed Bennett",
-        "Peter A. Boyle",
-        "Luigi Del Debbio",
-        "Niccolò Forzano",
-        "Ryan C. Hill",
-        "Deog Ki Hong",
-        "Jong-Wan Lee",
-        "C. -J. David Lin",
-        "Biagio Lucini",
-        "Maurizio Piai",
-        "Gianmarco Simonetti",
-        "Davide Vadacchino",
-        "Alexis Verney-Provatas"
-      ],
-      "pdf": "https://arxiv.org/pdf/2609.19930v1",
-      "link": "https://arxiv.org/abs/2609.19930v1",
-      "published": "2026-09-17T09:08:27Z",
-      "categories": [
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3204872",
-        "inspire_url": "https://inspirehep.net/literature/3204872",
-        "citation_count": 4
       }
     },
     {
@@ -1829,28 +1739,6 @@
         "control_number": "3199667",
         "inspire_url": "https://inspirehep.net/literature/3199667",
         "citation_count": 0
-      }
-    },
-    {
-      "id": "2609.02840v1",
-      "title": "On the equivalence of left-hand-cut and three-body formalisms",
-      "summary": "The \"left-hand cut problem\" in lattice QCD arises when exchange singularities invalidate standard relations used to extract scattering amplitudes from the finite-volume spectrum. In recent years, several approaches were proposed to resolve this problem. We establish analytically and verify numerically the equivalence between the three-body approach proposed in [JHEP 06 (2024) 051] and the two-body left-hand cut formalism developed in [JHEP 08 (2024) 075]. We test the equivalence in a scalar model describing a particle scattering from an $S$-wave two-particle bound state through one-particle exchange. Both approaches reproduce the same infinite-volume particle--bound-state amplitude and correctly encode the associated left-hand cut in the finite-volume spectrum. Crucially, we identify that the exponentially suppressed finite-volume effects neglected in both formalisms can be numerically large, compromising amplitude extraction at small lattice volumes.",
-      "authors": [
-        "André Baião-Raposo",
-        "Raul Briceño",
-        "Sebastian M. Dawid"
-      ],
-      "pdf": "https://arxiv.org/pdf/2609.02840v1",
-      "link": "https://arxiv.org/abs/2609.02840v1",
-      "published": "2026-09-02T17:22:30Z",
-      "categories": [
-        "hep-lat",
-        "nucl-th"
-      ],
-      "inspire": {
-        "control_number": "3199082",
-        "inspire_url": "https://inspirehep.net/literature/3199082",
-        "citation_count": 1
       }
     },
     {
@@ -2634,28 +2522,6 @@
       }
     },
     {
-      "id": "2607.19009v1",
-      "title": "Resolving the $T_{cc}^+$ with $π$ Exchange from Lattice QCD",
-      "summary": "We revisit the lattice QCD description of the doubly charmed tetraquark $T_{cc}^+$ using a finite-volume scattering formalism that incorporates one-pion exchange nonperturbatively, thereby making the nearest left-hand cut explicit while respecting unitarity and analyticity. We simultaneously determine the $D D^\\star π$ coupling and the isoscalar $DD^\\star$ scattering amplitude by reanalyzing the previously computed finite-volume $DD^\\star$ spectrum below the $D^\\star D^\\star$ threshold, on lattices with pion mass $m_π\\approx391~{\\rm MeV}$. We find that the inclusion of pion exchange changes the $T_{cc}^+$ from a real-valued to a complex-valued pole in the second sheet of the $J^P=1^+$, $DD^\\star$ amplitude below threshold. We further predict that the $T_{cc}^+$ pole will move closer to the real-energy axis as the pion mass approaches its physical value.",
-      "authors": [
-        "Nelson Pitanga Lachini",
-        "Raúl A. Briceño"
-      ],
-      "pdf": "https://arxiv.org/pdf/2607.19009v1",
-      "link": "https://arxiv.org/abs/2607.19009v1",
-      "published": "2026-07-21T11:49:59Z",
-      "categories": [
-        "hep-lat",
-        "hep-ph",
-        "nucl-th"
-      ],
-      "inspire": {
-        "control_number": "3182164",
-        "inspire_url": "https://inspirehep.net/literature/3182164",
-        "citation_count": 9
-      }
-    },
-    {
       "id": "2607.17294v4",
       "title": "Scalar glueball-$s\\bar{s}$ mixing in one flavor lattice QCD",
       "summary": "We investigate the mixing between the lowest-lying scalar glueball and the $s\\overline{s}$ meson in $N_f=1$ lattice quantum chromodynamics (QCD) utilizing an anisotropic $16^3 \\times 128$ lattice ensemble at a lattice spacing $a_s\\approx 0.148\\,\\mathrm{fm}$. By solving a generalized eigenvalue problem (GEVP) for the optimized glueball and $s\\overline{s}$ scalar operators in the $J^\\mathrm{PC} = 0^{++}$ channel, the masses of the two lowest-lying eigenstates are determined to be $m_1 = 1.296(20)\\,\\mathrm{GeV}$ and $m_2 = 1.768(48)\\,\\mathrm{GeV}$. By extracting the couplings of these mass eigenstates to the glueball and $s\\bar{s}$ operators, we determine a substantial mixing angle $|θ| = 40.5(2.2)^\\circ$. Within a phenomenological two-state mixing model, we obtain a model-dependent mixing energy $|x_s| = 231(14)$ MeV. The quoted uncertainties combine statistical errors and those from the analysis procedure variation. These results indicate a strong glueball-$s\\bar{s}$ mixing in the scalar sector, providing important non-perturbative inputs for understanding the nature of the experimental isoscalar scalar mesons. The continuum limit of the mixing energy and its quark mass dependence need to be investigated in the future.",
@@ -3054,45 +2920,6 @@
       }
     },
     {
-      "id": "2606.28086v2",
-      "title": "The QCD phase diagram for three-flavor Möbius domain-wall fermions",
-      "summary": "We investigate the phase transition of Quantum Chromodynamics (QCD) with three degenerate quark flavors at zero baryon chemical potential. Using Möbius domain-wall fermions as the lattice fermion formulation, we ensure excellent chiral symmetry preservation. Our simulations are performed at three different temporal lattice extents, $N_{t}=6, 8, 12$, with a fixed lattice spacing $a=0.1361(20)$ fm, corresponding to temperatures of 242(4), 181(3), and 121(2) MeV, respectively. We explore a range of quark masses and spatial volumes with aspect ratios $N_{s}/N_{t}$ spanning from 2 to 4. By analyzing the mass and volume dependencies of the plaquette, plaquette susceptibility, chiral condensate, chiral susceptibilities, and Binder cumulant, we identify the pseudocritical transition quark masses from our largest lattice volumes. For $N_t=6$, this is 184(10) MeV (determined from the plaquette susceptibility). For $N_t=8$ and 12, the transition points vary slightly depending on whether the total or disconnected chiral susceptibility is used, yielding ranges of 36(1)-39.1(9) MeV and 3.5(3)-3.7(2) MeV, respectively, in the $\\overline{\\text{MS}}$ scheme at a scale of $μ=2$ GeV. The negligible volume dependence at $N_t=6$ and 8, combined with finite-size scaling analysis at $N_t=12$ revealing volume growth significantly weaker than expected for a first- or second-order phase transition, points to a continuous crossover at these specific quark mass points. Additionally, we study the effects of residual chiral symmetry breaking on the chiral condensate and chiral susceptibilities using two different values of $L_s$.",
-      "authors": [
-        "Yu Zhang",
-        "Yasumichi Aoki",
-        "Jishnu Goswami",
-        "Shoji Hashimoto",
-        "Issaku Kanamori",
-        "Takashi Kaneko",
-        "Yoshifumi Nakamura"
-      ],
-      "pdf": "https://arxiv.org/pdf/2606.28086v2",
-      "link": "https://arxiv.org/abs/2606.28086v2",
-      "published": "2026-06-26T13:49:31Z",
-      "categories": [
-        "hep-lat",
-        "hep-ph",
-        "hep-th",
-        "nucl-th"
-      ],
-      "inspire": {
-        "control_number": "3174060",
-        "inspire_url": "https://inspirehep.net/literature/3174060",
-        "doi": "10.1103/dfrh-vxwm",
-        "publication_info": [
-          {
-            "journal_title": "Phys.Rev.D",
-            "journal_volume": "114",
-            "artid": "074514",
-            "year": 2026,
-            "journal_issue": "7"
-          }
-        ],
-        "citation_count": 4,
-        "journal_ref": "Phys.Rev.D, 114, artid 074514, 2026"
-      }
-    },
-    {
       "id": "2606.27481v2",
       "title": "Sampling the Schwinger Model with Gauge-Equivariant Diffusion",
       "summary": "We present a first study of a diffusion-based approach to accelerated sampling of the $N_f = 2$ lattice Schwinger model. Our work is inspired by recent and growing successes in developing such generative models for ensemble generation in LFT to overcome the well-known critical slowing down problem. We train a U(1)-equivariant score-based generative model to sample gauge link configurations from the marginal Schwinger model. By computing model likelihoods, we obtain unbiased estimates for observables that closely match those produced by MCMC simulations. We also demonstrate improvement over HMC as measured qualitatively by a reduction in topological freezing near critical parameters.",
@@ -3318,6 +3145,39 @@
         ],
         "citation_count": 10,
         "journal_ref": "Phys.Rev.Lett., 137, artid 231904, 2026"
+      }
+    },
+    {
+      "id": "2606.15564v1",
+      "title": "Spatial String Tension at High Temperatures and Quantitative Tests of Dimensionally Reduced Effective Theories",
+      "summary": "We calculate the spatial string tension in 2+1 flavour QCD in $(3{+}1)$ dimensions within a temperature range of $[166\\,\\mathrm{MeV},\\,1000\\,\\mathrm{MeV}]$ using spatial Wilson loops with HYP smearing. We use the Highly Improved Staggered Quark action for fermions and the tree-level Symanzik improved gauge action for gluons at two lattice spacings corresponding to temporal extents $N_τ= 8$ and $10$. We then compare our results with dimensionally reduced effective theories at high temperatures (EQCD and MQCD) to test the onset of dimensional reduction in QCD.",
+      "authors": [
+        "Vishal Rao",
+        "Peter Petreczky",
+        "Prasad Hegde"
+      ],
+      "pdf": "https://arxiv.org/pdf/2606.15564v1",
+      "link": "https://arxiv.org/abs/2606.15564v1",
+      "published": "2026-06-14T02:59:55Z",
+      "categories": [
+        "hep-lat"
+      ],
+      "inspire": {
+        "control_number": "3168685",
+        "inspire_url": "https://inspirehep.net/literature/3168685",
+        "doi": "10.22323/1.518.0100",
+        "publication_info": [
+          {
+            "journal_title": "PoS",
+            "journal_volume": "LATTICE2025",
+            "page_start": "100",
+            "artid": "100",
+            "year": 2026
+          },
+          {}
+        ],
+        "citation_count": 0,
+        "journal_ref": "PoS, LATTICE2025, artid 100, p. 100, 2026"
       }
     },
     {
@@ -4015,45 +3875,6 @@
       }
     },
     {
-      "id": "2604.22514v2",
-      "title": "Quark Number Susceptibilities and Conserved Charge Fluctuations in $(2+1)$-flavor QCD with Möbius domain-wall fermions (MDWF)",
-      "summary": "We calculate second- and selected fourth-order conserved-charge fluctuations in $(2+1)$-flavor QCD using Möbius domain-wall fermions (MDWF) along a line of constant physics. Gauge ensembles were generated for two light-to-strange quark-mass ratios, $m_l/m_s=1/10$ and $1/27.4$, corresponding to heavier-than-physical and physical pion masses, respectively. For $m_l/m_s=1/10$, calculations were carried out on lattices with temporal extents $N_τ=12$ and $16$, enabling an assessment of lattice-spacing effects at heavier pion mass. For $m_l/m_s=1/27.4$, calculations were performed at $N_τ=12$, allowing us to study the light-quark-mass dependence down to the physical point. Below the pseudocritical temperature, second-order electric-charge, strangeness, and off-diagonal conserved-charge fluctuations are consistent with QMHRG2020 hadron resonance gas calculations. Across the crossover region, these observables rise rapidly and tend toward their Stefan--Boltzmann limits. Selected fourth-order cumulants were also computed at the physical pion mass. Although these observables are statistically more demanding, several channels with controlled uncertainties permit a first comparison with hadron resonance gas calculations.",
-      "authors": [
-        "Jishnu Goswami",
-        "Yasumichi Aoki",
-        "Hidenori Fukaya",
-        "Shoji Hashimoto",
-        "Issaku Kanamori",
-        "Takashi Kaneko",
-        "Yoshifumi Nakamura",
-        "David Ward",
-        "Yu Zhang"
-      ],
-      "pdf": "https://arxiv.org/pdf/2604.22514v2",
-      "link": "https://arxiv.org/abs/2604.22514v2",
-      "published": "2026-04-24T12:54:33Z",
-      "categories": [
-        "hep-lat",
-        "hep-ph"
-      ],
-      "inspire": {
-        "control_number": "3148937",
-        "inspire_url": "https://inspirehep.net/literature/3148937",
-        "doi": "10.1103/7vkn-kb1l",
-        "publication_info": [
-          {
-            "journal_title": "Phys.Rev.D",
-            "journal_volume": "114",
-            "artid": "074516",
-            "year": 2026,
-            "journal_issue": "7"
-          }
-        ],
-        "citation_count": 4,
-        "journal_ref": "Phys.Rev.D, 114, artid 074516, 2026"
-      }
-    },
-    {
       "id": "2604.22349v1",
       "title": "Hadronic contributions to $α(Q^{2})$ and $\\sin^{2}θ_{W}(Q^{2})$ from spectral reconstruction of lattice-QCD data",
       "summary": "We present preliminary results from a lattice-QCD study of the hadronic contributions to the running of the electromagnetic coupling, $Δα(Q^2)$, and the electroweak mixing angle, $Δ\\sin^2θ_{W}(Q^2)$. Using $N_f = 2+1+1$ HISQ ensembles at physical quark masses, we discuss the challenges posed by strong statistical correlations in the time-momentum representation and propose a spectral-reconstruction strategy to obtain controlled continuum-extrapolated results across the full energy range.",
@@ -4573,26 +4394,6 @@
       }
     },
     {
-      "id": "2603.27608v4",
-      "title": "Domain wall fermions",
-      "summary": "We introduce the formulation of domain wall fermions in the context of lattice QCD. We prove the recovery of exact chiral symmetry in the limit of an infinite fifth direction, and derive the effective four-dimensional operator satisfying the Ginsparg-Wilson relation obtained in this limit. We discuss the residual breaking of chiral symmetry for finite extent of the fifth direction, and how it is affected by spectral features of the Wilson kernel. We also discuss various improvements of domain wall fermions including notably Möbius fermions. These notes are a chapter contributed to the on-line book ``Lattice QCD at 50 years'' (LQCD@50).",
-      "authors": [
-        "Thomas Blum",
-        "Yigal Shamir"
-      ],
-      "pdf": "https://arxiv.org/pdf/2603.27608v4",
-      "link": "https://arxiv.org/abs/2603.27608v4",
-      "published": "2026-03-29T10:02:10Z",
-      "categories": [
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3137098",
-        "inspire_url": "https://inspirehep.net/literature/3137098",
-        "citation_count": 0
-      }
-    },
-    {
       "id": "2603.24698v1",
       "title": "String-breaking statics and dynamics in a (1+1)D SU(2) lattice gauge theory",
       "summary": "String breaking is at the core of hadronization models of relevance to particle colliders. Yet, studies of string-breaking dynamics rooted in quantum chromodynamics remain fundamentally challenging. Tensor networks enable sign-problem-free studies of static and dynamical properties of lattice gauge theories. In this work, we develop and apply a tensor-network toolkit based on the loop-string-hadron formulation of an SU(2) lattice gauge theory in 1+1 dimensions with dynamical fermions. We apply this toolkit to study static and dynamical aspects of strings and their breaking in this theory. The simple, gauge-invariant, and local structure of the loop-string-hadron states and constraints removes the need to impose non-Abelian constraints in the algorithm, and allows for a systematic computation of observables at increasingly large bosonic cutoffs, and toward the infinite-volume and continuum limits. Our study of static strings yields a determination of the string tension in the continuum and thermodynamic limits. Our study of dynamical string breaking, performed at a fixed lattice spacing and system size, illuminates underlying processes at play during the quench dynamics of a string. The loop, string, and hadron description offers a systematic and intuitive way to diagnose these processes, including string expansion and contraction, endpoint splitting and particle shower, chain scattering events, and inelastic processes resulting from string dissociation and recombination, and particle production. We relate these processes to several features of the dynamics, such as energy transport, entanglement-entropy production, and correlation spreading. This work opens the way to future tensor-network studies of string breaking and particle production in increasingly complex lattice gauge theories.",
@@ -4648,42 +4449,6 @@
         "control_number": "3134068",
         "inspire_url": "https://inspirehep.net/literature/3134068",
         "citation_count": 0
-      }
-    },
-    {
-      "id": "2603.23022v1",
-      "title": "Topological susceptibility and QCD phase transition with 2+1 flavor Möbius domain wall fermion at finite temperature",
-      "summary": "The topological susceptibility is one of the quantities that has a large discretization error, and the error can be sensitive to the choice of fermion action. We report on our results from physical point simulations with 2+1 flavor Möbius domain wall fermion at finite temperature. We also present the chiral condensate and disconnected susceptibility. The temporal lattice size is Nt=12 and 16, and the temperature range is around 140 MeV to 250 MeV for the chiral condensate and susceptibility. A coarse lattice with Nt = 10 covers up to 500 MeV to measure the topological susceptibility.",
-      "authors": [
-        "Issaku Kanamori",
-        "Yasumichi Aoki",
-        "Hidenori Fukaya",
-        "Jishnu Goswami",
-        "Shoji Hashimotod",
-        "Yu Zhang"
-      ],
-      "pdf": "https://arxiv.org/pdf/2603.23022v1",
-      "link": "https://arxiv.org/abs/2603.23022v1",
-      "published": "2026-03-24T10:05:00Z",
-      "categories": [
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3133766",
-        "inspire_url": "https://inspirehep.net/literature/3133766",
-        "doi": "10.22323/1.518.0098",
-        "publication_info": [
-          {
-            "journal_title": "PoS",
-            "journal_volume": "LATTICE2025",
-            "page_start": "098",
-            "artid": "098",
-            "year": 2026
-          },
-          {}
-        ],
-        "citation_count": 4,
-        "journal_ref": "PoS, LATTICE2025, artid 098, p. 098, 2026"
       }
     },
     {
@@ -4795,48 +4560,6 @@
       }
     },
     {
-      "id": "2603.19960v1",
-      "title": "Real radiative decays of heavy pseudoscalar mesons",
-      "summary": "We report our ongoing lattice QCD study of radiative leptonic decays of the charged pseudoscalar mesons $D$, $D_s$, $B$, and $B_c \\to \\ell ν_\\ell γ$. We carry out our analysis on a single JLQCD ensemble with lattice spacing $a=0.044~\\text{fm}$. This work is a step towards a complete QCD+QED lattice calculation of these modes, aimed at reducing theoretical uncertainties in the extraction of $|V_{cd}|$ and $|V_{cs}|$ and providing first-principles estimates of the corresponding form factors in the $B$ sector.",
-      "authors": [
-        "Teseo San Jose",
-        "Yasumichi Aoki",
-        "Matteo Di Carlo",
-        "Felix Erben",
-        "Vera Gülpers",
-        "Maxwell T. Hansen",
-        "Shoji Hashimoto",
-        "Nils Hermansson-Truedsson",
-        "Ryan Hill",
-        "Takashi Kaneko",
-        "Antonin Portelli",
-        "Justus Tobias Tsang"
-      ],
-      "pdf": "https://arxiv.org/pdf/2603.19960v1",
-      "link": "https://arxiv.org/abs/2603.19960v1",
-      "published": "2026-03-20T14:01:29Z",
-      "categories": [
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3132388",
-        "inspire_url": "https://inspirehep.net/literature/3132388",
-        "doi": "10.22323/1.518.0242",
-        "publication_info": [
-          {
-            "journal_title": "PoS",
-            "journal_volume": "LATTICE2025",
-            "page_start": "242",
-            "artid": "242",
-            "year": 2026
-          },
-          {}
-        ],
-        "citation_count": 0,
-        "journal_ref": "PoS, LATTICE2025, artid 242, p. 242, 2026"
-      }
-    },
-    {
       "id": "2603.19192v2",
       "title": "Investigating the role of tetraquark operators in lattice QCD studies of the $a_0(980)$ and $κ$ resonances",
       "summary": "The role of tetraquark operators in studying the isodoublet strange $κ$ and isovector nonstrange $a_0(980)$ scalar mesons in lattice QCD is examined using an ensemble with $m_π\\approx230$ MeV and spatial extent $L$ such that $m_πL\\approx4.4$. Hermitian correlation matrices using both single-meson, meson-meson, and tetraquark interpolating operators are used to extract the spectrum of finite-volume stationary states in the appropriate symmetry channels. Hundreds of local and extended tetraquark operators are explored. Determinations of the spectrum in each channel are found to be unreliable without the inclusion of at least one tetraquark operator. For example, the inclusion of tetraquark operators with isospin 1/2 and strangeness 1 quantum numbers reveals the existence of an additional energy level in the $Kη$ sub-system below the $Kη$ threshold. The implications of this on parametrizing the scattering $K$-matrix through a well-known quantization condition to extract properties of the $κ$ and $a_0(980)$ scalar meson resonances are discussed.",
@@ -4934,46 +4657,6 @@
       }
     },
     {
-      "id": "2603.17900v1",
-      "title": "$K π$ scattering as a step towards $B \\to K^* \\ell^+ \\ell^-$ from Lattice QCD",
-      "summary": "Rare $b\\to s\\ell^+\\ell^-$ decays provide some of the most sensitive tests of the Standard Model and require precise and systematically improvable hadronic input from lattice QCD. For the phenomenologically important channel $B\\to K^*\\ell^+\\ell^-$ this entails a first-principles treatment of a resonant $Kπ$ final state together with controlled heavy-quark dynamics. We present the status of a new exploratory lattice calculation that combines a variational determination of finite-volume $Kπ$ states with the $1+J\\to2$ finite-volume formalism to access the relevant matrix elements. The computation is carried out on an RBC/UKQCD domain-wall fermion ensemble with $a^{-1} \\approx 2.7\\,\\mathrm{GeV}$ and employs a dual heavy-quark strategy, using both a relativistic heavy-quark action tuned to the physical $b$ mass and domain-wall heavy masses extrapolating from charm. All correlation functions are computed using (stochastic) distillation, providing a versatile setup that supports a broad range of heavy-to-light transitions into resonant final states. We show first two-point results for the $K^*\\leftrightarrow Kπ$ system and discuss the accessible kinematic region, which allows for a controlled study at high $q^2$. The outlook for extending the calculation to lower $q^2$ and for incorporating effects from charmonium resonances is outlined.",
-      "authors": [
-        "Felix Erben",
-        "Matthew Black",
-        "Peter Boyle",
-        "Matteo Di Carlo",
-        "Vera Gülpers",
-        "Maxwell T. Hansen",
-        "Nelson Pitanga Lachini",
-        "Rajnandini Mukherjee",
-        "Antonin Portelli",
-        "J. Tobias Tsang"
-      ],
-      "pdf": "https://arxiv.org/pdf/2603.17900v1",
-      "link": "https://arxiv.org/abs/2603.17900v1",
-      "published": "2026-03-18T16:33:43Z",
-      "categories": [
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3130955",
-        "inspire_url": "https://inspirehep.net/literature/3130955",
-        "doi": "10.22323/1.518.0245",
-        "publication_info": [
-          {
-            "journal_title": "PoS",
-            "journal_volume": "LATTICE2025",
-            "page_start": "245",
-            "artid": "245",
-            "year": 2026
-          },
-          {}
-        ],
-        "citation_count": 3,
-        "journal_ref": "PoS, LATTICE2025, artid 245, p. 245, 2026"
-      }
-    },
-    {
       "id": "2603.15231v1",
       "title": "Electric Polarizability of Charged Pions from nHYP Four-Point Functions",
       "summary": "Understanding a hadron's electric and magnetic polarizabilities allows one to access internal structural information. Traditionally, the external field two-point function method has been used to calculate polarizabilities. However, recent work has demonstrated the effectiveness of using four-point functions for computing polarizabilities of charged and neutral hadrons. Our previous study on the electric polarizability of the charged pion used a quenched Wilson action on a lattice with pion mass from 1100 MeV to 370 MeV. In this work, we employ a number of improvements, including a dynamical action (nHYP), smaller pion masses (220 MeV and 315 MeV), and a variable lattice size in order to extrapolate to infinite volume. Preliminary results are presented.",
@@ -5007,46 +4690,6 @@
         ],
         "citation_count": 2,
         "journal_ref": "PoS, LATTICE2025, artid 221, p. 221, 2026"
-      }
-    },
-    {
-      "id": "2603.13101v1",
-      "title": "Recent update of nucleon axial-vector charge with the PACS10 superfine lattice",
-      "summary": "We update the results of the nucleon axial-vector charge with the third ensemble of the PACS10 gauge configurations, which are generated by the PACS Collaboration at the physical point with lattice volume larger than $(10\\;{\\rm fm})^4$ and three different lattice spacings, 0.085 fm (coarse), 0.063 fm (fine) and 0.041 fm (superfine). Although the results of the first two ensembles generated at the coarse and fine lattice spacings are published, our study using the third one generated at the superfine lattice spacing is still underway. In this work, the low-energy relations arising from the partially conserved axial-vector current (PCAC) relation are also examined in terms of the nucleon three-point functions to verify whether the lattice QCD data correctly reproduces the physics in the continuum within the statistical accuracy.",
-      "authors": [
-        "Masato Nagatsuka",
-        "Yasumichi Aoki",
-        "Ken-Ichi Ishikawa",
-        "Yoshinobu Kuramashi",
-        "Shoichi Sasaki",
-        "Kohei Sato",
-        "Eigo Shintani",
-        "Ryutaro Tsuji",
-        "Hiromasa Watanabe",
-        "Takeshi Yamazaki"
-      ],
-      "pdf": "https://arxiv.org/pdf/2603.13101v1",
-      "link": "https://arxiv.org/abs/2603.13101v1",
-      "published": "2026-03-13T15:54:33Z",
-      "categories": [
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3129083",
-        "inspire_url": "https://inspirehep.net/literature/3129083",
-        "doi": "10.22323/1.518.0212",
-        "publication_info": [
-          {
-            "journal_title": "PoS",
-            "journal_volume": "LATTICE2025",
-            "page_start": "212",
-            "artid": "212",
-            "year": 2026
-          },
-          {}
-        ],
-        "citation_count": 0,
-        "journal_ref": "PoS, LATTICE2025, artid 212, p. 212, 2026"
       }
     },
     {
