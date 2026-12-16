@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T02:22:17.460041+00:00Z",
-  "count": 229,
+  "generated": "2026-12-16T17:00:27.004250+00:00Z",
+  "count": 231,
   "publications": [
     {
       "id": "2612.23631v1",
@@ -17,7 +17,12 @@
         "hep-lat",
         "hep-ph",
         "nucl-th"
-      ]
+      ],
+      "inspire": {
+        "control_number": "3243110",
+        "inspire_url": "https://inspirehep.net/literature/3243110",
+        "citation_count": 0
+      }
     },
     {
       "id": "2612.23284v1",
@@ -35,7 +40,12 @@
       "categories": [
         "hep-ph",
         "hep-lat"
-      ]
+      ],
+      "inspire": {
+        "control_number": "3243066",
+        "inspire_url": "https://inspirehep.net/literature/3243066",
+        "citation_count": 0
+      }
     },
     {
       "id": "2612.22533v1",
@@ -53,7 +63,12 @@
       "categories": [
         "hep-ph",
         "hep-lat"
-      ]
+      ],
+      "inspire": {
+        "control_number": "3242900",
+        "inspire_url": "https://inspirehep.net/literature/3242900",
+        "citation_count": 0
+      }
     },
     {
       "id": "2612.21178v1",
