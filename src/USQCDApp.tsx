@@ -774,7 +774,7 @@ function ResourcesSection() {
               <ul className="mt-3 space-y-2 text-sm">
                 <li><strong>Jefferson Lab (JLab):</strong> <a className="text-sky-600" href="https://lqcd.jlab.org/lqcd/home" target="_blank" rel="noreferrer">lqcd.jlab.org</a></li>
                 <li><strong>Fermilab (FNAL):</strong> <a className="text-sky-600" href="https://computing.fnal.gov/lqcd/" target="_blank" rel="noreferrer">computing.fnal.gov/lqcd</a></li>
-                <li><strong>Brookhaven (BNL):</strong> <a className="text-sky-600" href="https://www.sdcc.bnl.gov" target="_blank" rel="noreferrer">sdcc.bnl.gov</a></li>
+                <li><strong>Brookhaven (BNL):</strong> <a className="text-sky-600" href="https://www.sdcc.bnl.gov/lqcd/" target="_blank" rel="noreferrer">sdcc.bnl.gov/lqcd/</a></li>
               </ul>
             </div>
 
