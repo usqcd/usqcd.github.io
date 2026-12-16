@@ -1,7 +1,110 @@
 {
-  "generated": "2026-12-15T01:11:14.104971+00:00Z",
-  "count": 226,
+  "generated": "2026-12-16T02:22:17.412713+00:00Z",
+  "count": 229,
   "publications": [
+    {
+      "id": "2612.23631v1",
+      "title": "Field-space estimators for magnetic polarizabilities: validation and the neutron in quenched lattice QCD",
+      "summary": "We study the extraction of magnetic polarizabilities from background-field lattice correlators with field-space estimators: fixed linear combinations of the energy shifts at several field strengths (our three-field estimator cancels the $B^4$ and $B^6$ terms exactly), and weight-free null tests of the assumed field response. We apply them to the neutron on archival quenched correlators ($24^3\\times48$, $β=6.0$, $m_π=338$-$693$ MeV) and draw three methodological conclusions. First, the stencils combine several fields at almost no cost in precision, and their null test exposes an artifact of the arithmetic spin average in the archival recipe that roughly doubles the apparent $β_M$. Second, a plateau in the nucleon mass does not imply a plateau in the polarizability: the field-even shift keeps rising with Euclidean time, the rise is carried by the $B^2$ coefficient at every field, and the field response of the $Δ$ correlators supports its interpretation as field-induced mixing with the $Δ^0$. Third, correcting for the admixture requires transferring it from the $Δ^0$ channel to the neutron; we show with mock data how this transfer can fail and how paired neutron-side fits detect the failure. As a worked example, a two-level correction with mock-based bias removal gives conditional estimates $β_n=3.24(26)^{+0.17}_{-0.20}(52)$ at $m_π=338$ MeV and $3.73(21)^{+0.17}_{-0.20}(60)$ at 693 MeV in units of $10^{-4}$ fm$^3$ (statistical, analysis systematic within the two-level time model, scale). The analysis errors do not include an unresolved dependence on the temporal model: neutron-only fits starting later lie higher, and the window pattern at 693 MeV is not reproduced by two of our three baseline mock models. The values are responses of this quenched, heavy-pion, single-volume setup with walls about 1 fm from the source, and are not extrapolated.",
+      "authors": [
+        "Scott Moerschbacher",
+        "Frank X. Lee"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.23631v1",
+      "link": "https://arxiv.org/abs/2612.23631v1",
+      "published": "2026-12-15T03:05:07Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph",
+        "nucl-th"
+      ]
+    },
+    {
+      "id": "2612.23284v1",
+      "title": "One-loop matching of Coulomb-gauge quasi-generalized parton distributions",
+      "summary": "We formulate flavor-nonsinglet quasi generalized parton distributions (GPDs) using equal-time Coulomb-gauge correlators and determine their one-loop matching {to the light-cone GPDs} for the unpolarized, helicity, and transversity channels within large-momentum effective theory. In the forward and crossed limits, the off-forward matching kernels reduce to {those} for the Coulomb-gauge quasi parton distribution function and {meson} distribution amplitude, respectively. Complementing the momentum-space results, {our} direct calculation in coordinate space reveals a nontrivial dependence of the Coulomb-gauge matching kernels on the partonic longitudinal momentum, in addition to the short-distance separation. These results provide the theoretical foundation for lattice QCD calculations of GPDs using the Coulomb-gauge approach.",
+      "authors": [
+        "Wei-Yang Liu",
+        "Swagato Mukherjee",
+        "Fei Yao",
+        "Yong Zhao"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.23284v1",
+      "link": "https://arxiv.org/abs/2612.23284v1",
+      "published": "2026-12-14T20:21:06Z",
+      "categories": [
+        "hep-ph",
+        "hep-lat"
+      ]
+    },
+    {
+      "id": "2612.22533v1",
+      "title": "One-loop leading-twist matching kernel for quasi and pseudo gluon GPDs for arbitrary Lorentz indices",
+      "summary": "We present a one-loop calculation of the perturbative matching kernels for off-forward gluon matrix elements with all Lorentz indices kept open, providing a crucial step toward first-principles determinations of gluon generalized parton distributions (GPDs) in lattice QCD. We compute the next-to-leading-order matching kernels connecting quasi and pseudo distributions to their leading-twist light-cone counterparts in both momentum and coordinate space. Our calculation extends previous off-forward results restricted to specific index combinations and forward calculations involving all indices, enabling the systematic construction of projections onto gluon GPDs with potentially reduced higher-twist contamination. In the forward limit, our results agree with the recent calculation of Monahan and Neumann and confirm a finite discrepancy with the coordinate-space matching kernels of Balitsky, Morris, and Radyushkin. We also recover the independent off-forward results of Yao, Ji, and Zhang for their specific gluon operator. Our results establish a general perturbative matching framework for lattice QCD calculations of gluon GPDs, advancing the study of the three-dimensional gluonic structure and mechanical properties of hadrons.",
+      "authors": [
+        "Yao Ji",
+        "Jakob Schoenleber",
+        "Raza Sabbir Sufian",
+        "Sergey Syritsyn"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.22533v1",
+      "link": "https://arxiv.org/abs/2612.22533v1",
+      "published": "2026-12-14T15:44:20Z",
+      "categories": [
+        "hep-ph",
+        "hep-lat"
+      ]
+    },
+    {
+      "id": "2612.21178v1",
+      "title": "$2+1$D SU$(2)$ Gauge Theory with Dynamical Matter via Intelligent Hardware-Efficient Quantum Computing",
+      "summary": "SU$(2)$ gauge theory in $2+1$D provides a minimal setting for confinement and string breaking with electric flux and magnetic plaquette dynamics. Using a physics-informed and AI-assisted workflow, we compute real-time flux-string dynamics with dynamical fermions on IBM's superconducting processors with remarkable precision. Gauge-invariant measurements track string evolution between static charges at opposite lattice corners, with simultaneous screening and vanishing flux on all links signaling string breaking. We benchmark against exact evolution in the full gauge-invariant sectors after electric flux truncation and examine higher flux cutoffs. Our workflow combines Krylov reduction with direct circuit synthesis, avoiding Trotterization errors, while circuit optimization reduces native \\gate{CZ} counts by $61$--$73\\%$ for the joint measurement on one and two plaquettes. This lays the groundwork for AI-assisted quantum computations of quantum chromodynamics, where rising classical costs motivate the pursuit of quantum advantage.",
+      "authors": [
+        "Paulo F. Bedaque",
+        "Juan Antonio Gil Fraile",
+        "Md Habib E Islam",
+        "Taku Izubuchi",
+        "Methun Kamruzzaman",
+        "Raza Sabbir Sufian",
+        "Kwangmin Yu"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.21178v1",
+      "link": "https://arxiv.org/abs/2612.21178v1",
+      "published": "2026-12-13T21:30:27Z",
+      "categories": [
+        "hep-lat",
+        "hep-th",
+        "quant-ph"
+      ],
+      "inspire": {
+        "control_number": "3242555",
+        "inspire_url": "https://inspirehep.net/literature/3242555",
+        "citation_count": 0
+      }
+    },
+    {
+      "id": "2612.19261v1",
+      "title": "Primitive Quantum Gates for Lattice Gauge Theories with Fermions",
+      "summary": "Quantum simulations of lattice gauge theories require fermionic interactions. In this work, we enumerate a set of group- and digitization-agnostic primitive gates for simulating the gauge-invariant interactions included in common lattice gauge theory Hamiltonians for Wilson and staggered fermions. Using multiple discrete subgroup approximations as an example, we explicitly construct these gates for SU(2) and SU(3) and provide resource estimates for fault-tolerant quantum simulations. For a fiducial $3d$ simulation on a $10^3$ lattice with 50 Trotter steps and one fermion flavor, the necessary resources are between $7.6\\times10^{8}$ and $3.7\\times10^{10}$ T gates with staggered fermions and between $2.6\\times10^{9}$ and $8.7\\times10^{10}$ T gates with Wilson fermions, depending on the subgroup.",
+      "authors": [
+        "Luis Hidalgo",
+        "Edison M. Murairi",
+        "Henry Lamm",
+        "Erik J. Gustafson"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.19261v1",
+      "link": "https://arxiv.org/abs/2612.19261v1",
+      "published": "2026-12-11T19:00:07Z",
+      "categories": [
+        "hep-lat",
+        "quant-ph"
+      ],
+      "inspire": {
+        "control_number": "3242311",
+        "inspire_url": "https://inspirehep.net/literature/3242311",
+        "citation_count": 0
+      }
+    },
     {
       "id": "2612.17273v1",
       "title": "Neural Wavefunctions in Quantum Field Theory II: Spontaneous Symmetry Breaking",
@@ -796,7 +899,7 @@
       "inspire": {
         "control_number": "3226123",
         "inspire_url": "https://inspirehep.net/literature/3226123",
-        "citation_count": 1
+        "citation_count": 2
       }
     },
     {
@@ -837,7 +940,7 @@
       }
     },
     {
-      "id": "2611.00214v1",
+      "id": "2611.00214v2",
       "title": "Quantum Simulation of Hadronization: From String Breaking to Event Generation",
       "summary": "High-energy collisions produce large numbers of quarks and gluons that are bound into hadrons by the confining interactions of quantum chromodynamics (QCD). This hadronization process is intrinsically real-time and non-perturbative. Event generators describe hadronization using phenomenological models with parameters fitted to data rather than calculated from QCD. Uncertainties in these models limit the precision of certain measurements at the Large Hadron Collider. Quantum computers could enable first-principles simulations of these dynamics. Existing quantum simulations of gauge theories have demonstrated string-breaking dynamics. This white paper summarizes the conclusions of the InQubator for Quantum Simulation workshop \\textit{From String Dynamics to Event Generation with Quantum Simulation}. We develop a roadmap for extending these simulations to inform phenomenological models of hadronization. A sequence of toy models is proposed for connecting current quantum simulations to QCD. The observables that should be extracted are listed, and the challenges that separate present simulations from quantitative predictions are identified. We propose a staged program in which quantum simulations first provide qualitative modifications to event generators and later provide quantitative input.",
       "authors": [
@@ -864,8 +967,8 @@
         "Xiaojun Yao",
         "Nikita A. Zemlevskiy"
       ],
-      "pdf": "https://arxiv.org/pdf/2611.00214v1",
-      "link": "https://arxiv.org/abs/2611.00214v1",
+      "pdf": "https://arxiv.org/pdf/2611.00214v2",
+      "link": "https://arxiv.org/abs/2611.00214v2",
       "published": "2026-10-30T18:00:19Z",
       "categories": [
         "hep-ph",
@@ -876,7 +979,7 @@
       "inspire": {
         "control_number": "3221770",
         "inspire_url": "https://inspirehep.net/literature/3221770",
-        "citation_count": 4
+        "citation_count": 5
       }
     },
     {
@@ -1113,7 +1216,7 @@
       "inspire": {
         "control_number": "3216316",
         "inspire_url": "https://inspirehep.net/literature/3216316",
-        "citation_count": 2
+        "citation_count": 3
       }
     },
     {
@@ -1584,7 +1687,7 @@
       "inspire": {
         "control_number": "3207145",
         "inspire_url": "https://inspirehep.net/literature/3207145",
-        "citation_count": 10
+        "citation_count": 11
       }
     },
     {
@@ -2047,7 +2150,7 @@
       "inspire": {
         "control_number": "3194679",
         "inspire_url": "https://inspirehep.net/literature/3194679",
-        "citation_count": 5
+        "citation_count": 6
       }
     },
     {
@@ -2412,7 +2515,7 @@
       "inspire": {
         "control_number": "3184910",
         "inspire_url": "https://inspirehep.net/literature/3184910",
-        "citation_count": 4
+        "citation_count": 5
       }
     },
     {
@@ -2810,7 +2913,18 @@
       "inspire": {
         "control_number": "3179592",
         "inspire_url": "https://inspirehep.net/literature/3179592",
-        "citation_count": 1
+        "doi": "10.1103/n6pm-nxzm",
+        "publication_info": [
+          {
+            "journal_title": "Phys.Rev.D",
+            "journal_volume": "114",
+            "artid": "114024",
+            "year": 2026,
+            "journal_issue": "11"
+          }
+        ],
+        "citation_count": 1,
+        "journal_ref": "Phys.Rev.D, 114, artid 114024, 2026"
       }
     },
     {
@@ -3206,7 +3320,7 @@
       "inspire": {
         "control_number": "3170820",
         "inspire_url": "https://inspirehep.net/literature/3170820",
-        "citation_count": 1
+        "citation_count": 2
       }
     },
     {
@@ -3672,7 +3786,7 @@
             "journal_issue": "7"
           }
         ],
-        "citation_count": 5,
+        "citation_count": 6,
         "journal_ref": "Phys.Rev.D, 114, artid 074506, 2026"
       }
     },
@@ -4511,7 +4625,7 @@
       "inspire": {
         "control_number": "3137591",
         "inspire_url": "https://inspirehep.net/literature/3137591",
-        "citation_count": 5
+        "citation_count": 6
       }
     },
     {
@@ -4663,7 +4777,7 @@
       "inspire": {
         "control_number": "3136536",
         "inspire_url": "https://inspirehep.net/literature/3136536",
-        "citation_count": 23
+        "citation_count": 24
       }
     },
     {
@@ -5401,43 +5515,6 @@
         ],
         "citation_count": 19,
         "journal_ref": "Phys.Rev.D, 114, artid 014513, 2026"
-      }
-    },
-    {
-      "id": "2603.02739v1",
-      "title": "Tensor renormalization group approach to the $O(2)$ models via symmetry-twisted partition functions",
-      "summary": "We investigate critical phenomena in the $O(2)$ models using symmetry-twisted partition functions that can be efficiently computed within the tensor renormalization group framework. We first demonstrate, taking the three-dimensional model as an example, that symmetry-twisted partition functions detect the spontaneous breaking of global continuous symmetry. We then consider the same model in two dimensions, where the Berezinskii--Kosterlitz--Thouless (BKT) transition occurs. Since symmetry-twisted partition functions directly provide the helicity modulus at a finite twist angle, we determine the BKT transition point. These results are presented based on Ref.~\\cite{Akiyama:2026dzg}. Finally, in addition to the original paper~\\cite{Akiyama:2026dzg}, we apply this approach to the two-dimensional generalized $O(2)$ model and confirm that it successfully identifies the phase transitions between the ferromagnetic and nematic phases, as well as between the nematic and paramagnetic phases.",
-      "authors": [
-        "Shinichiro Akiyama",
-        "Raghav G. Jha",
-        "Jun Maeda",
-        "Yuya Tanizaki",
-        "Judah Unmuth-Yockey"
-      ],
-      "pdf": "https://arxiv.org/pdf/2603.02739v1",
-      "link": "https://arxiv.org/abs/2603.02739v1",
-      "published": "2026-03-03T08:41:57Z",
-      "categories": [
-        "hep-lat",
-        "cond-mat.stat-mech",
-        "hep-th"
-      ],
-      "inspire": {
-        "control_number": "3125292",
-        "inspire_url": "https://inspirehep.net/literature/3125292",
-        "doi": "10.22323/1.518.0157",
-        "publication_info": [
-          {
-            "journal_title": "PoS",
-            "journal_volume": "LATTICE2025",
-            "page_start": "157",
-            "artid": "157",
-            "year": 2026
-          },
-          {}
-        ],
-        "citation_count": 0,
-        "journal_ref": "PoS, LATTICE2025, artid 157, p. 157, 2026"
       }
     },
     {
@@ -6391,31 +6468,6 @@
         "control_number": "3098334",
         "inspire_url": "https://inspirehep.net/literature/3098334",
         "citation_count": 0
-      }
-    },
-    {
-      "id": "2601.02681v2",
-      "title": "Tensor renormalization group approach to critical phenomena via symmetry-twisted partition functions",
-      "summary": "The locality of field theories strongly constrains the possible behaviors of symmetry-twisted partition functions, and thus they serve as order parameters to detect low-energy realizations of global symmetries, such as spontaneous symmetry breaking (SSB). We demonstrate that the tensor renormalization group (TRG) offers an efficient framework to compute the symmetry-twisted partition functions, which enables us to detect the symmetry-breaking transition and also to study associated critical phenomena. As concrete examples of SSB, we investigate the two-dimensional (2D) classical Ising model and the three-dimensional (3D) classical $O(2)$ nonlinear sigma model, and we identify their critical points solely from the twisted partition function. By employing the finite-size scaling argument, we find the critical temperature $T_c=2.2017(2)$ with the critical exponent $ν= 0.663(33)$ for the 3D $O(2)$ model. In addition, we also study the Berezinskii-Kosterlitz-Thouless (BKT) criticality of the 2D classical $O(2)$ model by extracting the helicity modulus from the twisted partition functions, and we obtain the BKT transition temperature, $T_{\\mathrm{BKT}}=0.8928(2)$.",
-      "authors": [
-        "Shinichiro Akiyama",
-        "Raghav G. Jha",
-        "Jun Maeda",
-        "Yuya Tanizaki",
-        "Judah Unmuth-Yockey"
-      ],
-      "pdf": "https://arxiv.org/pdf/2601.02681v2",
-      "link": "https://arxiv.org/abs/2601.02681v2",
-      "published": "2026-01-06T03:27:16Z",
-      "categories": [
-        "hep-lat",
-        "cond-mat.stat-mech",
-        "hep-th"
-      ],
-      "inspire": {
-        "control_number": "3097575",
-        "inspire_url": "https://inspirehep.net/literature/3097575",
-        "citation_count": 1
       }
     },
     {

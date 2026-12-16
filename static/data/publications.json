@@ -1,128 +1,107 @@
 {
-  "generated": "2026-12-15T01:11:14.169560+00:00Z",
-  "count": 226,
+  "generated": "2026-12-16T02:22:17.460041+00:00Z",
+  "count": 229,
   "publications": [
     {
-      "id": "2612.17273v1",
-      "title": "Neural Wavefunctions in Quantum Field Theory II: Spontaneous Symmetry Breaking",
-      "summary": "We use Variational Monte Carlo with Neural Quantum States (NQS) to study real scalar $φ^4$ theory in $1+1$ dimensions with a lattice regulator and take its continuum limit. In the continuum limit, divergent short-wavelength contributions to the energy eclipse long-wavelength contributions, which is one of the key challenges of the variational method in continuum quantum field theories. We overcome this obstacle by developing a coarse-graining procedure for the NQS that enables more efficient optimization of the variational wavefunction at long wavelengths. With this new ansatz, we are able to compute continuum observables in the symmetric and broken phases, locate the continuum critical point separating the two phases, and determine critical exponents.",
+      "id": "2612.23631v1",
+      "title": "Field-space estimators for magnetic polarizabilities: validation and the neutron in quenched lattice QCD",
+      "summary": "We study the extraction of magnetic polarizabilities from background-field lattice correlators with field-space estimators: fixed linear combinations of the energy shifts at several field strengths (our three-field estimator cancels the $B^4$ and $B^6$ terms exactly), and weight-free null tests of the assumed field response. We apply them to the neutron on archival quenched correlators ($24^3\\times48$, $β=6.0$, $m_π=338$-$693$ MeV) and draw three methodological conclusions. First, the stencils combine several fields at almost no cost in precision, and their null test exposes an artifact of the arithmetic spin average in the archival recipe that roughly doubles the apparent $β_M$. Second, a plateau in the nucleon mass does not imply a plateau in the polarizability: the field-even shift keeps rising with Euclidean time, the rise is carried by the $B^2$ coefficient at every field, and the field response of the $Δ$ correlators supports its interpretation as field-induced mixing with the $Δ^0$. Third, correcting for the admixture requires transferring it from the $Δ^0$ channel to the neutron; we show with mock data how this transfer can fail and how paired neutron-side fits detect the failure. As a worked example, a two-level correction with mock-based bias removal gives conditional estimates $β_n=3.24(26)^{+0.17}_{-0.20}(52)$ at $m_π=338$ MeV and $3.73(21)^{+0.17}_{-0.20}(60)$ at 693 MeV in units of $10^{-4}$ fm$^3$ (statistical, analysis systematic within the two-level time model, scale). The analysis errors do not include an unresolved dependence on the temporal model: neutron-only fits starting later lie higher, and the window pattern at 693 MeV is not reproduced by two of our three baseline mock models. The values are responses of this quenched, heavy-pion, single-volume setup with walls about 1 fm from the source, and are not extrapolated.",
       "authors": [
-        "Paulo F. Bedaque",
-        "Hersh Kumar",
-        "Suryansh Rajawat",
-        "Gregory W. Ridgway"
+        "Scott Moerschbacher",
+        "Frank X. Lee"
       ],
-      "pdf": "https://arxiv.org/pdf/2612.17273v1",
-      "link": "https://arxiv.org/abs/2612.17273v1",
-      "published": "2026-12-10T18:42:11Z",
+      "pdf": "https://arxiv.org/pdf/2612.23631v1",
+      "link": "https://arxiv.org/abs/2612.23631v1",
+      "published": "2026-12-15T03:05:07Z",
       "categories": [
         "hep-lat",
         "hep-ph",
-        "quant-ph"
-      ],
-      "inspire": {
-        "control_number": "3241165",
-        "inspire_url": "https://inspirehep.net/literature/3241165",
-        "citation_count": 0
-      }
-    },
-    {
-      "id": "2612.15940v1",
-      "title": "Quantum computation of $NN$ scattering in 1+1D à la RESOs",
-      "summary": "We present a detailed account of the first implementation of real-time estimators for scattering observables (RESOs) on quantum hardware, whose results were previously presented in Ref. arXiv:2609.31889. We study a one-dimensional analog of the pionless effective field theory of nucleons, tuned to introduce a bound deuteron state. The theory is placed in a discretized periodic finite volume, allowing for an efficient representation of the Hamiltonian that is amenable to simulating real-time evolution in terms of a circuit acting on qubits. After Trotterizing the time-evolution operator, we evaluate real-time correlators of this theory using IBM's quantum computer. The calculation is performed for a range of volumes requiring up to 109 qubits. After Fourier transforming the spacetime correlators and averaging over three total momenta, we obtain physical scattering amplitudes from the ratio of the real and imaginary parts of the correlator. The results are benchmarked with analytic and classical computing determinations of these correlation functions using the same regulators. The quantum hardware results agree with the continuum results in the kinematic region where discretization and Trotterization errors are expected to be within 25%.",
-      "authors": [
-        "Ivan M. Burbano",
-        "Anthony N. Ciavarella",
-        "Thomas R. Richardson",
-        "Ermal Rrapaj",
-        "Raúl A. Briceño",
-        "André Walker-Loud"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.15940v1",
-      "link": "https://arxiv.org/abs/2612.15940v1",
-      "published": "2026-12-10T00:42:46Z",
-      "categories": [
-        "quant-ph",
-        "hep-lat",
         "nucl-th"
-      ],
-      "inspire": {
-        "control_number": "3240979",
-        "inspire_url": "https://inspirehep.net/literature/3240979",
-        "citation_count": 0
-      }
+      ]
     },
     {
-      "id": "2612.14556v1",
-      "title": "Pseudoscalar Systems below 2.6 GeV from Lattice QCD with $N_f=1$ Strange Quarks",
-      "summary": "The spectrum of pseudoscalar systems below 2.6 GeV is investigated in lattice QCD with one flavor of dynamical strange quarks. We introduce interpolating operators resembling $s\\bar{s}$ mesons, glueballs, and the two- or three-meson systems permitted in the pseudoscalar channel, from which the energy eigenstates and their operator couplings are derived. A state $X$ of a mass about 2.6 GeV couples almost exclusively to the pseudoscalar gluonic operator, but couples little to $s\\bar{s}$ and multi-meson operators. In this sense, the state $X$ is dominated by the lowest pseudoscalar glueball and has little $s\\bar{s}$ component. If $X(2370)$ observed by BESIII corresponds to the $X$ state, its isolated appearance and its decay properties can be understood. Its much larger production rate than that of the pure pseudoscalar glueball is attributed to the glueball-charmonium mixing. This work serves as a proof-of-concept study and the systematic uncertainties need to be under control by more sophisticated lattice setups.",
+      "id": "2612.23284v1",
+      "title": "One-loop matching of Coulomb-gauge quasi-generalized parton distributions",
+      "summary": "We formulate flavor-nonsinglet quasi generalized parton distributions (GPDs) using equal-time Coulomb-gauge correlators and determine their one-loop matching {to the light-cone GPDs} for the unpolarized, helicity, and transversity channels within large-momentum effective theory. In the forward and crossed limits, the off-forward matching kernels reduce to {those} for the Coulomb-gauge quasi parton distribution function and {meson} distribution amplitude, respectively. Complementing the momentum-space results, {our} direct calculation in coordinate space reveals a nontrivial dependence of the Coulomb-gauge matching kernels on the partonic longitudinal momentum, in addition to the short-distance separation. These results provide the theoretical foundation for lattice QCD calculations of GPDs using the Coulomb-gauge approach.",
       "authors": [
-        "Qingyang Liu",
-        "Ying Chen",
-        "Long-Cheng Gui",
-        "Ming Gong",
-        "Wei Sun"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.14556v1",
-      "link": "https://arxiv.org/abs/2612.14556v1",
-      "published": "2026-12-09T08:28:07Z",
-      "categories": [
-        "hep-lat",
-        "hep-ph"
-      ],
-      "inspire": {
-        "control_number": "3240492",
-        "inspire_url": "https://inspirehep.net/literature/3240492",
-        "citation_count": 0
-      }
-    },
-    {
-      "id": "2612.11254v1",
-      "title": "Unpolarized, Helicity, and Transversity TMDPDFs of Proton: Lattice QCD results with Chiral Fermions at Physical Quark Masses",
-      "summary": "We determine the proton isovector transverse-momentum-dependent parton distribution functions (TMDPDFs) in the unpolarized, helicity, and transversity channels from lattice QCD at physical quark masses. The nonperturbative Coulomb-gauge-fixed quasi-TMD beam functions are perturbatively matched to light-cone distributions using the nonperturbative Collins-Soper kernel, extracted from pion quasi-TMD wave functions, and the nonperturbative intrinsic soft function, obtained by combining those wave functions with a large-momentum pion form factor. All physical results are obtained using a unitary chiral-fermion setup for the same $2+1$-flavor physical-mass domain-wall fermion ensemble, reaching a transverse separation $b_T$ as large as 1.25 fm or $(160\\ {\\rm MeV})^{-1}$. For moderate values of longitudinal-momentum fraction $x$, all three TMDPDFs exhibit similar falloff in $b_T$, despite their different magnitudes. The soft-function-subtracted TMDPDFs show an exponential decay for large $b_T$. At small-$b_T$ behavior of the TMDPDF is constrained through perturbative matching to the corresponding collinear PDF, which is computed using the same lattice QCD setup. These allow us to obtain the transverse-momentum ($k_T$) dependence of TMDPDFs. The resulting TMDPDFs provide the first complete lattice QCD calculations of spin-dependent three-dimensional momentum structures of proton, where all the necessary nonperturbative ingredients are computed using the same unitary physical-mass setup.",
-      "authors": [
-        "Xiang Gao",
-        "Jinchen He",
+        "Wei-Yang Liu",
         "Swagato Mukherjee",
-        "Peter Petreczky",
+        "Fei Yao",
         "Yong Zhao"
       ],
-      "pdf": "https://arxiv.org/pdf/2612.11254v1",
-      "link": "https://arxiv.org/abs/2612.11254v1",
-      "published": "2026-12-07T15:06:45Z",
+      "pdf": "https://arxiv.org/pdf/2612.23284v1",
+      "link": "https://arxiv.org/abs/2612.23284v1",
+      "published": "2026-12-14T20:21:06Z",
+      "categories": [
+        "hep-ph",
+        "hep-lat"
+      ]
+    },
+    {
+      "id": "2612.22533v1",
+      "title": "One-loop leading-twist matching kernel for quasi and pseudo gluon GPDs for arbitrary Lorentz indices",
+      "summary": "We present a one-loop calculation of the perturbative matching kernels for off-forward gluon matrix elements with all Lorentz indices kept open, providing a crucial step toward first-principles determinations of gluon generalized parton distributions (GPDs) in lattice QCD. We compute the next-to-leading-order matching kernels connecting quasi and pseudo distributions to their leading-twist light-cone counterparts in both momentum and coordinate space. Our calculation extends previous off-forward results restricted to specific index combinations and forward calculations involving all indices, enabling the systematic construction of projections onto gluon GPDs with potentially reduced higher-twist contamination. In the forward limit, our results agree with the recent calculation of Monahan and Neumann and confirm a finite discrepancy with the coordinate-space matching kernels of Balitsky, Morris, and Radyushkin. We also recover the independent off-forward results of Yao, Ji, and Zhang for their specific gluon operator. Our results establish a general perturbative matching framework for lattice QCD calculations of gluon GPDs, advancing the study of the three-dimensional gluonic structure and mechanical properties of hadrons.",
+      "authors": [
+        "Yao Ji",
+        "Jakob Schoenleber",
+        "Raza Sabbir Sufian",
+        "Sergey Syritsyn"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.22533v1",
+      "link": "https://arxiv.org/abs/2612.22533v1",
+      "published": "2026-12-14T15:44:20Z",
+      "categories": [
+        "hep-ph",
+        "hep-lat"
+      ]
+    },
+    {
+      "id": "2612.21178v1",
+      "title": "$2+1$D SU$(2)$ Gauge Theory with Dynamical Matter via Intelligent Hardware-Efficient Quantum Computing",
+      "summary": "SU$(2)$ gauge theory in $2+1$D provides a minimal setting for confinement and string breaking with electric flux and magnetic plaquette dynamics. Using a physics-informed and AI-assisted workflow, we compute real-time flux-string dynamics with dynamical fermions on IBM's superconducting processors with remarkable precision. Gauge-invariant measurements track string evolution between static charges at opposite lattice corners, with simultaneous screening and vanishing flux on all links signaling string breaking. We benchmark against exact evolution in the full gauge-invariant sectors after electric flux truncation and examine higher flux cutoffs. Our workflow combines Krylov reduction with direct circuit synthesis, avoiding Trotterization errors, while circuit optimization reduces native \\gate{CZ} counts by $61$--$73\\%$ for the joint measurement on one and two plaquettes. This lays the groundwork for AI-assisted quantum computations of quantum chromodynamics, where rising classical costs motivate the pursuit of quantum advantage.",
+      "authors": [
+        "Paulo F. Bedaque",
+        "Juan Antonio Gil Fraile",
+        "Md Habib E Islam",
+        "Taku Izubuchi",
+        "Methun Kamruzzaman",
+        "Raza Sabbir Sufian",
+        "Kwangmin Yu"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.21178v1",
+      "link": "https://arxiv.org/abs/2612.21178v1",
+      "published": "2026-12-13T21:30:27Z",
       "categories": [
         "hep-lat",
-        "hep-ph",
-        "nucl-th"
+        "hep-th",
+        "quant-ph"
       ],
       "inspire": {
-        "control_number": "3239605",
-        "inspire_url": "https://inspirehep.net/literature/3239605",
+        "control_number": "3242555",
+        "inspire_url": "https://inspirehep.net/literature/3242555",
         "citation_count": 0
       }
     },
     {
-      "id": "2612.09134v1",
-      "title": "Collective energy transport in the Schwinger model from tensor networks",
-      "summary": "We investigate the real-time propagation of energy following localized perturbations of the vacuum in the massless one flavor Schwinger model using matrix product states. Combined with analytical predictions from bosonization, we study how microscopic current excitations build the collective stress response. At finite gauge coupling, the continuum extrapolated energy flux agrees with the contribution of two Schwinger bosons, with mass dependent dispersion producing increasing departures from the conformal prediction at larger propagation distances. As the coupling decreases, the response approaches the conformal stress kernel encoded by the Polyakov action, which admits a description through exchange of a collective scalar associated with the trace anomaly. We further probe the relation between current and stress excitations by applying two ordered current pulses and measuring the induced energy flux. The resulting mixed response depends on the momentum sharing between the pulses, with characteristic frequencies and relative amplitudes consistent with the bosonized prediction. These results provide a novel real-time test of the relation between current bosonization and collective energy transport in a gauge theory.",
+      "id": "2612.19261v1",
+      "title": "Primitive Quantum Gates for Lattice Gauge Theories with Fermions",
+      "summary": "Quantum simulations of lattice gauge theories require fermionic interactions. In this work, we enumerate a set of group- and digitization-agnostic primitive gates for simulating the gauge-invariant interactions included in common lattice gauge theory Hamiltonians for Wilson and staggered fermions. Using multiple discrete subgroup approximations as an example, we explicitly construct these gates for SU(2) and SU(3) and provide resource estimates for fault-tolerant quantum simulations. For a fiducial $3d$ simulation on a $10^3$ lattice with 50 Trotter steps and one fermion flavor, the necessary resources are between $7.6\\times10^{8}$ and $3.7\\times10^{10}$ T gates with staggered fermions and between $2.6\\times10^{9}$ and $8.7\\times10^{10}$ T gates with Wilson fermions, depending on the subgroup.",
       "authors": [
-        "João Barata",
-        "Swagato Mukherjee",
-        "Andrey V. Sadofyev",
-        "Curtis Zhou"
+        "Luis Hidalgo",
+        "Edison M. Murairi",
+        "Henry Lamm",
+        "Erik J. Gustafson"
       ],
-      "pdf": "https://arxiv.org/pdf/2612.09134v1",
-      "link": "https://arxiv.org/abs/2612.09134v1",
-      "published": "2026-12-05T19:24:54Z",
+      "pdf": "https://arxiv.org/pdf/2612.19261v1",
+      "link": "https://arxiv.org/abs/2612.19261v1",
+      "published": "2026-12-11T19:00:07Z",
       "categories": [
-        "hep-ph",
         "hep-lat",
-        "nucl-th",
         "quant-ph"
       ],
       "inspire": {
-        "control_number": "3239130",
-        "inspire_url": "https://inspirehep.net/literature/3239130",
+        "control_number": "3242311",
+        "inspire_url": "https://inspirehep.net/literature/3242311",
         "citation_count": 0
       }
     }
