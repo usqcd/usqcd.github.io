@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T02:22:17.412713+00:00Z",
-  "count": 229,
+  "generated": "2026-12-16T17:00:26.950472+00:00Z",
+  "count": 231,
   "publications": [
     {
       "id": "2612.23631v1",
@@ -17,7 +17,12 @@
         "hep-lat",
         "hep-ph",
         "nucl-th"
-      ]
+      ],
+      "inspire": {
+        "control_number": "3243110",
+        "inspire_url": "https://inspirehep.net/literature/3243110",
+        "citation_count": 0
+      }
     },
     {
       "id": "2612.23284v1",
@@ -35,7 +40,12 @@
       "categories": [
         "hep-ph",
         "hep-lat"
-      ]
+      ],
+      "inspire": {
+        "control_number": "3243066",
+        "inspire_url": "https://inspirehep.net/literature/3243066",
+        "citation_count": 0
+      }
     },
     {
       "id": "2612.22533v1",
@@ -53,7 +63,12 @@
       "categories": [
         "hep-ph",
         "hep-lat"
-      ]
+      ],
+      "inspire": {
+        "control_number": "3242900",
+        "inspire_url": "https://inspirehep.net/literature/3242900",
+        "citation_count": 0
+      }
     },
     {
       "id": "2612.21178v1",
@@ -201,7 +216,7 @@
       "inspire": {
         "control_number": "3239605",
         "inspire_url": "https://inspirehep.net/literature/3239605",
-        "citation_count": 0
+        "citation_count": 1
       }
     },
     {
@@ -832,7 +847,7 @@
       "inspire": {
         "control_number": "3226653",
         "inspire_url": "https://inspirehep.net/literature/3226653",
-        "citation_count": 2
+        "citation_count": 3
       }
     },
     {
@@ -853,7 +868,7 @@
       "inspire": {
         "control_number": "3226417",
         "inspire_url": "https://inspirehep.net/literature/3226417",
-        "citation_count": 0
+        "citation_count": 1
       }
     },
     {
@@ -1050,7 +1065,7 @@
         "publication_info": [
           {}
         ],
-        "citation_count": 1
+        "citation_count": 2
       }
     },
     {
@@ -1248,7 +1263,7 @@
             "year": 2027
           }
         ],
-        "citation_count": 2,
+        "citation_count": 3,
         "journal_ref": "Prog.Part.Nucl.Phys., 152, artid 104274, 2027"
       }
     },
@@ -1506,7 +1521,7 @@
       "inspire": {
         "control_number": "3210053",
         "inspire_url": "https://inspirehep.net/literature/3210053",
-        "citation_count": 1
+        "citation_count": 2
       }
     },
     {
@@ -1768,7 +1783,7 @@
       "inspire": {
         "control_number": "3204867",
         "inspire_url": "https://inspirehep.net/literature/3204867",
-        "citation_count": 9
+        "citation_count": 11
       }
     },
     {
@@ -2995,7 +3010,7 @@
       "inspire": {
         "control_number": "3176196",
         "inspire_url": "https://inspirehep.net/literature/3176196",
-        "citation_count": 2
+        "citation_count": 4
       }
     },
     {
@@ -3108,16 +3123,16 @@
       }
     },
     {
-      "id": "2606.28167v1",
+      "id": "2606.28167v2",
       "title": "Spectral densities from Euclidean correlators via integral transforms: theoretical framework",
-      "summary": "Spectral densities link experimental measurements to dynamical properties of a quantum field theory which, in turn, can be resolved non-perturbatively from the Euclidean time-dependence of correlation functions. By making extensive use of integral transforms, we present analytic formulae to carry out the inverse Laplace transform so as to extract spectral densities from either the continuum or the discrete sampling of correlation functions in the Euclidean time. Formulae extend to regulated and/or smeared spectral densities as well. We explicitly show that the proposed lattice solution tends to its continuum counterpart up to $O(a^2)$ effects in the lattice spacing $a$ if the lattice correlator is $O(a)$-improved. In practical computations, lattices have necessarily a finite Euclidean temporal extent, a lack of knowledge which suggests to introduce incomplete integral transforms and the corresponding incomplete smeared spectral densities. The contribution from the unknowns to a smeared spectral density can then be rigorously bound and kept under control if the integral transform of the smearing function decays fast enough with the conjugate variable. Conversely, the bound can be used to plan lattices so as to achieve a given target precision on the reconstructed spectral density of interest. The formulae presented here in the context of lattice field theory can be easily applied or extended to other areas of research.",
+      "summary": "Spectral densities link experimental measurements to dynamical properties of a quantum field theory which, in turn, can be resolved non-perturbatively from the Euclidean time-dependence of correlation functions. By making extensive use of integral transforms, we present analytic formulae to carry out the inverse Laplace transform so as to extract spectral densities from either the continuum or the discrete sampling of correlation functions in the Euclidean time. Formulae extend to regulated and/or smeared spectral densities as well. We explicitly show that the proposed lattice solution tends to its continuum counterpart up to $O(a^2)$ effects in the lattice spacing $a$ if the lattice correlator is $O(a)$-improved. In practical computations, lattices have necessarily a finite Euclidean temporal extent, a lack of knowledge which suggests introducing incomplete integral transforms and the corresponding incomplete smeared spectral densities. The contribution from the unknowns to a smeared spectral density can then be rigorously bounded and kept under control if the integral transform of the smearing function decays fast enough with the conjugate variable. Conversely, the bound can be used to plan lattices so as to achieve a given target precision on the reconstructed spectral density of interest. The formulae presented here in the context of lattice field theory can be easily applied or extended to other areas of research.",
       "authors": [
         "Leonardo Giusti",
         "Matteo Saccardi",
         "Diego Toniolo"
       ],
-      "pdf": "https://arxiv.org/pdf/2606.28167v1",
-      "link": "https://arxiv.org/abs/2606.28167v1",
+      "pdf": "https://arxiv.org/pdf/2606.28167v2",
+      "link": "https://arxiv.org/abs/2606.28167v2",
       "published": "2026-06-26T15:01:16Z",
       "categories": [
         "hep-lat",
@@ -3375,7 +3390,7 @@
       "inspire": {
         "control_number": "3169537",
         "inspire_url": "https://inspirehep.net/literature/3169537",
-        "citation_count": 8
+        "citation_count": 9
       }
     },
     {
@@ -4037,7 +4052,7 @@
             "journal_issue": "1"
           }
         ],
-        "citation_count": 7,
+        "citation_count": 8,
         "journal_ref": "Chin.Phys.C, 51, artid 011001, 2027"
       }
     },
@@ -4305,7 +4320,7 @@
             "journal_issue": "4"
           }
         ],
-        "citation_count": 14,
+        "citation_count": 15,
         "journal_ref": "Phys.Rev.X, 16, artid 041054, 2026"
       }
     },
@@ -4568,7 +4583,7 @@
             "journal_issue": "1"
           }
         ],
-        "citation_count": 13,
+        "citation_count": 14,
         "journal_ref": "Phys.Rev.D, 114, artid 014505, p. 1, 2026"
       }
     },
@@ -5513,8 +5528,45 @@
             "journal_issue": "1"
           }
         ],
-        "citation_count": 19,
+        "citation_count": 20,
         "journal_ref": "Phys.Rev.D, 114, artid 014513, 2026"
+      }
+    },
+    {
+      "id": "2603.02739v1",
+      "title": "Tensor renormalization group approach to the $O(2)$ models via symmetry-twisted partition functions",
+      "summary": "We investigate critical phenomena in the $O(2)$ models using symmetry-twisted partition functions that can be efficiently computed within the tensor renormalization group framework. We first demonstrate, taking the three-dimensional model as an example, that symmetry-twisted partition functions detect the spontaneous breaking of global continuous symmetry. We then consider the same model in two dimensions, where the Berezinskii--Kosterlitz--Thouless (BKT) transition occurs. Since symmetry-twisted partition functions directly provide the helicity modulus at a finite twist angle, we determine the BKT transition point. These results are presented based on Ref.~\\cite{Akiyama:2026dzg}. Finally, in addition to the original paper~\\cite{Akiyama:2026dzg}, we apply this approach to the two-dimensional generalized $O(2)$ model and confirm that it successfully identifies the phase transitions between the ferromagnetic and nematic phases, as well as between the nematic and paramagnetic phases.",
+      "authors": [
+        "Shinichiro Akiyama",
+        "Raghav G. Jha",
+        "Jun Maeda",
+        "Yuya Tanizaki",
+        "Judah Unmuth-Yockey"
+      ],
+      "pdf": "https://arxiv.org/pdf/2603.02739v1",
+      "link": "https://arxiv.org/abs/2603.02739v1",
+      "published": "2026-03-03T08:41:57Z",
+      "categories": [
+        "hep-lat",
+        "cond-mat.stat-mech",
+        "hep-th"
+      ],
+      "inspire": {
+        "control_number": "3125292",
+        "inspire_url": "https://inspirehep.net/literature/3125292",
+        "doi": "10.22323/1.518.0157",
+        "publication_info": [
+          {
+            "journal_title": "PoS",
+            "journal_volume": "LATTICE2025",
+            "page_start": "157",
+            "artid": "157",
+            "year": 2026
+          },
+          {}
+        ],
+        "citation_count": 0,
+        "journal_ref": "PoS, LATTICE2025, artid 157, p. 157, 2026"
       }
     },
     {
@@ -6468,6 +6520,31 @@
         "control_number": "3098334",
         "inspire_url": "https://inspirehep.net/literature/3098334",
         "citation_count": 0
+      }
+    },
+    {
+      "id": "2601.02681v2",
+      "title": "Tensor renormalization group approach to critical phenomena via symmetry-twisted partition functions",
+      "summary": "The locality of field theories strongly constrains the possible behaviors of symmetry-twisted partition functions, and thus they serve as order parameters to detect low-energy realizations of global symmetries, such as spontaneous symmetry breaking (SSB). We demonstrate that the tensor renormalization group (TRG) offers an efficient framework to compute the symmetry-twisted partition functions, which enables us to detect the symmetry-breaking transition and also to study associated critical phenomena. As concrete examples of SSB, we investigate the two-dimensional (2D) classical Ising model and the three-dimensional (3D) classical $O(2)$ nonlinear sigma model, and we identify their critical points solely from the twisted partition function. By employing the finite-size scaling argument, we find the critical temperature $T_c=2.2017(2)$ with the critical exponent $ν= 0.663(33)$ for the 3D $O(2)$ model. In addition, we also study the Berezinskii-Kosterlitz-Thouless (BKT) criticality of the 2D classical $O(2)$ model by extracting the helicity modulus from the twisted partition functions, and we obtain the BKT transition temperature, $T_{\\mathrm{BKT}}=0.8928(2)$.",
+      "authors": [
+        "Shinichiro Akiyama",
+        "Raghav G. Jha",
+        "Jun Maeda",
+        "Yuya Tanizaki",
+        "Judah Unmuth-Yockey"
+      ],
+      "pdf": "https://arxiv.org/pdf/2601.02681v2",
+      "link": "https://arxiv.org/abs/2601.02681v2",
+      "published": "2026-01-06T03:27:16Z",
+      "categories": [
+        "hep-lat",
+        "cond-mat.stat-mech",
+        "hep-th"
+      ],
+      "inspire": {
+        "control_number": "3097575",
+        "inspire_url": "https://inspirehep.net/literature/3097575",
+        "citation_count": 1
       }
     },
     {
