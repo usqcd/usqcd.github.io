@@ -1,7 +1,53 @@
 {
-  "generated": "2026-12-16T17:00:27.004250+00:00Z",
-  "count": 231,
+  "generated": "2026-12-17T12:49:06.011780+00:00Z",
+  "count": 232,
   "publications": [
+    {
+      "id": "2612.27188v1",
+      "title": "The QCD Phase Diagram: chiral crossover and deconfinement",
+      "summary": "The phase diagram of quantum chromodynamics (QCD) encodes how strong-interaction matter behaves across extremes of temperature and baryon chemical potential. Properties of this matter, consisting of hadrons at low temperature/density and quarks and gluons at high temperature/densities, are deduced from lattice QCD calculations, functional renormalization group, and various phenomenological approaches, and they are studied experimentally in heavy-ion collisions. This ongoing vivid research program probes the QCD phase diagram and provides insight into properties of the different phases of strong-interaction matter. In this review, we discuss our current understanding of the influence of chiral symmetry breaking and confinement on the pseudo-critical (crossover) transition at vanishing and small net-baryon number densities, and discuss chiral symmetry restoration in the vicinity of the liquid gas phase transition at low temperature. We discuss evidence for chiral symmetry restoration and deconfinement in the high temperature/density phase of QCD.",
+      "authors": [
+        "Frithjof Karsch",
+        "Michał Marczenko",
+        "Krzysztof Redlich",
+        "Christian Schmidt"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.27188v1",
+      "link": "https://arxiv.org/abs/2612.27188v1",
+      "published": "2026-12-16T18:51:03Z",
+      "categories": [
+        "hep-ph",
+        "hep-lat"
+      ],
+      "inspire": {
+        "control_number": "3243839",
+        "inspire_url": "https://inspirehep.net/literature/3243839",
+        "citation_count": 0
+      }
+    },
+    {
+      "id": "2612.25310v1",
+      "title": "Determination of the $Nπ$ scattering lengths in the $I=\\frac{1}{2}$ and $I=\\frac{3}{2}$ channels with lattice QCD at physical pion mass",
+      "summary": "We present a lattice QCD determination of the $S$-wave pion--nucleon scattering lengths in both the $I=\\tfrac12$ and $I=\\tfrac32$ channels. These threshold observables test low-energy QCD and provide input to dispersive analyses of the pion--nucleon sigma term. We use a gauge ensemble generated at approximately physical pion mass by the MILC Collaboration with highly improved staggered sea quarks and employ Wilson--clover valence quarks. We extract the interaction energy shifts from correlated fits to ratios of two-hadron and single-hadron correlation functions and convert them into scattering lengths through the near-threshold finite-volume expansion. Complementary simultaneous fits incorporate single-hadron excitations and finite-temporal-extent contributions to investigate effects that may be concealed by cancellations in the ratio. Determining both isospin channels constrains the isoscalar scattering length and allows us to assess the statistical precision required for a pion--nucleon sigma-term determination through the Roy--Steiner relation.",
+      "authors": [
+        "Constantia Alexandrou",
+        "Giannis Koutsou",
+        "Yan Li",
+        "Srijit Paul",
+        "Ferenc Pittler"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.25310v1",
+      "link": "https://arxiv.org/abs/2612.25310v1",
+      "published": "2026-12-15T19:00:04Z",
+      "categories": [
+        "hep-lat"
+      ],
+      "inspire": {
+        "control_number": "3243540",
+        "inspire_url": "https://inspirehep.net/literature/3243540",
+        "citation_count": 0
+      }
+    },
     {
       "id": "2612.23631v1",
       "title": "Field-space estimators for magnetic polarizabilities: validation and the neutron in quenched lattice QCD",
@@ -67,56 +113,6 @@
       "inspire": {
         "control_number": "3242900",
         "inspire_url": "https://inspirehep.net/literature/3242900",
-        "citation_count": 0
-      }
-    },
-    {
-      "id": "2612.21178v1",
-      "title": "$2+1$D SU$(2)$ Gauge Theory with Dynamical Matter via Intelligent Hardware-Efficient Quantum Computing",
-      "summary": "SU$(2)$ gauge theory in $2+1$D provides a minimal setting for confinement and string breaking with electric flux and magnetic plaquette dynamics. Using a physics-informed and AI-assisted workflow, we compute real-time flux-string dynamics with dynamical fermions on IBM's superconducting processors with remarkable precision. Gauge-invariant measurements track string evolution between static charges at opposite lattice corners, with simultaneous screening and vanishing flux on all links signaling string breaking. We benchmark against exact evolution in the full gauge-invariant sectors after electric flux truncation and examine higher flux cutoffs. Our workflow combines Krylov reduction with direct circuit synthesis, avoiding Trotterization errors, while circuit optimization reduces native \\gate{CZ} counts by $61$--$73\\%$ for the joint measurement on one and two plaquettes. This lays the groundwork for AI-assisted quantum computations of quantum chromodynamics, where rising classical costs motivate the pursuit of quantum advantage.",
-      "authors": [
-        "Paulo F. Bedaque",
-        "Juan Antonio Gil Fraile",
-        "Md Habib E Islam",
-        "Taku Izubuchi",
-        "Methun Kamruzzaman",
-        "Raza Sabbir Sufian",
-        "Kwangmin Yu"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.21178v1",
-      "link": "https://arxiv.org/abs/2612.21178v1",
-      "published": "2026-12-13T21:30:27Z",
-      "categories": [
-        "hep-lat",
-        "hep-th",
-        "quant-ph"
-      ],
-      "inspire": {
-        "control_number": "3242555",
-        "inspire_url": "https://inspirehep.net/literature/3242555",
-        "citation_count": 0
-      }
-    },
-    {
-      "id": "2612.19261v1",
-      "title": "Primitive Quantum Gates for Lattice Gauge Theories with Fermions",
-      "summary": "Quantum simulations of lattice gauge theories require fermionic interactions. In this work, we enumerate a set of group- and digitization-agnostic primitive gates for simulating the gauge-invariant interactions included in common lattice gauge theory Hamiltonians for Wilson and staggered fermions. Using multiple discrete subgroup approximations as an example, we explicitly construct these gates for SU(2) and SU(3) and provide resource estimates for fault-tolerant quantum simulations. For a fiducial $3d$ simulation on a $10^3$ lattice with 50 Trotter steps and one fermion flavor, the necessary resources are between $7.6\\times10^{8}$ and $3.7\\times10^{10}$ T gates with staggered fermions and between $2.6\\times10^{9}$ and $8.7\\times10^{10}$ T gates with Wilson fermions, depending on the subgroup.",
-      "authors": [
-        "Luis Hidalgo",
-        "Edison M. Murairi",
-        "Henry Lamm",
-        "Erik J. Gustafson"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.19261v1",
-      "link": "https://arxiv.org/abs/2612.19261v1",
-      "published": "2026-12-11T19:00:07Z",
-      "categories": [
-        "hep-lat",
-        "quant-ph"
-      ],
-      "inspire": {
-        "control_number": "3242311",
-        "inspire_url": "https://inspirehep.net/literature/3242311",
         "citation_count": 0
       }
     }
