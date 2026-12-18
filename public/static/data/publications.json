@@ -1,7 +1,34 @@
 {
-  "generated": "2026-12-17T12:49:06.011780+00:00Z",
-  "count": 232,
+  "generated": "2026-12-18T12:25:40.516987+00:00Z",
+  "count": 222,
   "publications": [
+    {
+      "id": "2612.29381v1",
+      "title": "3+1d SU(3) Yang-Mills with the theta-term using neural-network quantum states",
+      "summary": "Understanding the $θ$-dependence of QCD is crucial for QCD axion phenomenology. Including the $θ$-term in conventional Euclidean lattice QCD calculations leads to a sign problem, making calculations at nonzero $θ$ challenging. An alternative is provided by the Hamiltonian formulation. However, existing approaches based on exact diagonalisation and quantum computing have been limited to small volumes and severe truncations of the Hilbert space. We instead employ variational Monte Carlo methods, which circumvent the sign problem associated with the complex Euclidean action, to study $\\mathrm{SU}(3)$ Yang--Mills theory directly at nonzero $θ$. We parametrise the wave function using neural-network quantum states (NQS), replacing an explicit linear Hilbert-space truncation with a nonlinear variational manifold over continuous $\\mathrm{SU}(3)$ gauge degrees of freedom. We demonstrate for the first time systematically controlled NQS parametrisations of $3+1$d $\\mathrm{SU}(3)$ lattice gauge theory and present a pathway towards Hamiltonian calculations of $θ$-dependent physical quantities.",
+      "authors": [
+        "Joshua Lin",
+        "Jane Kim",
+        "Alessandro Lovato",
+        "Yong Zhao"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29381v1",
+      "link": "https://arxiv.org/abs/2612.29381v1",
+      "published": "2026-12-17T18:49:27Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph",
+        "quant-ph"
+      ],
+      "inspire": {
+        "control_number": "3244632",
+        "inspire_url": "https://inspirehep.net/literature/3244632",
+        "publication_info": [
+          {}
+        ],
+        "citation_count": 0
+      }
+    },
     {
       "id": "2612.27188v1",
       "title": "The QCD Phase Diagram: chiral crossover and deconfinement",
@@ -90,29 +117,6 @@
       "inspire": {
         "control_number": "3243066",
         "inspire_url": "https://inspirehep.net/literature/3243066",
-        "citation_count": 0
-      }
-    },
-    {
-      "id": "2612.22533v1",
-      "title": "One-loop leading-twist matching kernel for quasi and pseudo gluon GPDs for arbitrary Lorentz indices",
-      "summary": "We present a one-loop calculation of the perturbative matching kernels for off-forward gluon matrix elements with all Lorentz indices kept open, providing a crucial step toward first-principles determinations of gluon generalized parton distributions (GPDs) in lattice QCD. We compute the next-to-leading-order matching kernels connecting quasi and pseudo distributions to their leading-twist light-cone counterparts in both momentum and coordinate space. Our calculation extends previous off-forward results restricted to specific index combinations and forward calculations involving all indices, enabling the systematic construction of projections onto gluon GPDs with potentially reduced higher-twist contamination. In the forward limit, our results agree with the recent calculation of Monahan and Neumann and confirm a finite discrepancy with the coordinate-space matching kernels of Balitsky, Morris, and Radyushkin. We also recover the independent off-forward results of Yao, Ji, and Zhang for their specific gluon operator. Our results establish a general perturbative matching framework for lattice QCD calculations of gluon GPDs, advancing the study of the three-dimensional gluonic structure and mechanical properties of hadrons.",
-      "authors": [
-        "Yao Ji",
-        "Jakob Schoenleber",
-        "Raza Sabbir Sufian",
-        "Sergey Syritsyn"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.22533v1",
-      "link": "https://arxiv.org/abs/2612.22533v1",
-      "published": "2026-12-14T15:44:20Z",
-      "categories": [
-        "hep-ph",
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3242900",
-        "inspire_url": "https://inspirehep.net/literature/3242900",
         "citation_count": 0
       }
     }
