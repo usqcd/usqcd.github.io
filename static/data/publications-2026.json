@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T12:25:40.434516+00:00Z",
-  "count": 222,
+  "generated": "2026-12-19T11:59:04.071970+00:00Z",
+  "count": 226,
   "publications": [
     {
       "id": "2612.29381v1",
@@ -347,26 +347,6 @@
       }
     },
     {
-      "id": "2612.06189v1",
-      "title": "Roadmap for proving the Yang--Mills gap with the Tensor Renormalization Group",
-      "summary": "We show that the Tensor Renormalization Group (TRG) approach to lattice gauge theory provides a conceptual framework that physicists and mathematicians can use to attempt to prove rigorously the existence (or absence) of an energy gap in the infinite volume and continuum limit of specific lattice models. We outline a roadmap, starting with basic aspects: convergence of sums over representations, regularity and analyticity in couplings and sources, existence of a transfer matrix acting on a Hilbert space, and limits where the gap is obvious. Showing that the gap is maintained at arbitrarily small coupling and infinite volume, and that a continuum limit can be reached, is a more difficult task which involves renormalization---a task that the TRG is designed to handle. The fact that the TRG has an exact coarse graining and that it controllably connects the standard path integral with the Hamiltonian approach suggests that numerical experiments can be made with truncated forms of the transfer matrix to guide more rigorous work regarding the low energy eigenstates. The TRG allows the calculation of the partition function at complex $β$. We explain that the presence of a gap could be established by showing that the zeros of the partition function do not pinch the real axis when the volume becomes infinite. As a first practical step, we suggest numerical tests for the 2D O(3) model using the TRG to follow the gap from low $β$ into the crossover region and possibly larger $β$. In this process, we can locate Fisher zeros and test that their behavior at large $L$ follows the asymptotic-freedom scaling: a spacing $\\ln(2)/2π$ in the real part of the zero when $L$ is doubled and convergence towards a constant nonzero imaginary part.",
-      "authors": [
-        "Yannick Meurice"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.06189v1",
-      "link": "https://arxiv.org/abs/2612.06189v1",
-      "published": "2026-12-03T18:11:31Z",
-      "categories": [
-        "hep-lat",
-        "hep-th"
-      ],
-      "inspire": {
-        "control_number": "3237566",
-        "inspire_url": "https://inspirehep.net/literature/3237566",
-        "citation_count": 0
-      }
-    },
-    {
       "id": "2612.04614v1",
       "title": "Experiences with optimization - based methods for extracting properties of Minkowski spectral functions from Euclidean lattice data",
       "summary": "A recent literature by Lawrence; Abbott, Fields, Jay, Oare, and Saccardi; and Mutzel and Tilloy describes techniques for extracting properties of Minkowski spectral functions from Euclidean lattice data, using the lens of optimization problems. I describe what I see from a simple application of the method to ideal and real lattice data sets. The method can produce very tight bounds on energy-weighted spectral functions, bounds which often become exact as the fluctuations in the data sets fall to zero.",
@@ -382,6 +362,36 @@
       "inspire": {
         "control_number": "3237386",
         "inspire_url": "https://inspirehep.net/literature/3237386",
+        "citation_count": 0
+      }
+    },
+    {
+      "id": "2612.04059v1",
+      "title": "Lattice QCD Determination of Isovector Nucleon Unpolarized TMDPDF and Its EIC Lepton-Jet Signatures",
+      "summary": "We present a systematic lattice-QCD determination of the isovector unpolarized quark and antiquark TMDPDFs of the nucleon. Using five $N_f=2+1$ ensembles, including a physical-pion-mass ensemble, with three lattice spacings and nucleon momenta up to $3.0~{\\rm GeV}$, we perform a joint extrapolation to the continuum, physical-pion-mass, and infinite-momentum limits. The resulting quark TMDPDF provides first-principles constraints up to $b_\\perp\\simeq1~{\\rm fm}$, where substantial differences remain among phenomenological extractions. We identify the proton--neutron difference in laboratory-frame winner-take-all lepton--jet production at the future Electron--Ion Collider (EIC) as a particularly clean and sensitive channel for testing these differences. We predict both the absolute angular spectrum and the normalized distribution using the lattice-determined TMDPDFs and those from phenomenological extractions as nonperturbative inputs. The resulting predictions exhibit distinguishable differences that can be tested by future EIC measurements. These observables probe complementary aspects of the isovector transverse structure, providing a direct experimental test of competing TMDPDF determinations and an important benchmark for first-principles QCD calculations.",
+      "authors": [
+        "Jin-Xin Tan",
+        "Zhi-Chao Gong",
+        "Jun Hua",
+        "Xiangdong Ji",
+        "Zheyuan Peng",
+        "Andreas Schäfer",
+        "Han-Zhang Wang",
+        "Wei Wang",
+        "Jun Zeng",
+        "Jian-Hui Zhang",
+        "Jia-Lu Zhang",
+        "Qi-An Zhang"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.04059v1",
+      "link": "https://arxiv.org/abs/2612.04059v1",
+      "published": "2026-12-02T15:58:30Z",
+      "categories": [
+        "hep-lat"
+      ],
+      "inspire": {
+        "control_number": "3237074",
+        "inspire_url": "https://inspirehep.net/literature/3237074",
         "citation_count": 0
       }
     },
@@ -564,6 +574,35 @@
         "control_number": "3233807",
         "inspire_url": "https://inspirehep.net/literature/3233807",
         "citation_count": 1
+      }
+    },
+    {
+      "id": "2611.31810v1",
+      "title": "Intrinsic Soft Function in the Continuum and Physical Mass Limit from Lattice QCD",
+      "summary": "The intrinsic soft function is a universal nonperturbative ingredient of transverse-momentum-dependent (TMD) factorization. Despite substantial progress in lattice QCD studies, a determination with simultaneous control of the continuum, physical-pion-mass, and infinite-momentum limits has remained unavailable. In this work we present the first lattice determination incorporating all these limits within large-momentum effective theory, extracting the intrinsic soft function from a light-meson form factor and quasi-TMD wave functions. A key advance is the use of power-counting-guided axial-vector interpolators, which substantially improve the signal and enable a direct calculation at the physical pion mass. Combined with results from six ensembles spanning four lattice spacings, this improvement allows a precise determination extending to $b_\\perp\\simeq1.1~\\mathrm{fm}$, while remaining consistent with perturbative predictions at short distances. The resulting transverse-distance dependence exhibits an approximately exponential decay, with the decay rate being characterized by an effective scale $Λ\\simeq0.7~\\mathrm{GeV}$ at $μ=2~\\mathrm{GeV}$, providing a quantitative benchmark for nonperturbative Wilson-line dynamics and essential input for precision TMD studies.",
+      "authors": [
+        "Zhi-Chao Gong",
+        "Min-Huan Chu",
+        "Jun Hua",
+        "Xiangdong Ji",
+        "Andreas Schäfer",
+        "Jin-Xin Tan",
+        "Han-Zhang Wang",
+        "Wei Wang",
+        "Jian-Hui Zhang",
+        "Mu-Hua Zhang",
+        "Qi-An Zhang"
+      ],
+      "pdf": "https://arxiv.org/pdf/2611.31810v1",
+      "link": "https://arxiv.org/abs/2611.31810v1",
+      "published": "2026-11-24T02:02:07Z",
+      "categories": [
+        "hep-lat"
+      ],
+      "inspire": {
+        "control_number": "3233493",
+        "inspire_url": "https://inspirehep.net/literature/3233493",
+        "citation_count": 2
       }
     },
     {
@@ -1462,6 +1501,32 @@
       }
     },
     {
+      "id": "2610.02430v1",
+      "title": "Towards Precision-Controlled Partonic Structures from First Principles",
+      "summary": "The internal structure of hadrons is governed by nonperturbative Quantum Chromodynamics (QCD). This dissertation presents first-principles calculations of partonic observables using lattice QCD and effective field theory, with controlled systematic uncertainties, advancing from collinear structure to transverse-momentum-dependent distributions (TMDs) that encode the three-dimensional partonic structure of hadrons. Within the large momentum effective theory (LaMET) framework, this work presents state-of-the-art calculations of pion distribution amplitudes and systematic studies of nucleon parton distributions, with control of renormalization, excited-state contamination, Fourier-transform systematics, and power corrections. A Coulomb-gauge formulation of quasi-distributions simplifies ultraviolet structure by avoiding Wilson-line related linear divergences, with Gribov-copy effects found to be negligible at current statistical precision. Building on these developments, this dissertation reports lattice determinations of nucleon TMD parton distributions, the Collins-Soper kernel, the intrinsic soft function, and pion TMD observables. These results provide nonperturbative inputs for global QCD analyses and the precision hadron-structure program, including the Electron-Ion Collider. In parallel, this work explores machine-learning acceleration of lattice gauge simulations through neural field transformations embedded in Hybrid Monte Carlo. In two-dimensional U(1) tests, the method reduces autocorrelation and improves performance toward finer lattice spacing, suggesting potential applications to more efficient lattice QCD simulations.",
+      "authors": [
+        "Jinchen He"
+      ],
+      "pdf": "https://arxiv.org/pdf/2610.02430v1",
+      "link": "https://arxiv.org/abs/2610.02430v1",
+      "published": "2026-10-01T19:52:58Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph"
+      ],
+      "inspire": {
+        "control_number": "3211126",
+        "inspire_url": "https://inspirehep.net/literature/3211126",
+        "publication_info": [
+          {
+            "year": 2026
+          }
+        ],
+        "citation_count": 0,
+        "journal_ref": "2026"
+      }
+    },
+    {
       "id": "2610.02169v1",
       "title": "Drell-Yan lepton pair production from low to high transverse momentum",
       "summary": "We present a technique for computing Drell-Yan lepton pair production at particle-level that achieves N$^3$LO and approximate N$^4$LL$'$ accuracy at small to moderate transverse momentum, tree-level precision for $Z+4$, $5$, and $6$ jets, and approximate NLO EW precision at high transverse momentum. A crucial non-perturbative input, the Collins-Soper kernel, is obtained from continuum-limit lattice QCD results. High-precision theory results are recast into strictly positive event weights using an information-theoretic approach based on the maximum entropy principle.",
@@ -1618,6 +1683,30 @@
       }
     },
     {
+      "id": "2609.32225v1",
+      "title": "LaMET-Agent: An Agent Framework for Large-Momentum Effective Theory Analysis",
+      "summary": "Large-momentum effective theory (LaMET) provides a first-principles framework for computing the $x$ dependence of light-cone parton distributions from lattice QCD. Over the past decade, theoretical and numerical advances have established a mature multi-stage workflow for systematic calculation of parton physics, although its implementation still requires expert judgment and substantial repeated effort. We present lamet-agent, an open-source large language model (LLM) agent framework that organizes this workflow into an executable, reproducible, and inspectable analysis pipeline. The present release supports collinear quark distributions and implements correlator analysis, renormalization, Fourier transformation, perturbative matching, continuum, physical pion mass and infinite-momentum extrapolations, and automated result review. We validate it on four end-to-end analyses: pion parton distribution functions in the gauge-invariant and Coulomb-gauge formulations, and pion and kaon distribution amplitudes, obtaining results consistent with the published calculations. Extensions to transverse-momentum-dependent distributions, generalized transverse-momentum-dependent distributions, and gluonic distribution functions are planned for subsequent releases.",
+      "authors": [
+        "Jinchen He",
+        "Xiangyu Jiang",
+        "Fei Yao",
+        "Dian-Jun Zhao"
+      ],
+      "pdf": "https://arxiv.org/pdf/2609.32225v1",
+      "link": "https://arxiv.org/abs/2609.32225v1",
+      "published": "2026-09-26T04:35:11Z",
+      "categories": [
+        "hep-lat",
+        "cs.AI",
+        "hep-ph"
+      ],
+      "inspire": {
+        "control_number": "3208418",
+        "inspire_url": "https://inspirehep.net/literature/3208418",
+        "citation_count": 3
+      }
+    },
+    {
       "id": "2609.31889v1",
       "title": "Scattering amplitudes from quantum hardware a la RESOs",
       "summary": "We report the first quantum-hardware implementation of Real-time Estimators for Scattering Observables (RESOs). The physical model is a one-dimensional lattice theory of non-relativistic spin-1/2 fermions with a single contact interaction. The lattice sizes studied are up to $N_x=54$ lattice sites and up to $20$ time steps. Spacetime correlation functions were computed on IBM's quantum computers, using $109$ qubits with $10,806$ CZ gates applied, reaching a two-qubit gate depth of $246$. We demonstrate how to study bound states and extract scattering amplitudes from these correlation functions.",
@@ -1725,6 +1814,32 @@
       }
     },
     {
+      "id": "2609.19544v1",
+      "title": "Generalized parton distributions: Theory meets experiment",
+      "summary": "Over the past three decades, generalized parton distributions (GPDs) have emerged as one of the most active and important areas of research in nucleon structure and quantum chromodynamics (QCD). Since the last comprehensive review two decades ago, substantial progress has been made in experimental measurements of hard exclusive processes, such as deeply virtual Compton scattering and near-threshold $J/ψ$ production, as well as in increasingly sophisticated phenomenological analyses of GPDs that enable three-dimensional nucleon tomography. Theoretical advances in perturbative coefficient functions, scale evolutions, and kinematic and power corrections have considerably improved the precision of GPD phenomenology, while new hard exclusive processes for probing GPDs have been explored. More interestingly, lattice QCD can now directly access GPDs at fixed parton momentum fractions $x$ and skewness $ξ$ through large-momentum expansions, in addition to the traditional calculations of their moments, or generalized form factors. Significant progress has also been made in exploring the QCD energy-momentum tensor that encodes fundamental information on the nucleon's mass distribution, complete spin structure, and spatial distributions of momentum current and color-Lorentz forces acting on quarks and gluons.",
+      "authors": [
+        "Yuxun Guo",
+        "Xiangdong Ji",
+        "Yao Ji",
+        "Jialu Zhang"
+      ],
+      "pdf": "https://arxiv.org/pdf/2609.19544v1",
+      "link": "https://arxiv.org/abs/2609.19544v1",
+      "published": "2026-09-17T01:09:31Z",
+      "categories": [
+        "hep-ph",
+        "hep-ex",
+        "hep-lat",
+        "nucl-ex",
+        "nucl-th"
+      ],
+      "inspire": {
+        "control_number": "3204867",
+        "inspire_url": "https://inspirehep.net/literature/3204867",
+        "citation_count": 11
+      }
+    },
+    {
       "id": "2609.17725v1",
       "title": "Testing strong isospin breaking effects in QCD thermodynamics",
       "summary": "Most modern lattice QCD calculations take the masses of the light quarks to be degenerate, setting $m_u=m_d$, a choice that, while not physical, increases computational efficiency and lowers the complexity of simulations and analysis. For many observables, the systematic error associated with this simplification is expected to be negligible, as $Δm_{ud}=m_d-m_u$ is significantly below the QCD scale. So far lattice studies have examined the role of strong isospin breaking (SIB) in hadron mass splittings, but SIB effects in thermodynamic observables have only been studied in terms of the crossover temperature with unphysically heavy quarks. Motivated by the recent observation of an unexpectedly large ratio between the abundances of charged versus neutral kaons in heavy-ion collision experiments, we investigate the effects of SIB in QCD thermodynamics by computing observables for three non-degenerate flavors ($N_f=1+1+1$) with physical quark masses using dynamical improved staggered fermions. In particular, we investigate the difference between the $u$- and $d$-quark condensates and extract the pseudocritical temperature, the equation of state, and conserved-charge fluctuations, comparing results to standard $N_f=2+1$ simulations.",
@@ -1745,29 +1860,6 @@
           {}
         ],
         "citation_count": 0
-      }
-    },
-    {
-      "id": "2609.11026v1",
-      "title": "Properties of the positive and negative parity charm-strange and bottom-strange mesons $D_s$, $D_s^*$, $D_{s0}^*$, $D_{s1}$, $B_s$, $B_s^*$, $B_{s0}^*$, $B_{s1}$ from lattice QCD: masses, decay constants, and compositeness",
-      "summary": "We present a lattice-QCD determination of properties of the lightest scalar, pseudoscalar, vector, and axial-vector heavy-strange mesons. This includes the decay constants of all mesons, and the binding energies and Weinberg compositeness parameters of the positive-parity states. The calculations are performed with domain-wall fermions for the light and strange quarks and anisotropic clover actions for the charm and bottom quarks. We use seven ensembles generated by RBC/UKQCD with pion masses ranging from 431 MeV to 139 MeV and lattice spacings ranging from 0.114 fm to 0.073 fm, which allows us to perform combined chiral and continuum extrapolations. For the negative-parity mesons, we obtain $f_{D_s}=251.4(2.1)(0.4)(2.5)\\:{\\rm MeV}$, $f_{D_s^*}=272.5(4.3)(1.0)(2.7)\\:{\\rm MeV}$, $f_{B_s}=228.4(5.8)(0.5)(2.3)\\:{\\rm MeV}$, $f_{B_s^*}=229.2(4.4)(0.8)(2.3)\\:{\\rm MeV}$, $f_{D_s^*}/f_{D_s}=1.086(14)(11)$, and $f_{B_s^*}/f_{B_s}=1.003(22)(10)$. In the positive-parity sector, the finite-volume energies and decay constants are extracted using the GEVP from correlation matrices with three different types of hadron interpolating operators, including operators with covariant derivatives and meson-meson-scattering operators at both source and sink. After extrapolation to the physical point, we obtain $f_{D^*_{s0}}=136.6 (8.0)(4.0)(1.4)$ MeV, $f_{D_{s1}}=200 (33)(24)(2)$ MeV, $f_{B^*_{s0}}=207 (12)(8)(2)$ MeV, and $f_{B_{s1}}= 196 (16)(11)(2)$ MeV. Our results for $f_{B^*_{s0}}$ and $f_{B_{s1}}$ are the first from lattice QCD. Lüscher's method is used to find the infinite-volume bound-state masses. At the physical point, we obtain $m_{D^*_{s0}}-m_D-m_K=-48 (14)(4)$ MeV, $m_{D_{s1}}-m_{D^*}-m_K=-61 (15)(2)$ MeV, $m_{B^*_{s0}}-m_B-m_K= -69 (13)(4)$ MeV, and $m_{B_{s1}}-m_{B^*}-m_K=-77 (10)(5)$ MeV. Our analysis shows consistency with the positive-parity states being predominantly molecular.",
-      "authors": [
-        "Forrest Guyton",
-        "Stefan Meinel"
-      ],
-      "pdf": "https://arxiv.org/pdf/2609.11026v1",
-      "link": "https://arxiv.org/abs/2609.11026v1",
-      "published": "2026-09-10T03:06:36Z",
-      "categories": [
-        "hep-lat",
-        "hep-ex",
-        "hep-ph",
-        "nucl-th"
-      ],
-      "inspire": {
-        "control_number": "3202510",
-        "inspire_url": "https://inspirehep.net/literature/3202510",
-        "citation_count": 3
       }
     },
     {
@@ -2472,51 +2564,6 @@
       }
     },
     {
-      "id": "2607.27550v2",
-      "title": "Confinement, String Breaking, and Hadronization in the Compact Abelian Higgs Model",
-      "summary": "While real-time simulation of Quantum Chromodynamics remains technologically out of reach, many simplified models for studying elements of QCD phenomenology are being investigated. In this work, we present a simple model, a spin-1 truncation of the Compact Abelian Higgs Model simulated on qutrit sites, in which confinement and string breaking are accessible to current simulation methods. In the low-energy regime of 1+1 dimensional scalar electrodynamics, the heavy modes are integrated out, producing a spin chain effective Hamiltonian in which Gauss' law is automatically satisfied. We study the spectrum of string-like excitations using DMRG methods on the order of 100 sites. We demonstrate that an added, local chemical potential, playing a role analogous to external charges, permits parameter-dependent measurements of physical features of interest like the string tension and effective meson mass. Varying the chemical potential also permits a characterization of string stability not assessed in prior studies of confining lattice models.",
-      "authors": [
-        "Blake Senseman",
-        "Zane Ozzello",
-        "Yannick Meurice",
-        "Stephen Mrenna"
-      ],
-      "pdf": "https://arxiv.org/pdf/2607.27550v2",
-      "link": "https://arxiv.org/abs/2607.27550v2",
-      "published": "2026-07-30T00:50:25Z",
-      "categories": [
-        "hep-lat",
-        "quant-ph"
-      ],
-      "inspire": {
-        "control_number": "3184776",
-        "inspire_url": "https://inspirehep.net/literature/3184776",
-        "citation_count": 1
-      }
-    },
-    {
-      "id": "2607.27013v2",
-      "title": "Finite size scaling of bitstring probability distributions for Rydberg arrays",
-      "summary": "We calculate the probabilities $p_{\\{n\\}}$ of the measured bitstrings $\\{n\\}$ for the vacuum of Rydberg ladders with $N_q$ atoms. As $N_q$ increases, the $p_{\\{n\\}}$ decrease but become more dense in the low $p$ region, raising the possibility that their smallness could be compensated by their large number. The importance of the low probability states can be estimated from the cumulative probability distribution $Σ(p_Λ,N_q)$, which is the probability to observe any state having a probability $p\\leq p_Λ$. For not too large values of $p_Λ$, it is possible to approximately collapse the $Σ(p_Λ,N_q)$ for successive $N_q$ into a function that resembles the Fermi function when plotted as a function of $-\\ln(p_Λ)$. We show that the number of shots necessary to reduce $Σ(p_Λ,N_q)$ to a sufficiently low value grows exponentially with $N_q$. We discuss the implications for calculating observables associated with the vacuum. We show how the accuracy of these observables may or may not be robust against the number of shots. The collapsed probabilities occur in other systems, where they typically are on one side of the phase transition, in a basis dependent way.",
-      "authors": [
-        "Zane Ozzello",
-        "Avi Kaufman",
-        "Yannick Meurice"
-      ],
-      "pdf": "https://arxiv.org/pdf/2607.27013v2",
-      "link": "https://arxiv.org/abs/2607.27013v2",
-      "published": "2026-07-29T15:13:40Z",
-      "categories": [
-        "quant-ph",
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3184452",
-        "inspire_url": "https://inspirehep.net/literature/3184452",
-        "citation_count": 0
-      }
-    },
-    {
       "id": "2607.25707v1",
       "title": "Radiative decays of the $h_c$ meson from lattice QCD",
       "summary": "We explore, for the first time in lattice QCD, the radiative decays to $γη$ and $γη'$ of the $J^{PC}=1^{+-}$ charmonium state, $h_c$. This work expands upon a previous calculation of $J/ψ$ decays to the same final states, incorporating novel technology to access the $h_c$ where it is an excited state and to separate the independent electric dipole and longitudinal form--factors. Results for the radiative decay rates, computed on three-flavor lattices with $m_π\\sim $ 391 MeV show a suppression relative to experiment that is similar to that observed in the prior calculation of $J/ψ\\to γη^{(\\prime)}$. The timelike $Q^2$ dependence of both form--factors together influence the Dalitz decays, $h_c \\to \\ell^+ \\ell^- η^{(\\prime)}$, which are as yet unmeasured experimentally.",
@@ -2974,6 +3021,72 @@
       }
     },
     {
+      "id": "2606.30387v2",
+      "title": "Baryon Light-Cone Distribution Amplitudes from Lattice QCD: Formalism, Renormalization, Extrapolation, and Matching",
+      "summary": "Baryon light-cone distribution amplitudes (LCDAs) are inherently multidimensional objects parametrized by two independent longitudinal momentum fractions, making their first-principles determination substantially more challenging than that of meson LCDAs. We present a systematic large-momentum effective theory (LaMET) framework for determining baryon leading-twist LCDAs from lattice QCD. The framework covers the complete path from equal-time three-quark quasi-distribution amplitudes to physical baryon LCDAs. We formulate the leading-twist $V$, $A$, and $T$ quasi-DAs and analyze their spin-flavor and coordinate-space symmetries, including antisymmetric amplitudes with vanishing local limits. We develop a hybrid renormalization prescription on the $(z_1,z_2)$ plane, introduce a newly developed large-$λ$ extrapolation strategy based on the asymptotic large-distance behavior of Euclidean correlators, and derive the corresponding one-loop LaMET matching relation in the hybrid renormalization scheme. As a demonstration, we apply the complete analysis pipeline to the $Λ$-baryon $A$-structure quasi-DAs using seven $2+1$--flavor lattice ensembles, and use this amplitude to examine the impact of large-distance extrapolation, perturbative matching, and extrapolation to the continuum, physical-pion-mass, and infinite-momentum limits, together with the associated systematic uncertainties. This work provides the formalism, renormalization, extrapolation, and matching infrastructure for first-principles determinations of $x$-dependent baryon LCDAs.",
+      "authors": [
+        "Mu-Hua Zhang",
+        "Haoyang Bai",
+        "Min-Huan Chu",
+        "Jun Hua",
+        "Xiangdong Ji",
+        "Xiangyu Jiang",
+        "Jian Liang",
+        "Cai-Dian Lü",
+        "Andreas Schäfer",
+        "Wei Wang",
+        "Yi-Bo Yang",
+        "Jian-Hui Zhang",
+        "Jia-Lu Zhang",
+        "Qi-An Zhang"
+      ],
+      "pdf": "https://arxiv.org/pdf/2606.30387v2",
+      "link": "https://arxiv.org/abs/2606.30387v2",
+      "published": "2026-06-29T14:42:52Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph"
+      ],
+      "inspire": {
+        "control_number": "3174420",
+        "inspire_url": "https://inspirehep.net/literature/3174420",
+        "citation_count": 7
+      }
+    },
+    {
+      "id": "2606.29597v2",
+      "title": "Complete Access to Leading-Twist $Λ$-Baryon Light-Cone Distribution Amplitudes from Lattice QCD",
+      "summary": "We report the first complete lattice-QCD determination of the leading-twist light-cone distribution amplitudes (LCDAs) of the $Λ$ baryon, obtained as full two-dimensional functions of the valence-quark momentum fractions. The calculation employs large-momentum effective theory to relate the light-cone amplitudes to equal-time nonlocal three-quark matrix elements of boosted $Λ$ baryons. Controlled physical extrapolations to the continuum, physical pion mass, and infinite momentum, together with hybrid renormalization, large-$λ$ extrapolation, and perturbative matching, yield the three leading-twist LCDAs $V$, $A$, and $T$. Using the lattice-determined LCDAs in place of the asymptotic form, we find an $\\mathcal{O}(10\\%)$ shift in the $Λ$ electromagnetic form factor at perturbative scales, demonstrating that the full two-dimensional LCDAs, rather than only their asymptotic shapes or lowest moments, are required for precision baryonic phenomenology. This work, together with the companion paper [1] detailing the baryon-LaMET framework, provides the first complete multi-dimensional $x$-dependent baryon LCDAs from first principles and establishes a benchmark for lattice access to multi-dimensional baryon structure.",
+      "authors": [
+        "Mu-Hua Zhang",
+        "Haoyang Bai",
+        "Min-Huan Chu",
+        "Jun Hua",
+        "Xiangdong Ji",
+        "Xiangyu Jiang",
+        "Jian Liang",
+        "Cai-Dian Lü",
+        "Andreas Schäfer",
+        "Wei Wang",
+        "Yi-Bo Yang",
+        "Jian-Hui Zhang",
+        "Jia-Lu Zhang",
+        "Qi-An Zhang"
+      ],
+      "pdf": "https://arxiv.org/pdf/2606.29597v2",
+      "link": "https://arxiv.org/abs/2606.29597v2",
+      "published": "2026-06-28T20:44:23Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph"
+      ],
+      "inspire": {
+        "control_number": "3174411",
+        "inspire_url": "https://inspirehep.net/literature/3174411",
+        "citation_count": 5
+      }
+    },
+    {
       "id": "2606.28543v1",
       "title": "Highly improved staggered quarks on anisotropic lattices",
       "summary": "We present a study of tuning of the anisotropic highly improved staggered quark (aHISQ) action on pure gauge ensembles with the renormalized anisotropy ranging from 1 to 8. We discuss multiple gradient flow schemes for tuning the gauge anisotropy and comment on what scheme may be optimal for anisotropic simulations. Next, we compare tuning of the fermion anisotropy for the naive staggered and aHISQ actions. Finally, we study the dependence of the staggered pion taste mass splittings on anisotropy for the two actions and develop an empirical model that captures the main features of the aHISQ spectrum. We observe qualitatively different behavior of the naive and aHISQ taste spectrum with anisotropy.",
@@ -3149,6 +3262,39 @@
         "control_number": "3172961",
         "inspire_url": "https://inspirehep.net/literature/3172961",
         "citation_count": 0
+      }
+    },
+    {
+      "id": "2606.22224v2",
+      "title": "Proton's isovector PDF with updated analysis of large-momentum lattice data",
+      "summary": "The proton's unpolarized $u(x)-d(x)$ parton distribution function (PDF) has been studied by a number of lattice QCD groups through large momentum expansion. However, due to lattice artifacts (excited state contaminations, unphysical pion masses, and discretization effects) and less-advanced theoretical analysis (renormalizations, large-distance extrapolations, and large-log resummations), the resulting PDFs cannot be compared strictly with experimental data. By using the state-of-the-art theoretical tools and mitigating the lattice artifacts empirically, we reanalyze the available datasets in the literature and find that the new PDF for the physical-limit-extrapolated dataset (MSULat20) is consistent with global fits within $\\sim1σ$, while others are broadly compatible. This provides evidence that large momentum expansion is capable of accurately predicting the $x$-dependence of the PDFs when ideal lattice data become available.",
+      "authors": [
+        "Xiangdong Ji",
+        "Yushan Su"
+      ],
+      "pdf": "https://arxiv.org/pdf/2606.22224v2",
+      "link": "https://arxiv.org/abs/2606.22224v2",
+      "published": "2026-06-20T20:58:34Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph",
+        "nucl-th"
+      ],
+      "inspire": {
+        "control_number": "3170827",
+        "inspire_url": "https://inspirehep.net/literature/3170827",
+        "doi": "10.1103/8ytm-zbf4",
+        "publication_info": [
+          {
+            "journal_title": "Phys.Rev.Lett.",
+            "journal_volume": "137",
+            "artid": "161901",
+            "year": 2026,
+            "journal_issue": "16"
+          }
+        ],
+        "citation_count": 2,
+        "journal_ref": "Phys.Rev.Lett., 137, artid 161901, 2026"
       }
     },
     {
@@ -3330,29 +3476,6 @@
         ],
         "citation_count": 0,
         "journal_ref": "PoS, LATTICE2025, artid 100, p. 100, 2026"
-      }
-    },
-    {
-      "id": "2606.14642v5",
-      "title": "Zeros of the partition function for 12 flavor QCD",
-      "summary": "We consider a four dimensional $SU(3)$ lattice gauge theory with 12 staggered fermions having identical masses and an unimproved action. Using sets of plaquette distributions for various inverse bare couplings $β$, we reconstruct the density of states with the Ferrenberg -Swendsen method and calculate the zeros of the partition in the complex $β$ plane with bare quark masses $m_q$ = 0.02, 0.06, 0.08 and 0.1 for hypercubes of linear size $L$= 4, 6, 8, 10, and 12. Our hypothesis is that there is a line of first order transitions in the $(m_q,β)$ plane ending at a second order phase transition. We expect this transition to be in the 4D Ising, mean field, universality class. We fit the $L$ dependence of the zeros with the lowest imaginary part using two ($y = bL^{-d}$) and three ($y = a + bL^{-d}$) parameter fits. For $m_q$ = 0.02 the results provide strong support for a first order phase transition ($d=3.98(6)$, and $a$ statistically compatible with 0). The results also indicate, with less statistical significance for $m_q=0.06$, that the three other masses are above the critical value $m_q^c$. In addition, we suggest that the infinite volume gap for the lowest zero $a$, can be represented as $a\\simeq A(m_q-m_q^c)^{B}$ with $m_q^c\\sim 0.05$ and $B\\sim 1$. Given that there are only three data points with significant error bars, it is difficult to rule out the mean field value $B=3/2$. Combining this result with spectroscopic results by Jin and Mawhinney, indicates that the gap with real axis (Lee-Yang edge) scales roughly like $m_σ^2$ or $m_σ^3$, where $m_σ$ is the mass of the $0^{++}$ scalar which is also the lowest excitation.",
-      "authors": [
-        "Anas Saleh",
-        "Michael Hite",
-        "Paul Zelle",
-        "Diego Floor",
-        "Yannick Meurice"
-      ],
-      "pdf": "https://arxiv.org/pdf/2606.14642v5",
-      "link": "https://arxiv.org/abs/2606.14642v5",
-      "published": "2026-06-12T17:05:55Z",
-      "categories": [
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3168353",
-        "inspire_url": "https://inspirehep.net/literature/3168353",
-        "citation_count": 1
       }
     },
     {
@@ -3896,6 +4019,79 @@
       }
     },
     {
+      "id": "2605.00339v1",
+      "title": "Evidence for Quark Confinement in the Proton",
+      "summary": "The strong interaction is the fundamental force that holds quarks and the gluon force carriers together to form protons and neutrons and also binds the atomic nucleus. The theory governing quark-gluon interactions is Quantum Chromodynamics (QCD). A wide variety of experimental data teaches us that quarks and gluons cannot be observed in isolation, a phenomenon known as confinement that is unique to QCD. But no one has used QCD to mathematically prove confinement. Here we show how to define and measure the force on quarks in the proton using available experimental data. Direct evidence for confinement is obtained because the force is found to be attractive and constant for a wide range of quark positions. This work guides future experimental efforts at future Electron-Ion Colliders aimed at obtaining a rigorous quantitative understanding of confinement and the origin of nuclear mass.",
+      "authors": [
+        "Xiangdong Ji",
+        "Gerald A. Miller",
+        "Chen Yang"
+      ],
+      "pdf": "https://arxiv.org/pdf/2605.00339v1",
+      "link": "https://arxiv.org/abs/2605.00339v1",
+      "published": "2026-05-01T01:43:06Z",
+      "categories": [
+        "hep-ph",
+        "hep-ex",
+        "hep-lat",
+        "nucl-ex",
+        "nucl-th"
+      ],
+      "inspire": {
+        "control_number": "3150807",
+        "inspire_url": "https://inspirehep.net/literature/3150807",
+        "doi": "10.34133/research.1369",
+        "publication_info": [
+          {
+            "journal_title": "Research",
+            "journal_volume": "9",
+            "page_start": "1369",
+            "artid": "1369",
+            "year": 2026
+          }
+        ],
+        "citation_count": 7,
+        "journal_ref": "Research, 9, artid 1369, p. 1369, 2026"
+      }
+    },
+    {
+      "id": "2605.10946v1",
+      "title": "Continuum-Limit HQET LCDAs from Lattice QCD for Tightening B Decay Uncertainties",
+      "summary": "Heavy meson HQET light-cone distribution amplitudes (LCDAs) are critical for precision predictions of $B$ meson weak decays, but currently are one of dominant theoretical uncertainties that obscure interpretations of $B$ anomalies and CP-violating measurements. Building on the established HQLaMET framework, supplemented by lattice QCD calculations of the OPE moments, we present a precise lattice QCD calculation of HQET LCDAs by employing multi-ensemble simulations for continuum and physical pion mass extrapolation, quantifying comprehensive systematic errors, and validating results through OPE moment cross-validation. Details of the lattice calculations are provided in a companion paper \\cite{HeavymesonDA_long_paper}. Our final results for key inverse moments (at $μ=1$ GeV) are $λ_B=0.340(20)$ GeV and $σ_B^{(1)}=1.685(63)$, with the total uncertainty reduced by a factor of three relative to the previous analysis. These results can greatly reduce the uncertainty in the $B \\to K^*$ form factors in the large-recoil region. This work resolves the long-standing bottleneck in first-principles predictions of heavy meson LCDAs, advancing precision flavor physics to new frontiers.",
+      "authors": [
+        "Xue-Ying Han",
+        "Hao-Fei Gao",
+        "Jun Hua",
+        "Xiangdong Ji",
+        "Xiangyu Jiang",
+        "Cai-Dian Lü",
+        "Andreas Schäfer",
+        "Jin-Xin Tan",
+        "Ji-Hao Wang",
+        "Wei Wang",
+        "Ji Xu",
+        "Yi-Bo Yang",
+        "Fu-Wei Zhang",
+        "Jian-Hui Zhang",
+        "Jia-Lu Zhang",
+        "Mu-Hua Zhang",
+        "Qi-An Zhang",
+        "Shuai Zhao"
+      ],
+      "pdf": "https://arxiv.org/pdf/2605.10946v1",
+      "link": "https://arxiv.org/abs/2605.10946v1",
+      "published": "2026-04-29T09:50:53Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph"
+      ],
+      "inspire": {
+        "control_number": "3154615",
+        "inspire_url": "https://inspirehep.net/literature/3154615",
+        "citation_count": 7
+      }
+    },
+    {
       "id": "2604.26376v1",
       "title": "Quantum Complexity and New Directions in Nuclear Physics and High-Energy Physics Phenomenology",
       "summary": "Advances in quantum information science (QIS) are providing transformative insights into the complexity of quantum many-body systems, potentially defining new frontiers in nuclear and high-energy physics. This review explores how QIS-derived techniques are fostering new analytic frameworks and algorithms - both classical and quantum - to tackle (some of the) present barriers to discovery in fundamental physics, with applicability to other science domains. We highlight how these techniques are shedding new light on the structure and dynamics of hadrons, nuclei, matter in extreme conditions, and beyond. Importantly, they are expected to play an essential role in the development of large-scale quantum simulations of such systems, particularly in setting the balance among quantum and classical computational resources.",
@@ -3916,6 +4112,42 @@
         "control_number": "3150112",
         "inspire_url": "https://inspirehep.net/literature/3150112",
         "citation_count": 29
+      }
+    },
+    {
+      "id": "2604.25802v1",
+      "title": "Determination of heavy meson light-cone distribution amplitudes: theoretical framework and lattice simulations",
+      "summary": "We present a first-principles determination of heavy meson light-cone distribution amplitudes (LCDAs) from lattice QCD in the continuum limit, improving substantially on our previous pioneering study. Within the heavy-quark large-momentum effective theory (HQLaMET) framework, supplemented by lattice QCD calculations of the OPE moments, we analyze six ensembles with lattice spacings ranging from $a=0.0519-0.1053$\\,fm and pion masses from $m_π=135.5-317.2$\\,MeV, thereby enabling controlled continuum, chiral, and infinite-momentum extrapolations to the physical point. Momentum-smeared sources, hypercubic-smeared Wilson lines, and optimized interpolating operators are adopted to significantly improved signals for the nonlocal correlators. Within a unified framework, we determine both QCD LCDAs and HQET LCDAs. Our resulting QCD LCDAs of $D$ meson peak at $y\\approx 0.2-0.3$, with total uncertainties below $30\\%$ for $0.1<y<0.9$. The leading-twist HQET LCDA is constructed using a peak-and-tail factorization, in which the nonperturbative peak region is obtained from lattice QCD and the perturbative tail is incorporated from HQET, with the two regions combined through a model-independent Laguerre-polynomial parametrization. At $μ=1$\\,GeV, we obtain the inverse moment of HQET LCDA $λ_B=0.340(20)$\\,GeV and first inverse-logarithmic moment $σ_B^{(1)}=1.685(63)$, consistent with experimental constraints and phenomenological determinations. Direct lattice calculations based on operator product expansion provide a nontrivial cross-check of the LaMET results. Final results and phenomenological impact of these results are presented in a companion paper~\\cite{HeavymesonDA_short_paper}. Our results remove the single-lattice-spacing limitation of the previous study, and provide a robust determinations of heavy meson LCDAs in both QCD and HQET for next-generation heavy flavor physics.",
+      "authors": [
+        "Hao-Fei Gao",
+        "Xue-Ying Han",
+        "Jun Hua",
+        "Xiangdong Ji",
+        "Xiangyu Jiang",
+        "Cai-Dian Lü",
+        "Andreas Schäfer",
+        " Jin-XinTan",
+        "Ji-Hao Wang",
+        "Wei Wang",
+        "Ji Xu",
+        "Yi-Bo Yang",
+        "Fu-Wei Zhang",
+        "Jian-Hui Zhang",
+        "Jia-Lu Zhang",
+        "Mu-Hua Zhang",
+        "Qi-An Zhang",
+        "Shuai Zhao"
+      ],
+      "pdf": "https://arxiv.org/pdf/2604.25802v1",
+      "link": "https://arxiv.org/abs/2604.25802v1",
+      "published": "2026-04-28T16:11:05Z",
+      "categories": [
+        "hep-lat"
+      ],
+      "inspire": {
+        "control_number": "3149743",
+        "inspire_url": "https://inspirehep.net/literature/3149743",
+        "citation_count": 14
       }
     },
     {
@@ -4780,39 +5012,6 @@
       }
     },
     {
-      "id": "2603.18438v3",
-      "title": "$Ξ_b \\to Ξ$ form factors from lattice QCD and Standard-Model predictions for $Ξ_b \\to Ξμ^+μ^-$ and $Ξ_b \\to Ξγ$ decays",
-      "summary": "We present the first lattice QCD determination of the $Ξ_b \\to Ξ$ vector, axial-vector, and tensor form factors, which are relevant for the theory of rare decays including $Ξ_b \\to Ξ\\ell^+\\ell^-$ and $Ξ_b \\to Ξγ$. The calculation is performed with 2+1 flavors of domain-wall fermions at three different lattice spacings and pion masses in the range from approximately 430 to 230 MeV. The bottom quark is implemented using an anisotropic clover action. Three-point functions with a wide range of source-sink separations and model averaging are used to extract the ground-state contributions. We fit the dependence of the form factors on the momentum transfer, the pion mass, and the lattice spacing using modified $z$ expansions that account for subthreshold branch cuts, and apply dispersive bounds and asymptotic-behavior constraints to achieve controlled uncertainties in the full semileptonic kinematic region. Using our form factor results, we present Standard-Model predictions for the $Ξ_b^- \\to Ξ^- γ$ and $Ξ_b^- \\to Ξ^- μ^+μ^-$ branching fractions and two angular observables.",
-      "authors": [
-        "Callum Farrell",
-        "Stefan Meinel"
-      ],
-      "pdf": "https://arxiv.org/pdf/2603.18438v3",
-      "link": "https://arxiv.org/abs/2603.18438v3",
-      "published": "2026-03-19T02:56:21Z",
-      "categories": [
-        "hep-lat",
-        "hep-ex",
-        "hep-ph"
-      ],
-      "inspire": {
-        "control_number": "3131487",
-        "inspire_url": "https://inspirehep.net/literature/3131487",
-        "doi": "10.1103/4rg4-sd18",
-        "publication_info": [
-          {
-            "journal_title": "Phys.Rev.D",
-            "journal_volume": "113",
-            "artid": "114521",
-            "year": 2026,
-            "journal_issue": "11"
-          }
-        ],
-        "citation_count": 6,
-        "journal_ref": "Phys.Rev.D, 113, artid 114521, 2026"
-      }
-    },
-    {
       "id": "2603.17971v2",
       "title": "CaRBM: A Fixed-Depth Quantum Algorithm with Partial Correction for Thermal State Preparation",
       "summary": "We introduce the CaRBM algorithm for fixed-depth thermal state preparation. Our algorithm is based on thermal state purification and uses the Restricted Boltzmann Machine (RBM) block-encoding scheme to implement the imaginary-time propagator $e^{-βH}$, which is implemented in the quantum circuit in a fixed-depth manner via Cartan decomposition. Our algorithm performs best at high temperatures, with the success probability of the block encoding decreasing as the temperature decreases. To increase the success probability, we have devised a correction scheme for the block-encoding that increases the temperature range our algorithm reliably probes. We demonstrate our algorithm by calculating the partition function zeros of the XXZ model and the phase diagram of the Gross-Neveu model, which is a model of strongly interacting relativistic fermions.",
@@ -4951,80 +5150,6 @@
         ],
         "citation_count": 0,
         "journal_ref": "PoS, LATTICE2025, artid 212, p. 212, 2026"
-      }
-    },
-    {
-      "id": "2603.12418v3",
-      "title": "Binding energy of the $T_{bb}$ tetraquark from lattice QCD with relativistic and nonrelativistic heavy-quark actions",
-      "summary": "We present a new determination of the $\\bar b \\bar b u d$ ($J^P=1^+$, $I=0$) tetraquark binding energy using lattice QCD with domain-wall light quarks and a nonperturbatively tuned three-parameter anisotropic-clover ``relativistic'' action for the $b$ quarks. We also perform a direct comparison with a reanalysis of data generated in prior work using a lattice-NRQCD action for the $b$ quarks and otherwise identical parameters. Using the new data with relativistic $b$ quarks from seven different ensembles with multiple lattice spacings and pion masses, we perform combined chiral and continuum extrapolations and obtain $(m_{T_{bb}}-m_B-m_{B^*})_{\\rm RHQ}=(-76 \\pm 23)$ MeV. For the NRQCD data from five ensembles, we perform chiral-only extrapolations and obtain $(m_{T_{bb}}-m_B-m_{B^*})_{\\rm NRQCD}=(-74 \\pm 17 \\pm 10)$ MeV. The lower magnitude of the results obtained here, compared to the original analysis in Phys. Rev. D 100, 014503 (2019), is due to the use of the symmetric parts of the correlation matrices with local four-quark operators only.",
-      "authors": [
-        "Jakob Hoffmann",
-        "Stefan Meinel"
-      ],
-      "pdf": "https://arxiv.org/pdf/2603.12418v3",
-      "link": "https://arxiv.org/abs/2603.12418v3",
-      "published": "2026-03-12T19:59:18Z",
-      "categories": [
-        "hep-lat",
-        "hep-ph",
-        "nucl-th"
-      ],
-      "inspire": {
-        "control_number": "3129046",
-        "inspire_url": "https://inspirehep.net/literature/3129046",
-        "doi": "10.1103/j29k-6rx5",
-        "publication_info": [
-          {
-            "journal_title": "Phys.Rev.D",
-            "journal_volume": "113",
-            "artid": "114516",
-            "year": 2026,
-            "journal_issue": "11"
-          }
-        ],
-        "citation_count": 2,
-        "journal_ref": "Phys.Rev.D, 113, artid 114516, 2026"
-      }
-    },
-    {
-      "id": "2603.12391v2",
-      "title": "Hybrid Analog-Digital Simulation of the Abelian Higgs model",
-      "summary": "To investigate gauge theories with near-term quantum computers warrants exploration of nontraditional quantum simulators to find resource-efficient simulation protocols and ultimately access exotic features of different field theories, including unexplored regimes of the QCD phase diagram. In this work, using superconducting transmon qutrit processors, we formulate and implement a pulse-based, three-level, hybrid analog-digital simulation protocol of the (1+1) dimensional Abelian Higgs model (AHM) on two sites. Alongside this approach, we experimentally realize a gate-based implementation of the same model. Using the natural mapping of the three-level truncation of the transmon Hilbert space to the spin-1 truncated AHM, we observe real time dynamics of AHM field observables, which are analogous to electric field operators, with both protocols. For the analog-digital protocol, we engineer a Floquet simulation with a combination of local analog drives, driven modification of the natural interaction Hamiltonian of the two transmons, and dynamical decoupling pulses. For the digital protocol, we use a state-of-the-art qutrit processor to implement a Trotterized simulation of the model incorporating advanced error mitigation techniques. We further discuss the scalability of the two approaches, and their potential to be extended to the simulation of other model Hamiltonians. Our experiments demonstrate a viable platform for future studies of spin-1 and SU(3) based gauge theory models on current and near-term transmon qutrit processors.",
-      "authors": [
-        "Muhammad Asaduzzaman",
-        "Rayleigh W. Parker",
-        "Noah Goss",
-        "Ahmed I. Mohamed",
-        "Max Neiderbach",
-        "Zane Ozzello",
-        "Ravi K. Naik",
-        "Alexander F. Kemper",
-        "Irfan Siddiqi",
-        "Yannick Meurice",
-        "Machiel S. Blok"
-      ],
-      "pdf": "https://arxiv.org/pdf/2603.12391v2",
-      "link": "https://arxiv.org/abs/2603.12391v2",
-      "published": "2026-03-12T19:10:16Z",
-      "categories": [
-        "quant-ph",
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3129090",
-        "inspire_url": "https://inspirehep.net/literature/3129090",
-        "doi": "10.1103/r632-zl7s",
-        "publication_info": [
-          {
-            "journal_title": "Phys.Rev.A",
-            "journal_volume": "114",
-            "artid": "042462",
-            "year": 2026,
-            "journal_issue": "4"
-          }
-        ],
-        "citation_count": 5,
-        "journal_ref": "Phys.Rev.A, 114, artid 042462, 2026"
       }
     },
     {
@@ -6063,6 +6188,30 @@
         "control_number": "3109204",
         "inspire_url": "https://inspirehep.net/literature/3109204",
         "citation_count": 0
+      }
+    },
+    {
+      "id": "2601.12189v1",
+      "title": "Asymptotic Long-Distance Expansion of Euclidean Correlators in Lattice Parton Applications",
+      "summary": "Bilinear Euclidean quark and gluon correlators with Wilson links have been used widely for applications of large-momentum effective field theories to computing non-perturbative collinear and soft parton physics. Due to color confinement, these correlators decay exponentially at large spatial distances, a behavior crucial for computing momentum-space Fourier transformations with controlled errors from lattice QCD data. Using heavy-quark effective theory reduction, dispersive analysis, Lorentz symmetry, and heavy-flavor spectra, we determine the leading and next-to-leading asymptotic behaviors and relate the expansion parameters to binding energies of heavy-flavor hadrons. We demonstrate the results through two-loop calculations in $φ^3$ theory and from the perspective of locality and analyticity. We also study the impact of the asymptotic analysis on realistic lattice QCD data and demonstrate reliable error estimates.",
+      "authors": [
+        "Xiangdong Ji",
+        "Yizhuang Liu",
+        "Yushan Su"
+      ],
+      "pdf": "https://arxiv.org/pdf/2601.12189v1",
+      "link": "https://arxiv.org/abs/2601.12189v1",
+      "published": "2026-01-17T22:39:56Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph",
+        "hep-th",
+        "nucl-th"
+      ],
+      "inspire": {
+        "control_number": "3109203",
+        "inspire_url": "https://inspirehep.net/literature/3109203",
+        "citation_count": 1
       }
     },
     {
