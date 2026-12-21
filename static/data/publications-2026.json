@@ -1,7 +1,29 @@
 {
-  "generated": "2026-12-20T11:57:08.887570+00:00Z",
-  "count": 234,
+  "generated": "2026-12-21T14:46:38.151786+00:00Z",
+  "count": 235,
   "publications": [
+    {
+      "id": "2612.31274v1",
+      "title": "Primitive Gates for $Σ(36\\times 3)$ on a Heterogeneous Qudit Architecture",
+      "summary": "We construct the primitive gates for simulations of pure SU(3) gauge theory with the 108-element discrete subgroup $Σ(36\\times3)$ on a register of a quheptacosadit ($d=27$) and a ququart ($d=4$). As native gates we take SNAP and displacement gates on each bosonic mode and, as the entangling gate, a joint SNAP gate on two modes. The multiplication gate needs this gate on two $d=27$ modes, which has not been demonstrated. We compile every piece into layers of these gates, with fidelities evaluated on 120 Fock levels. One Trotter step of a single plaquette then requires 2437 layers when the total infidelity of the compiled pieces is at most $10^{-3}$. These numbers set targets for hardware. With the fastest measured SNAP gates one Trotter step takes milliseconds, and a total error of 1\\% per step requires a hardware error per layer of about $4\\times10^{-6}$. For photon loss alone in the register that is acted on, this means a cavity lifetime of about 5~s at a layer time of $1.55~μ$s, which assumes a simulated fast SNAP gate, and about 20~s if the idle registers lose photons at the same rate.",
+      "authors": [
+        "Denis Bitnaya",
+        "Henry Lamm",
+        "Edison M. Murairi"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.31274v1",
+      "link": "https://arxiv.org/abs/2612.31274v1",
+      "published": "2026-12-18T18:20:41Z",
+      "categories": [
+        "hep-lat",
+        "quant-ph"
+      ],
+      "inspire": {
+        "control_number": "3245984",
+        "inspire_url": "https://inspirehep.net/literature/3245984",
+        "citation_count": 0
+      }
+    },
     {
       "id": "2612.29381v1",
       "title": "3+1d SU(3) Yang-Mills with the theta-term using neural-network quantum states",
@@ -190,7 +212,7 @@
       "inspire": {
         "control_number": "3242311",
         "inspire_url": "https://inspirehep.net/literature/3242311",
-        "citation_count": 0
+        "citation_count": 1
       }
     },
     {
@@ -774,7 +796,7 @@
       "inspire": {
         "control_number": "3230241",
         "inspire_url": "https://inspirehep.net/literature/3230241",
-        "citation_count": 0
+        "citation_count": 1
       }
     },
     {
@@ -987,7 +1009,7 @@
       "inspire": {
         "control_number": "3226123",
         "inspire_url": "https://inspirehep.net/literature/3226123",
-        "citation_count": 3
+        "citation_count": 4
       }
     },
     {
@@ -1856,7 +1878,7 @@
       "inspire": {
         "control_number": "3204867",
         "inspire_url": "https://inspirehep.net/literature/3204867",
-        "citation_count": 11
+        "citation_count": 12
       }
     },
     {
@@ -2533,7 +2555,7 @@
       "inspire": {
         "control_number": "3187234",
         "inspire_url": "https://inspirehep.net/literature/3187234",
-        "citation_count": 1
+        "citation_count": 2
       }
     },
     {
@@ -2734,7 +2756,7 @@
       "inspire": {
         "control_number": "3183932",
         "inspire_url": "https://inspirehep.net/literature/3183932",
-        "citation_count": 7
+        "citation_count": 8
       }
     },
     {
@@ -3529,7 +3551,7 @@
             "year": 2026
           }
         ],
-        "citation_count": 10,
+        "citation_count": 11,
         "journal_ref": "Phys.Rev.Lett., 137, artid 231904, 2026"
       }
     },
@@ -3687,7 +3709,18 @@
       "inspire": {
         "control_number": "3164198",
         "inspire_url": "https://inspirehep.net/literature/3164198",
-        "citation_count": 12
+        "doi": "10.1007/JHEP12(2026)190",
+        "publication_info": [
+          {
+            "journal_title": "JHEP",
+            "journal_volume": "12",
+            "page_start": "190",
+            "artid": "190",
+            "year": 2026
+          }
+        ],
+        "citation_count": 12,
+        "journal_ref": "JHEP, 12, artid 190, p. 190, 2026"
       }
     },
     {
@@ -5601,7 +5634,7 @@
             "journal_issue": "1"
           }
         ],
-        "citation_count": 20,
+        "citation_count": 21,
         "journal_ref": "Phys.Rev.D, 114, artid 014513, 2026"
       }
     },

@@ -1,7 +1,29 @@
 {
-  "generated": "2026-12-20T11:57:08.952211+00:00Z",
-  "count": 234,
+  "generated": "2026-12-21T14:46:38.192278+00:00Z",
+  "count": 235,
   "publications": [
+    {
+      "id": "2612.31274v1",
+      "title": "Primitive Gates for $Σ(36\\times 3)$ on a Heterogeneous Qudit Architecture",
+      "summary": "We construct the primitive gates for simulations of pure SU(3) gauge theory with the 108-element discrete subgroup $Σ(36\\times3)$ on a register of a quheptacosadit ($d=27$) and a ququart ($d=4$). As native gates we take SNAP and displacement gates on each bosonic mode and, as the entangling gate, a joint SNAP gate on two modes. The multiplication gate needs this gate on two $d=27$ modes, which has not been demonstrated. We compile every piece into layers of these gates, with fidelities evaluated on 120 Fock levels. One Trotter step of a single plaquette then requires 2437 layers when the total infidelity of the compiled pieces is at most $10^{-3}$. These numbers set targets for hardware. With the fastest measured SNAP gates one Trotter step takes milliseconds, and a total error of 1\\% per step requires a hardware error per layer of about $4\\times10^{-6}$. For photon loss alone in the register that is acted on, this means a cavity lifetime of about 5~s at a layer time of $1.55~μ$s, which assumes a simulated fast SNAP gate, and about 20~s if the idle registers lose photons at the same rate.",
+      "authors": [
+        "Denis Bitnaya",
+        "Henry Lamm",
+        "Edison M. Murairi"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.31274v1",
+      "link": "https://arxiv.org/abs/2612.31274v1",
+      "published": "2026-12-18T18:20:41Z",
+      "categories": [
+        "hep-lat",
+        "quant-ph"
+      ],
+      "inspire": {
+        "control_number": "3245984",
+        "inspire_url": "https://inspirehep.net/literature/3245984",
+        "citation_count": 0
+      }
+    },
     {
       "id": "2612.29381v1",
       "title": "3+1d SU(3) Yang-Mills with the theta-term using neural-network quantum states",
@@ -94,29 +116,6 @@
       "inspire": {
         "control_number": "3243110",
         "inspire_url": "https://inspirehep.net/literature/3243110",
-        "citation_count": 0
-      }
-    },
-    {
-      "id": "2612.23284v1",
-      "title": "One-loop matching of Coulomb-gauge quasi-generalized parton distributions",
-      "summary": "We formulate flavor-nonsinglet quasi generalized parton distributions (GPDs) using equal-time Coulomb-gauge correlators and determine their one-loop matching {to the light-cone GPDs} for the unpolarized, helicity, and transversity channels within large-momentum effective theory. In the forward and crossed limits, the off-forward matching kernels reduce to {those} for the Coulomb-gauge quasi parton distribution function and {meson} distribution amplitude, respectively. Complementing the momentum-space results, {our} direct calculation in coordinate space reveals a nontrivial dependence of the Coulomb-gauge matching kernels on the partonic longitudinal momentum, in addition to the short-distance separation. These results provide the theoretical foundation for lattice QCD calculations of GPDs using the Coulomb-gauge approach.",
-      "authors": [
-        "Wei-Yang Liu",
-        "Swagato Mukherjee",
-        "Fei Yao",
-        "Yong Zhao"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.23284v1",
-      "link": "https://arxiv.org/abs/2612.23284v1",
-      "published": "2026-12-14T20:21:06Z",
-      "categories": [
-        "hep-ph",
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3243066",
-        "inspire_url": "https://inspirehep.net/literature/3243066",
         "citation_count": 0
       }
     }
