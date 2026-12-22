@@ -1,7 +1,37 @@
 {
-  "generated": "2026-12-21T14:46:38.151786+00:00Z",
-  "count": 235,
+  "generated": "2026-12-22T13:50:33.390707+00:00Z",
+  "count": 236,
   "publications": [
+    {
+      "id": "2612.31533v1",
+      "title": "Precise Determination of Pion and Kaon Distribution Amplitudes from Lattice QCD",
+      "summary": "We present a precision lattice-QCD determination of the $x$-dependent leading-twist pion and kaon light-cone distribution amplitudes (LCDAs) within large-momentum effective theory (LaMET). Operator selection based on LaMET power counting reduces statistical uncertainties in the correlator ratio by a factor of 5 to 6, enabling systematic control of excited-state contamination. Combining Wilson-line self-renormalization, leading-renormalon resummation, next-to-next-to-leading-order (NNLO) matching, and asymptotic long-distance continuation yields better control on the systematic uncertainties and then the most precise lattice determinations of these LCDAs to date. By replacing the first and second moments of the LCDA with values obtained from local operators that are consistent within uncertainties but more precise, our LCDA predictions are further improved. NNLO predictions for pion and kaon electromagnetic form factors demonstrate the importance of LCDA shape information beyond the lowest moments and the potential of our precision LCDAs to improve predictions for hard exclusive processes.",
+      "authors": [
+        " Lattice Parton Collaboration",
+        "Ji-Hao Wang",
+        "Mengchu Cai",
+        "Jun Hua",
+        "Xiangdong Ji",
+        "Jian Liang",
+        "Andreas Schäfer",
+        "Wei Wang",
+        "Yi-Bo Yang",
+        "Jian-Hui Zhang",
+        "Qi-An Zhang"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.31533v1",
+      "link": "https://arxiv.org/abs/2612.31533v1",
+      "published": "2026-12-18T19:24:27Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph"
+      ],
+      "inspire": {
+        "control_number": "3246267",
+        "inspire_url": "https://inspirehep.net/literature/3246267",
+        "citation_count": 0
+      }
+    },
     {
       "id": "2612.31274v1",
       "title": "Primitive Gates for $Σ(36\\times 3)$ on a Heterogeneous Qudit Architecture",
@@ -942,7 +972,7 @@
       "inspire": {
         "control_number": "3226653",
         "inspire_url": "https://inspirehep.net/literature/3226653",
-        "citation_count": 3
+        "citation_count": 4
       }
     },
     {
@@ -1595,7 +1625,7 @@
       "inspire": {
         "control_number": "3210666",
         "inspire_url": "https://inspirehep.net/literature/3210666",
-        "citation_count": 2
+        "citation_count": 3
       }
     },
     {
@@ -2578,7 +2608,7 @@
       "inspire": {
         "control_number": "3186862",
         "inspire_url": "https://inspirehep.net/literature/3186862",
-        "citation_count": 6
+        "citation_count": 7
       }
     },
     {
@@ -3403,7 +3433,7 @@
             "journal_issue": "16"
           }
         ],
-        "citation_count": 2,
+        "citation_count": 3,
         "journal_ref": "Phys.Rev.Lett., 137, artid 161901, 2026"
       }
     },
@@ -4689,7 +4719,7 @@
             "journal_issue": "1"
           }
         ],
-        "citation_count": 14,
+        "citation_count": 15,
         "journal_ref": "Phys.Rev.D, 114, artid 014505, p. 1, 2026"
       }
     },
