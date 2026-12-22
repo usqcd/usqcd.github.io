@@ -1,7 +1,37 @@
 {
-  "generated": "2026-12-21T14:46:38.192278+00:00Z",
-  "count": 235,
+  "generated": "2026-12-22T13:50:33.458358+00:00Z",
+  "count": 236,
   "publications": [
+    {
+      "id": "2612.31533v1",
+      "title": "Precise Determination of Pion and Kaon Distribution Amplitudes from Lattice QCD",
+      "summary": "We present a precision lattice-QCD determination of the $x$-dependent leading-twist pion and kaon light-cone distribution amplitudes (LCDAs) within large-momentum effective theory (LaMET). Operator selection based on LaMET power counting reduces statistical uncertainties in the correlator ratio by a factor of 5 to 6, enabling systematic control of excited-state contamination. Combining Wilson-line self-renormalization, leading-renormalon resummation, next-to-next-to-leading-order (NNLO) matching, and asymptotic long-distance continuation yields better control on the systematic uncertainties and then the most precise lattice determinations of these LCDAs to date. By replacing the first and second moments of the LCDA with values obtained from local operators that are consistent within uncertainties but more precise, our LCDA predictions are further improved. NNLO predictions for pion and kaon electromagnetic form factors demonstrate the importance of LCDA shape information beyond the lowest moments and the potential of our precision LCDAs to improve predictions for hard exclusive processes.",
+      "authors": [
+        " Lattice Parton Collaboration",
+        "Ji-Hao Wang",
+        "Mengchu Cai",
+        "Jun Hua",
+        "Xiangdong Ji",
+        "Jian Liang",
+        "Andreas Schäfer",
+        "Wei Wang",
+        "Yi-Bo Yang",
+        "Jian-Hui Zhang",
+        "Qi-An Zhang"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.31533v1",
+      "link": "https://arxiv.org/abs/2612.31533v1",
+      "published": "2026-12-18T19:24:27Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph"
+      ],
+      "inspire": {
+        "control_number": "3246267",
+        "inspire_url": "https://inspirehep.net/literature/3246267",
+        "citation_count": 0
+      }
+    },
     {
       "id": "2612.31274v1",
       "title": "Primitive Gates for $Σ(36\\times 3)$ on a Heterogeneous Qudit Architecture",
@@ -94,28 +124,6 @@
       "inspire": {
         "control_number": "3243540",
         "inspire_url": "https://inspirehep.net/literature/3243540",
-        "citation_count": 0
-      }
-    },
-    {
-      "id": "2612.23631v1",
-      "title": "Field-space estimators for magnetic polarizabilities: validation and the neutron in quenched lattice QCD",
-      "summary": "We study the extraction of magnetic polarizabilities from background-field lattice correlators with field-space estimators: fixed linear combinations of the energy shifts at several field strengths (our three-field estimator cancels the $B^4$ and $B^6$ terms exactly), and weight-free null tests of the assumed field response. We apply them to the neutron on archival quenched correlators ($24^3\\times48$, $β=6.0$, $m_π=338$-$693$ MeV) and draw three methodological conclusions. First, the stencils combine several fields at almost no cost in precision, and their null test exposes an artifact of the arithmetic spin average in the archival recipe that roughly doubles the apparent $β_M$. Second, a plateau in the nucleon mass does not imply a plateau in the polarizability: the field-even shift keeps rising with Euclidean time, the rise is carried by the $B^2$ coefficient at every field, and the field response of the $Δ$ correlators supports its interpretation as field-induced mixing with the $Δ^0$. Third, correcting for the admixture requires transferring it from the $Δ^0$ channel to the neutron; we show with mock data how this transfer can fail and how paired neutron-side fits detect the failure. As a worked example, a two-level correction with mock-based bias removal gives conditional estimates $β_n=3.24(26)^{+0.17}_{-0.20}(52)$ at $m_π=338$ MeV and $3.73(21)^{+0.17}_{-0.20}(60)$ at 693 MeV in units of $10^{-4}$ fm$^3$ (statistical, analysis systematic within the two-level time model, scale). The analysis errors do not include an unresolved dependence on the temporal model: neutron-only fits starting later lie higher, and the window pattern at 693 MeV is not reproduced by two of our three baseline mock models. The values are responses of this quenched, heavy-pion, single-volume setup with walls about 1 fm from the source, and are not extrapolated.",
-      "authors": [
-        "Scott Moerschbacher",
-        "Frank X. Lee"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.23631v1",
-      "link": "https://arxiv.org/abs/2612.23631v1",
-      "published": "2026-12-15T03:05:07Z",
-      "categories": [
-        "hep-lat",
-        "hep-ph",
-        "nucl-th"
-      ],
-      "inspire": {
-        "control_number": "3243110",
-        "inspire_url": "https://inspirehep.net/literature/3243110",
         "citation_count": 0
       }
     }
