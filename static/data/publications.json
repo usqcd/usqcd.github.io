@@ -1,7 +1,30 @@
 {
-  "generated": "2026-12-22T13:50:33.458358+00:00Z",
-  "count": 236,
+  "generated": "2026-12-23T13:31:03.707668+00:00Z",
+  "count": 228,
   "publications": [
+    {
+      "id": "2612.37505v1",
+      "title": "Robust estimation of energy eigenvalues from the Hamiltonian",
+      "summary": "The computation of energy eigenvalues remains a non-trivial task for numerical methods like lattice field theory. One conventional approach to this task requires the estimation of two-point correlation functions using Monte Carlo techniques. These stochastic estimators commonly exhibit excited state contamination at early Euclidean times, and an exponentially bad signal-to-noise ratio at large Euclidean times. These features therefore pose challenges for robust extraction of information about low-lying energy eigenstates. In this work, we employ the variational Monte Carlo approach to determine the low-lying energy eigenvalues of the Hamiltonian. The low-energy eigenstates are represented using neural quantum states, which provide a flexible variational parameterization of the field-theory wave functional, and are optimized directly through the Hamiltonian expectation value. In this approach, the statistical uncertainty and excited state contamination can both be reduced simultaneously. Moreover, rigorous two-sided bounds on the locations of energy eigenvalues can be computed directly from the numerical data. This ensures that estimated energies are agnostic to the chosen ansatz. We verify this approach in a solvable field theory where certain two-point correlators exhibit excited state contamination and a signal-to-noise problem qualitatively similar to that encountered in quantum chromodynamics (QCD).",
+      "authors": [
+        "Martí Rovira",
+        "Assumpta Parreño",
+        "Robert J. Perry"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.37505v1",
+      "link": "https://arxiv.org/abs/2612.37505v1",
+      "published": "2026-12-22T17:15:07Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph",
+        "nucl-th"
+      ],
+      "inspire": {
+        "control_number": "3247335",
+        "inspire_url": "https://inspirehep.net/literature/3247335",
+        "citation_count": 0
+      }
+    },
     {
       "id": "2612.31533v1",
       "title": "Precise Determination of Pion and Kaon Distribution Amplitudes from Lattice QCD",
@@ -78,7 +101,7 @@
         "publication_info": [
           {}
         ],
-        "citation_count": 0
+        "citation_count": 1
       }
     },
     {
@@ -101,29 +124,6 @@
       "inspire": {
         "control_number": "3243839",
         "inspire_url": "https://inspirehep.net/literature/3243839",
-        "citation_count": 0
-      }
-    },
-    {
-      "id": "2612.25310v1",
-      "title": "Determination of the $Nπ$ scattering lengths in the $I=\\frac{1}{2}$ and $I=\\frac{3}{2}$ channels with lattice QCD at physical pion mass",
-      "summary": "We present a lattice QCD determination of the $S$-wave pion--nucleon scattering lengths in both the $I=\\tfrac12$ and $I=\\tfrac32$ channels. These threshold observables test low-energy QCD and provide input to dispersive analyses of the pion--nucleon sigma term. We use a gauge ensemble generated at approximately physical pion mass by the MILC Collaboration with highly improved staggered sea quarks and employ Wilson--clover valence quarks. We extract the interaction energy shifts from correlated fits to ratios of two-hadron and single-hadron correlation functions and convert them into scattering lengths through the near-threshold finite-volume expansion. Complementary simultaneous fits incorporate single-hadron excitations and finite-temporal-extent contributions to investigate effects that may be concealed by cancellations in the ratio. Determining both isospin channels constrains the isoscalar scattering length and allows us to assess the statistical precision required for a pion--nucleon sigma-term determination through the Roy--Steiner relation.",
-      "authors": [
-        "Constantia Alexandrou",
-        "Giannis Koutsou",
-        "Yan Li",
-        "Srijit Paul",
-        "Ferenc Pittler"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.25310v1",
-      "link": "https://arxiv.org/abs/2612.25310v1",
-      "published": "2026-12-15T19:00:04Z",
-      "categories": [
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3243540",
-        "inspire_url": "https://inspirehep.net/literature/3243540",
         "citation_count": 0
       }
     }
