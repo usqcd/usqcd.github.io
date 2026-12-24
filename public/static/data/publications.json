@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T13:31:03.707668+00:00Z",
-  "count": 228,
+  "generated": "2026-12-24T13:45:48.949626+00:00Z",
+  "count": 237,
   "publications": [
     {
       "id": "2612.37505v1",
@@ -22,6 +22,27 @@
       "inspire": {
         "control_number": "3247335",
         "inspire_url": "https://inspirehep.net/literature/3247335",
+        "citation_count": 0
+      }
+    },
+    {
+      "id": "2612.35849v1",
+      "title": "One-loop matching of polarized quasi- and pseudo-distributions: gluon correlator decomposition and the $γ_5/\\varepsilon$ scheme",
+      "summary": "Lattice QCD determinations of gluon helicity match equal-time correlators onto light-cone PDFs; this matching depends on both the operator and the dimensional-regularization $γ_5/\\varepsilon$ scheme. We compute one-loop polarized quark and gluon quasi- and pseudo-distributions in all four channels in the HVBM scheme, with finite quark renormalization to global-fit $\\overline{\\rm MS}$. We decompose the non-dual gluon correlator into six form factors and a decoupled evanescent one, with their UV mixing matrix, which determines the kernel of any gluon operator with a nonzero tree-level matrix element without a new loop calculation. All kernels are in an ancillary file.\n  We also clarify the pseudo-distribution support proof, which ensures $[-1,1]$ support for Lorentz-invariant form factors. Lattice analyses divide a fixed component by a kinematic factor, with Ioffe-time-dependent weights outside the scope of the proof. In $x$-space, a zero-Ioffe-time pole gives a constant outside $[-1,1]$ unless its amplitude vanishes there; imaginary-Ioffe-time poles (e.g. $1/(P^0)^2$ at finite mass) give an exponential tail. At one loop for massless partons, only a zero-Ioffe-time pole occurs, in gluon-in-quark matching with residue proportional to the quark axial charge, vanishing for the current lattice operator. For a massive hadron, kinematic singularities appear in the covariant decomposition, including a zero-Ioffe-time pole.\n  For the operator used in current lattice determinations, our polarized kernels reproduce those of Balitsky, Morris, and Radyushkin (BMR). In the ratio scheme, normalizing by the zero-momentum unpolarized correlator uses BMR's earlier unpolarized kernel; the finite difference from our $\\overline{\\rm MS}$ kernel suppresses the extracted gluon helicity distribution and total helicity by roughly 20--40% at $\\mathcal{O}(α_s)$ for typical lattice parameters.",
+      "authors": [
+        "Christopher J. Monahan",
+        "Tobias Neumann"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.35849v1",
+      "link": "https://arxiv.org/abs/2612.35849v1",
+      "published": "2026-12-21T21:01:47Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph"
+      ],
+      "inspire": {
+        "control_number": "3247098",
+        "inspire_url": "https://inspirehep.net/literature/3247098",
         "citation_count": 0
       }
     },
@@ -52,7 +73,7 @@
       "inspire": {
         "control_number": "3246267",
         "inspire_url": "https://inspirehep.net/literature/3246267",
-        "citation_count": 0
+        "citation_count": 2
       }
     },
     {
@@ -102,29 +123,6 @@
           {}
         ],
         "citation_count": 1
-      }
-    },
-    {
-      "id": "2612.27188v1",
-      "title": "The QCD Phase Diagram: chiral crossover and deconfinement",
-      "summary": "The phase diagram of quantum chromodynamics (QCD) encodes how strong-interaction matter behaves across extremes of temperature and baryon chemical potential. Properties of this matter, consisting of hadrons at low temperature/density and quarks and gluons at high temperature/densities, are deduced from lattice QCD calculations, functional renormalization group, and various phenomenological approaches, and they are studied experimentally in heavy-ion collisions. This ongoing vivid research program probes the QCD phase diagram and provides insight into properties of the different phases of strong-interaction matter. In this review, we discuss our current understanding of the influence of chiral symmetry breaking and confinement on the pseudo-critical (crossover) transition at vanishing and small net-baryon number densities, and discuss chiral symmetry restoration in the vicinity of the liquid gas phase transition at low temperature. We discuss evidence for chiral symmetry restoration and deconfinement in the high temperature/density phase of QCD.",
-      "authors": [
-        "Frithjof Karsch",
-        "Michał Marczenko",
-        "Krzysztof Redlich",
-        "Christian Schmidt"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.27188v1",
-      "link": "https://arxiv.org/abs/2612.27188v1",
-      "published": "2026-12-16T18:51:03Z",
-      "categories": [
-        "hep-ph",
-        "hep-lat"
-      ],
-      "inspire": {
-        "control_number": "3243839",
-        "inspire_url": "https://inspirehep.net/literature/3243839",
-        "citation_count": 0
       }
     }
   ]

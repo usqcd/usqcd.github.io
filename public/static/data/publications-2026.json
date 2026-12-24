@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T13:31:03.637242+00:00Z",
-  "count": 228,
+  "generated": "2026-12-24T13:45:48.902553+00:00Z",
+  "count": 237,
   "publications": [
     {
       "id": "2612.37505v1",
@@ -22,6 +22,27 @@
       "inspire": {
         "control_number": "3247335",
         "inspire_url": "https://inspirehep.net/literature/3247335",
+        "citation_count": 0
+      }
+    },
+    {
+      "id": "2612.35849v1",
+      "title": "One-loop matching of polarized quasi- and pseudo-distributions: gluon correlator decomposition and the $γ_5/\\varepsilon$ scheme",
+      "summary": "Lattice QCD determinations of gluon helicity match equal-time correlators onto light-cone PDFs; this matching depends on both the operator and the dimensional-regularization $γ_5/\\varepsilon$ scheme. We compute one-loop polarized quark and gluon quasi- and pseudo-distributions in all four channels in the HVBM scheme, with finite quark renormalization to global-fit $\\overline{\\rm MS}$. We decompose the non-dual gluon correlator into six form factors and a decoupled evanescent one, with their UV mixing matrix, which determines the kernel of any gluon operator with a nonzero tree-level matrix element without a new loop calculation. All kernels are in an ancillary file.\n  We also clarify the pseudo-distribution support proof, which ensures $[-1,1]$ support for Lorentz-invariant form factors. Lattice analyses divide a fixed component by a kinematic factor, with Ioffe-time-dependent weights outside the scope of the proof. In $x$-space, a zero-Ioffe-time pole gives a constant outside $[-1,1]$ unless its amplitude vanishes there; imaginary-Ioffe-time poles (e.g. $1/(P^0)^2$ at finite mass) give an exponential tail. At one loop for massless partons, only a zero-Ioffe-time pole occurs, in gluon-in-quark matching with residue proportional to the quark axial charge, vanishing for the current lattice operator. For a massive hadron, kinematic singularities appear in the covariant decomposition, including a zero-Ioffe-time pole.\n  For the operator used in current lattice determinations, our polarized kernels reproduce those of Balitsky, Morris, and Radyushkin (BMR). In the ratio scheme, normalizing by the zero-momentum unpolarized correlator uses BMR's earlier unpolarized kernel; the finite difference from our $\\overline{\\rm MS}$ kernel suppresses the extracted gluon helicity distribution and total helicity by roughly 20--40% at $\\mathcal{O}(α_s)$ for typical lattice parameters.",
+      "authors": [
+        "Christopher J. Monahan",
+        "Tobias Neumann"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.35849v1",
+      "link": "https://arxiv.org/abs/2612.35849v1",
+      "published": "2026-12-21T21:01:47Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph"
+      ],
+      "inspire": {
+        "control_number": "3247098",
+        "inspire_url": "https://inspirehep.net/literature/3247098",
         "citation_count": 0
       }
     },
@@ -52,7 +73,7 @@
       "inspire": {
         "control_number": "3246267",
         "inspire_url": "https://inspirehep.net/literature/3246267",
-        "citation_count": 0
+        "citation_count": 2
       }
     },
     {
@@ -315,7 +336,7 @@
       "inspire": {
         "control_number": "3240979",
         "inspire_url": "https://inspirehep.net/literature/3240979",
-        "citation_count": 0
+        "citation_count": 1
       }
     },
     {
@@ -419,6 +440,26 @@
         "control_number": "3237572",
         "inspire_url": "https://inspirehep.net/literature/3237572",
         "citation_count": 1
+      }
+    },
+    {
+      "id": "2612.06189v1",
+      "title": "Roadmap for proving the Yang--Mills gap with the Tensor Renormalization Group",
+      "summary": "We show that the Tensor Renormalization Group (TRG) approach to lattice gauge theory provides a conceptual framework that physicists and mathematicians can use to attempt to prove rigorously the existence (or absence) of an energy gap in the infinite volume and continuum limit of specific lattice models. We outline a roadmap, starting with basic aspects: convergence of sums over representations, regularity and analyticity in couplings and sources, existence of a transfer matrix acting on a Hilbert space, and limits where the gap is obvious. Showing that the gap is maintained at arbitrarily small coupling and infinite volume, and that a continuum limit can be reached, is a more difficult task which involves renormalization---a task that the TRG is designed to handle. The fact that the TRG has an exact coarse graining and that it controllably connects the standard path integral with the Hamiltonian approach suggests that numerical experiments can be made with truncated forms of the transfer matrix to guide more rigorous work regarding the low energy eigenstates. The TRG allows the calculation of the partition function at complex $β$. We explain that the presence of a gap could be established by showing that the zeros of the partition function do not pinch the real axis when the volume becomes infinite. As a first practical step, we suggest numerical tests for the 2D O(3) model using the TRG to follow the gap from low $β$ into the crossover region and possibly larger $β$. In this process, we can locate Fisher zeros and test that their behavior at large $L$ follows the asymptotic-freedom scaling: a spacing $\\ln(2)/2π$ in the real part of the zero when $L$ is doubled and convergence towards a constant nonzero imaginary part.",
+      "authors": [
+        "Yannick Meurice"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.06189v1",
+      "link": "https://arxiv.org/abs/2612.06189v1",
+      "published": "2026-12-03T18:11:31Z",
+      "categories": [
+        "hep-lat",
+        "hep-th"
+      ],
+      "inspire": {
+        "control_number": "3237566",
+        "inspire_url": "https://inspirehep.net/literature/3237566",
+        "citation_count": 0
       }
     },
     {
@@ -1471,6 +1512,27 @@
       }
     },
     {
+      "id": "2610.16950v1",
+      "title": "Impact of Window Observables on the Transversity Quark Parton Distribution Function",
+      "summary": "We study the potential impact of lattice QCD window observables on nucleon isovector quark transversity parton distribution functions (PDFs) using the ePump Hessian-updating framework. Window observables, recently proposed in arXiv:2505.22795 as benchmark quantities enabling direct quantitative comparison between lattice QCD and phenomenological PDF extractions, are weighted integrals of PDFs over a range of Bjorken-$x$ for which both approaches are reliable. Experimental determinations of transversity PDFs carry uncertainties of 50--100%, while current lattice calculations have achieved comparable or better precision, creating an opportunity for lattice inputs to significantly constrain a global analysis. We evaluate the constraining power of existing lattice QCD computations of transversity window moments and Gaussian windows against current phenomenological PDF. We additionally examine prospective tensor charges in the transversity channel and estimate the PDF uncertainty reduction achievable at current and near-future lattice precision. Our results provide quantitative guidance on which window observables will most constrain global PDF analyses.",
+      "authors": [
+        "Daniel Adamiak",
+        "Christopher Monahan"
+      ],
+      "pdf": "https://arxiv.org/pdf/2610.16950v1",
+      "link": "https://arxiv.org/abs/2610.16950v1",
+      "published": "2026-10-12T15:21:24Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph"
+      ],
+      "inspire": {
+        "control_number": "3214398",
+        "inspire_url": "https://inspirehep.net/literature/3214398",
+        "citation_count": 0
+      }
+    },
+    {
       "id": "2610.13791v1",
       "title": "Evidence of Taste-Symmetry restoration for Kähler-Dirac fermions on Euclidean Dynamical Triangulations",
       "summary": "We study the spectrum of two-particle bound states of Kähler-Dirac fermions coupled via gravity in Euclidean Dynamical Triangulations (EDT). We work in the quenched approximation, where the geometry is allowed to fluctuate, but there is no back-reaction from the matter on the geometry. The Kähler-Dirac action respects an exact $U(1)$ symmetry that is related to continuum chiral symmetry, and this $U(1)$ symmetry ensures that some of the bound-state masses vanish in the chiral limit of vanishing fermion bare mass. The bound-state masses that are not protected by the $U(1)$ symmetry do not vanish in the chiral limit, but the scale associated with the symmetry breaking does not appear to be a physical scale like the Planck mass or the curvature scale of the emergent de Sitter background. Rather, the mass scale associated with this non-degeneracy appears to be a positive power of the lattice spacing, decreasing as the continuum limit is approached. This suggests that Kähler-Dirac fermions in EDT can be interpreted as the gravity analog of staggered fermions in flat-space lattice field theories, with similar behavior.",
@@ -1592,33 +1654,24 @@
       }
     },
     {
-      "id": "2610.02169v1",
-      "title": "Drell-Yan lepton pair production from low to high transverse momentum",
-      "summary": "We present a technique for computing Drell-Yan lepton pair production at particle-level that achieves N$^3$LO and approximate N$^4$LL$'$ accuracy at small to moderate transverse momentum, tree-level precision for $Z+4$, $5$, and $6$ jets, and approximate NLO EW precision at high transverse momentum. A crucial non-perturbative input, the Collins-Soper kernel, is obtained from continuum-limit lattice QCD results. High-precision theory results are recast into strictly positive event weights using an information-theoretic approach based on the maximum entropy principle.",
+      "id": "2609.40205v2",
+      "title": "Unpolarized quasi- and pseudo-distributions at one loop: gluon correlator decomposition, matching, and the region $|x|>1$",
+      "summary": "We compute one-loop unpolarized quark and gluon quasi- and pseudo-distributions in $\\overline{\\mathrm{MS}}$ and match them to light-cone PDFs. Decomposing the gluon correlator into six covariant form factors, we derive the $6\\times6$ renormalization mixing matrix: its eigenvectors classify multiplicatively renormalizable combinations, and any lattice operator choice projects onto our results without a further loop calculation.\n  Evaluating all Fourier transforms in $d$ dimensions, we resolve the structure of the exterior $|x|>1$ in quasi-distributions. The correlator carries a short-distance logarithm with a branch cut at $ν=0$. By the Paley-Wiener theorem, the analytic part transforms into $|x|\\le1$, so the exterior is generated solely by this branch cut. At leading power, the exterior carries no independent non-perturbative physics: it is fixed by the light-cone PDF through the renormalization group.\n  In the gluon channel, the matching kernel of Balitsky, Morris and Radyushkin differs from our $\\overline{\\mathrm{MS}}$ result by a finite polynomial, identical across index choices. We trace this to contracting an internal loop index over two instead of $d-2$ transverse directions, omitting an evanescent operator on the collinear pole. Using our basis, we show that the independent kernel of Yao, Ji and Zhang agrees with ours, separated from Balitsky et al. by the same polynomial.\n  While the ratio scheme protects the momentum fraction $\\langle x\\rangle_g$, this kernel difference suppresses the extracted normalized second and third gluon moments by $11\\%$ and $13\\%$ at $α_s=0.3$, so the true $\\overline{\\mathrm{MS}}$ gluon is systematically harder than reported.",
       "authors": [
-        "Benoît Assi",
-        "Enrico Bothmann",
-        "John Campbell",
-        "Christian Gütschow",
-        "Stefan Höche",
-        "Wan-Li Ju",
-        "Max Knobbe",
-        "Marek Schönherr",
-        "Jesse Thaler",
-        "Michael L. Wagman"
+        "Christopher Monahan",
+        "Tobias Neumann"
       ],
-      "pdf": "https://arxiv.org/pdf/2610.02169v1",
-      "link": "https://arxiv.org/abs/2610.02169v1",
-      "published": "2026-10-01T17:56:04Z",
+      "pdf": "https://arxiv.org/pdf/2609.40205v2",
+      "link": "https://arxiv.org/abs/2609.40205v2",
+      "published": "2026-09-30T17:18:48Z",
       "categories": [
-        "hep-ph",
-        "hep-ex",
-        "hep-lat"
+        "hep-lat",
+        "hep-ph"
       ],
       "inspire": {
-        "control_number": "3210666",
-        "inspire_url": "https://inspirehep.net/literature/3210666",
-        "citation_count": 3
+        "control_number": "3210053",
+        "inspire_url": "https://inspirehep.net/literature/3210053",
+        "citation_count": 4
       }
     },
     {
@@ -1880,7 +1933,7 @@
       "inspire": {
         "control_number": "3204867",
         "inspire_url": "https://inspirehep.net/literature/3204867",
-        "citation_count": 13
+        "citation_count": 14
       }
     },
     {
@@ -2140,16 +2193,16 @@
       }
     },
     {
-      "id": "2608.25143v1",
+      "id": "2608.25143v2",
       "title": "Anomalous behavior of Wilson fermions in the presence of monopoles",
-      "summary": "Three dimensional compact U(1) gauge theory supports a finite density of monopoles at a fixed lattice gauge coupling. After showing evidence for the expected dependence on the lattice coupling of the density of monopoles, we study the low lying spectrum of a two flavors of two-component Wilson fermions as a function of the bare Wilson mass. The Wilson-Dirac operator that realizes the two flavors are hermitian conjugate of each other to restore parity invariance and the commutativity of the two operators expected in the typical continuum limit is not the case in the presence of monopoles for all values of the lattice gauge coupling. This results in an anomalous behavior where we see clear evidence for the presence of very small eigenvalues for a wide range of a particular sign of the bare Wilson mass. These eigenmodes are typically in one-to-one correspondence with the number of monopoles as defined by the gauge field and the spectrum associated with these modes are separated by a gap from the bulk in the asymptotic regime of the lattice gauge coupling. The eigenvalues come in pairs around zero and the eigenvalues of one sign couple to the monopoles while the modes of the opposite sign couple to the anti-monopole implying flavor symmetry breaking.",
+      "summary": "Three dimensional compact U(1) gauge theory supports a finite density of monopoles at a fixed lattice gauge coupling. After showing evidence for the expected dependence on the lattice coupling of the density of monopoles, we establish an empirical relation between the action density and the density of monopoles. We also provide evidence for a dilute gas description of the monopoles with a microscopic attraction between monopoles and anti-monopoles and a microscopic repulsion between (anti)monopoles. We proceed to study the low lying spectrum of two flavors of two-component Wilson fermions as a function of the bare Wilson mass. The Wilson-Dirac operator that realizes the two flavors are hermitian conjugate of each other to restore parity invariance and the commutativity of the two operators expected in the typical continuum limit is not the case in the presence of monopoles for all values of the lattice gauge coupling. This results in an anomalous behavior where we see clear evidence for the presence of very small eigenvalues for a wide range of a particular sign of the bare Wilson mass. The spectrum associated with these modes are separated by a gap from the bulk and the density of these eigenmodes is found to be equal to the density of monopoles as defined by the gauge field within statistical errors. This behavior will affect any future study of compact U(1) gauge theory with dynamical fermions whether we use Wilson fermions or overlap fermions.",
       "authors": [
         "Manuel Cortina",
         "Rajamani Narayanan",
         "Ray Romero"
       ],
-      "pdf": "https://arxiv.org/pdf/2608.25143v1",
-      "link": "https://arxiv.org/abs/2608.25143v1",
+      "pdf": "https://arxiv.org/pdf/2608.25143v2",
+      "link": "https://arxiv.org/abs/2608.25143v2",
       "published": "2026-08-25T20:48:13Z",
       "categories": [
         "hep-lat",
@@ -2628,6 +2681,51 @@
         "control_number": "3184910",
         "inspire_url": "https://inspirehep.net/literature/3184910",
         "citation_count": 5
+      }
+    },
+    {
+      "id": "2607.27550v2",
+      "title": "Confinement, String Breaking, and Hadronization in the Compact Abelian Higgs Model",
+      "summary": "While real-time simulation of Quantum Chromodynamics remains technologically out of reach, many simplified models for studying elements of QCD phenomenology are being investigated. In this work, we present a simple model, a spin-1 truncation of the Compact Abelian Higgs Model simulated on qutrit sites, in which confinement and string breaking are accessible to current simulation methods. In the low-energy regime of 1+1 dimensional scalar electrodynamics, the heavy modes are integrated out, producing a spin chain effective Hamiltonian in which Gauss' law is automatically satisfied. We study the spectrum of string-like excitations using DMRG methods on the order of 100 sites. We demonstrate that an added, local chemical potential, playing a role analogous to external charges, permits parameter-dependent measurements of physical features of interest like the string tension and effective meson mass. Varying the chemical potential also permits a characterization of string stability not assessed in prior studies of confining lattice models.",
+      "authors": [
+        "Blake Senseman",
+        "Zane Ozzello",
+        "Yannick Meurice",
+        "Stephen Mrenna"
+      ],
+      "pdf": "https://arxiv.org/pdf/2607.27550v2",
+      "link": "https://arxiv.org/abs/2607.27550v2",
+      "published": "2026-07-30T00:50:25Z",
+      "categories": [
+        "hep-lat",
+        "quant-ph"
+      ],
+      "inspire": {
+        "control_number": "3184776",
+        "inspire_url": "https://inspirehep.net/literature/3184776",
+        "citation_count": 2
+      }
+    },
+    {
+      "id": "2607.27013v2",
+      "title": "Finite size scaling of bitstring probability distributions for Rydberg arrays",
+      "summary": "We calculate the probabilities $p_{\\{n\\}}$ of the measured bitstrings $\\{n\\}$ for the vacuum of Rydberg ladders with $N_q$ atoms. As $N_q$ increases, the $p_{\\{n\\}}$ decrease but become more dense in the low $p$ region, raising the possibility that their smallness could be compensated by their large number. The importance of the low probability states can be estimated from the cumulative probability distribution $Σ(p_Λ,N_q)$, which is the probability to observe any state having a probability $p\\leq p_Λ$. For not too large values of $p_Λ$, it is possible to approximately collapse the $Σ(p_Λ,N_q)$ for successive $N_q$ into a function that resembles the Fermi function when plotted as a function of $-\\ln(p_Λ)$. We show that the number of shots necessary to reduce $Σ(p_Λ,N_q)$ to a sufficiently low value grows exponentially with $N_q$. We discuss the implications for calculating observables associated with the vacuum. We show how the accuracy of these observables may or may not be robust against the number of shots. The collapsed probabilities occur in other systems, where they typically are on one side of the phase transition, in a basis dependent way.",
+      "authors": [
+        "Zane Ozzello",
+        "Avi Kaufman",
+        "Yannick Meurice"
+      ],
+      "pdf": "https://arxiv.org/pdf/2607.27013v2",
+      "link": "https://arxiv.org/abs/2607.27013v2",
+      "published": "2026-07-29T15:13:40Z",
+      "categories": [
+        "quant-ph",
+        "hep-lat"
+      ],
+      "inspire": {
+        "control_number": "3184452",
+        "inspire_url": "https://inspirehep.net/literature/3184452",
+        "citation_count": 0
       }
     },
     {
@@ -3280,7 +3378,7 @@
             "journal_issue": "7"
           }
         ],
-        "citation_count": 4,
+        "citation_count": 5,
         "journal_ref": "Phys.Rev.D, 114, artid 074514, 2026"
       }
     },
@@ -3543,6 +3641,29 @@
         ],
         "citation_count": 0,
         "journal_ref": "PoS, LATTICE2025, artid 100, p. 100, 2026"
+      }
+    },
+    {
+      "id": "2606.14642v5",
+      "title": "Zeros of the partition function for 12 flavor QCD",
+      "summary": "We consider a four dimensional $SU(3)$ lattice gauge theory with 12 staggered fermions having identical masses and an unimproved action. Using sets of plaquette distributions for various inverse bare couplings $β$, we reconstruct the density of states with the Ferrenberg -Swendsen method and calculate the zeros of the partition in the complex $β$ plane with bare quark masses $m_q$ = 0.02, 0.06, 0.08 and 0.1 for hypercubes of linear size $L$= 4, 6, 8, 10, and 12. Our hypothesis is that there is a line of first order transitions in the $(m_q,β)$ plane ending at a second order phase transition. We expect this transition to be in the 4D Ising, mean field, universality class. We fit the $L$ dependence of the zeros with the lowest imaginary part using two ($y = bL^{-d}$) and three ($y = a + bL^{-d}$) parameter fits. For $m_q$ = 0.02 the results provide strong support for a first order phase transition ($d=3.98(6)$, and $a$ statistically compatible with 0). The results also indicate, with less statistical significance for $m_q=0.06$, that the three other masses are above the critical value $m_q^c$. In addition, we suggest that the infinite volume gap for the lowest zero $a$, can be represented as $a\\simeq A(m_q-m_q^c)^{B}$ with $m_q^c\\sim 0.05$ and $B\\sim 1$. Given that there are only three data points with significant error bars, it is difficult to rule out the mean field value $B=3/2$. Combining this result with spectroscopic results by Jin and Mawhinney, indicates that the gap with real axis (Lee-Yang edge) scales roughly like $m_σ^2$ or $m_σ^3$, where $m_σ$ is the mass of the $0^{++}$ scalar which is also the lowest excitation.",
+      "authors": [
+        "Anas Saleh",
+        "Michael Hite",
+        "Paul Zelle",
+        "Diego Floor",
+        "Yannick Meurice"
+      ],
+      "pdf": "https://arxiv.org/pdf/2606.14642v5",
+      "link": "https://arxiv.org/abs/2606.14642v5",
+      "published": "2026-06-12T17:05:55Z",
+      "categories": [
+        "hep-lat"
+      ],
+      "inspire": {
+        "control_number": "3168353",
+        "inspire_url": "https://inspirehep.net/literature/3168353",
+        "citation_count": 1
       }
     },
     {
@@ -4014,14 +4135,13 @@
           {
             "journal_title": "Phys.Rev.Lett.",
             "journal_volume": "137",
-            "page_start": "18",
             "artid": "181901",
             "year": 2026,
             "journal_issue": "18"
           }
         ],
         "citation_count": 7,
-        "journal_ref": "Phys.Rev.Lett., 137, artid 181901, p. 18, 2026"
+        "journal_ref": "Phys.Rev.Lett., 137, artid 181901, 2026"
       }
     },
     {
@@ -4166,7 +4286,7 @@
       "inspire": {
         "control_number": "3154615",
         "inspire_url": "https://inspirehep.net/literature/3154615",
-        "citation_count": 7
+        "citation_count": 8
       }
     },
     {
@@ -4225,7 +4345,7 @@
       "inspire": {
         "control_number": "3149743",
         "inspire_url": "https://inspirehep.net/literature/3149743",
-        "citation_count": 14
+        "citation_count": 15
       }
     },
     {
@@ -4659,7 +4779,7 @@
             "year": 2026
           }
         ],
-        "citation_count": 5,
+        "citation_count": 6,
         "journal_ref": "APS Open Sci., 1, artid 000094, 2026"
       }
     },
@@ -4776,14 +4896,13 @@
           {
             "journal_title": "Phys.Rev.Lett.",
             "journal_volume": "137",
-            "page_start": "19",
             "artid": "191905",
             "year": 2026,
             "journal_issue": "19"
           }
         ],
         "citation_count": 16,
-        "journal_ref": "Phys.Rev.Lett., 137, artid 191905, p. 19, 2026"
+        "journal_ref": "Phys.Rev.Lett., 137, artid 191905, 2026"
       }
     },
     {
@@ -5294,6 +5413,47 @@
         ],
         "citation_count": 3,
         "journal_ref": "Phys.Rev.D, 113, artid 114516, 2026"
+      }
+    },
+    {
+      "id": "2603.12391v2",
+      "title": "Hybrid Analog-Digital Simulation of the Abelian Higgs model",
+      "summary": "To investigate gauge theories with near-term quantum computers warrants exploration of nontraditional quantum simulators to find resource-efficient simulation protocols and ultimately access exotic features of different field theories, including unexplored regimes of the QCD phase diagram. In this work, using superconducting transmon qutrit processors, we formulate and implement a pulse-based, three-level, hybrid analog-digital simulation protocol of the (1+1) dimensional Abelian Higgs model (AHM) on two sites. Alongside this approach, we experimentally realize a gate-based implementation of the same model. Using the natural mapping of the three-level truncation of the transmon Hilbert space to the spin-1 truncated AHM, we observe real time dynamics of AHM field observables, which are analogous to electric field operators, with both protocols. For the analog-digital protocol, we engineer a Floquet simulation with a combination of local analog drives, driven modification of the natural interaction Hamiltonian of the two transmons, and dynamical decoupling pulses. For the digital protocol, we use a state-of-the-art qutrit processor to implement a Trotterized simulation of the model incorporating advanced error mitigation techniques. We further discuss the scalability of the two approaches, and their potential to be extended to the simulation of other model Hamiltonians. Our experiments demonstrate a viable platform for future studies of spin-1 and SU(3) based gauge theory models on current and near-term transmon qutrit processors.",
+      "authors": [
+        "Muhammad Asaduzzaman",
+        "Rayleigh W. Parker",
+        "Noah Goss",
+        "Ahmed I. Mohamed",
+        "Max Neiderbach",
+        "Zane Ozzello",
+        "Ravi K. Naik",
+        "Alexander F. Kemper",
+        "Irfan Siddiqi",
+        "Yannick Meurice",
+        "Machiel S. Blok"
+      ],
+      "pdf": "https://arxiv.org/pdf/2603.12391v2",
+      "link": "https://arxiv.org/abs/2603.12391v2",
+      "published": "2026-03-12T19:10:16Z",
+      "categories": [
+        "quant-ph",
+        "hep-lat"
+      ],
+      "inspire": {
+        "control_number": "3129090",
+        "inspire_url": "https://inspirehep.net/literature/3129090",
+        "doi": "10.1103/r632-zl7s",
+        "publication_info": [
+          {
+            "journal_title": "Phys.Rev.A",
+            "journal_volume": "114",
+            "artid": "042462",
+            "year": 2026,
+            "journal_issue": "4"
+          }
+        ],
+        "citation_count": 6,
+        "journal_ref": "Phys.Rev.A, 114, artid 042462, 2026"
       }
     },
     {
@@ -6232,6 +6392,34 @@
       }
     },
     {
+      "id": "2601.21155v2",
+      "title": "Nucleon axial-vector form factor and radius from radiatively-corrected antineutrino scattering data",
+      "summary": "The nucleon axial-vector form factor, $G_A$, is critical to determine the electroweak interactions of leptons with nucleons. Important examples of processes influenced by $G_A$ are elastic (anti)neutrino-nucleon scattering and muon capture by the proton. Sparse experimental data results in a large uncertainty on the momentum dependence of $G_A$ and has motivated the consideration of new experimental probes and first-principles lattice quantum chromodynamics (QCD) evaluations. The comparison of new and precise theoretical predictions for $G_A$ with future experimental data necessitates the application of radiative corrections to experimentally-observable processes. We apply these corrections in the extraction of $G_A$ and the associated axial-vector radius from the recent MINERvA antineutrino-hydrogen data, compare the effects from radiative corrections to other uncertainties in neutrino scattering experiments, and discuss the comparison of lattice QCD evaluations to experimental measurements.",
+      "authors": [
+        "Oleksandr Tomalak",
+        "Aaron S. Meyer",
+        "Clarence Wret",
+        "Tejin Cai",
+        "Richard J. Hill",
+        "Kevin S. McFarland"
+      ],
+      "pdf": "https://arxiv.org/pdf/2601.21155v2",
+      "link": "https://arxiv.org/abs/2601.21155v2",
+      "published": "2026-01-29T01:30:05Z",
+      "categories": [
+        "hep-ph",
+        "hep-ex",
+        "hep-lat",
+        "nucl-ex",
+        "nucl-th"
+      ],
+      "inspire": {
+        "control_number": "3112889",
+        "inspire_url": "https://inspirehep.net/literature/3112889",
+        "citation_count": 0
+      }
+    },
+    {
       "id": "2601.17199v1",
       "title": "Entanglement Enabled Tomography of Flux Tubes in (2+1)D Yang-Mills Theory",
       "summary": "We investigate the entangling properties of the color flux tube between a static quark-antiquark pair in pure gauge Yang-Mills theory. In earlier works, we defined a gauge-invariant flux tube entanglement entropy (FTE$^2$), the excess entanglement entropy of a region of gluon fields that can be attributed to the color flux tube, and demonstrated that it is finite in the continuum limit. FTE$^2$ was shown to have two contributions, one from the vibrations of the QCD string, and the other from its internal (color) degrees of freedom. In this work, we further explore the internal color component in (2+1)D Yang-Mills theory for $SU(N_c)$ gauge groups, varying $2\\le N_c\\le5$. We identify a novel physical scale in the theory, the entanglement radius $ξ_0$. This radius characterizes the transverse extent of the flux tube that must be completely severed by an entangling region to capture the entanglement entropy of color degrees of freedom. The key feature underlying this phenomenon is its topological nature. This is revealed through systematic studies of multi-slab entangling regions in which FTE$^2$ changes sharply when boundaries of the slabs completely cross-cut the flux tube. We find that $ξ_0$ increases approximately linearly with $N_c$ and is independent of both Rényi replica number and the inter-quark separation length. We also study FTE$^2$ as a function of the entangling region's transverse displacement from the static quark pair and observe behavior consistent with a previously identified intrinsic width $λ$ of the flux tube, with an extracted value in agreement with the inverse mass of the lightest glueball for the gauge groups studied.",
@@ -6515,6 +6703,27 @@
       "inspire": {
         "control_number": "3097575",
         "inspire_url": "https://inspirehep.net/literature/3097575",
+        "citation_count": 1
+      }
+    },
+    {
+      "id": "2601.02676v1",
+      "title": "The Nucleon Axial Form Factor from Averaging Lattice QCD Results",
+      "summary": "Flagship neutrino oscillation experiments depend on precise and accurate theoretical knowledge of neutrino-nucleon cross sections across a variety of energies and interaction mechanisms. Key ingredients to the amplitudes that make up these cross sections are parameterized form factors. The axial form factor describing a weak interaction with a nucleon is part of one of the primary neutrino-nucleon interaction mechanisms, quasielastic scattering, yet this form factor is uncertain and its precision is limited by the availability of data for a neutrino scattering with nucleons or small nuclear targets. Lattice Quantum Chromodynamics (LQCD) now offers another approach for obtaining mathematically rigorous constraints of the axial form factor from theoretical calculations with complete systematic error budgets. In this work, strategies for averaging LQCD results are explored, including both a random sampling of form factor values across momentum transfers as well as an averaging strategy based on analytic calculations of form factor derivatives. Fits to z expansion parameterizations are reported and compared against neutrino-hydrogen and neutrino-deuterium scattering data.",
+      "authors": [
+        "Aaron S. Meyer"
+      ],
+      "pdf": "https://arxiv.org/pdf/2601.02676v1",
+      "link": "https://arxiv.org/abs/2601.02676v1",
+      "published": "2026-01-06T03:21:59Z",
+      "categories": [
+        "hep-lat",
+        "hep-ex",
+        "hep-ph"
+      ],
+      "inspire": {
+        "control_number": "3098236",
+        "inspire_url": "https://inspirehep.net/literature/3098236",
         "citation_count": 1
       }
     },
