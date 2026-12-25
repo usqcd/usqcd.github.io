@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-24T13:45:48.949626+00:00Z",
-  "count": 237,
+  "generated": "2026-12-25T13:27:50.722562+00:00Z",
+  "count": 239,
   "publications": [
+    {
+      "id": "2612.41414v1",
+      "title": "2N-storage Runge-Kutta methods: Relation to commutator-free Lie group methods at any order",
+      "summary": "It is shown that classical 2N-storage Runge-Kutta methods of Williamson's type retain the same order of accuracy when used as Celledoni-Marthinsen-Owren commutator-free Lie group integrators. The result holds for any order.",
+      "authors": [
+        "Alexei Bazavov"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41414v1",
+      "link": "https://arxiv.org/abs/2612.41414v1",
+      "published": "2026-12-24T18:47:35Z",
+      "categories": [
+        "math.NA",
+        "hep-lat"
+      ],
+      "inspire": {
+        "control_number": "3247931",
+        "inspire_url": "https://inspirehep.net/literature/3247931",
+        "citation_count": 0
+      }
+    },
     {
       "id": "2612.37505v1",
       "title": "Robust estimation of energy eigenvalues from the Hamiltonian",
@@ -96,33 +116,6 @@
         "control_number": "3245984",
         "inspire_url": "https://inspirehep.net/literature/3245984",
         "citation_count": 0
-      }
-    },
-    {
-      "id": "2612.29381v1",
-      "title": "3+1d SU(3) Yang-Mills with the theta-term using neural-network quantum states",
-      "summary": "Understanding the $θ$-dependence of QCD is crucial for QCD axion phenomenology. Including the $θ$-term in conventional Euclidean lattice QCD calculations leads to a sign problem, making calculations at nonzero $θ$ challenging. An alternative is provided by the Hamiltonian formulation. However, existing approaches based on exact diagonalisation and quantum computing have been limited to small volumes and severe truncations of the Hilbert space. We instead employ variational Monte Carlo methods, which circumvent the sign problem associated with the complex Euclidean action, to study $\\mathrm{SU}(3)$ Yang--Mills theory directly at nonzero $θ$. We parametrise the wave function using neural-network quantum states (NQS), replacing an explicit linear Hilbert-space truncation with a nonlinear variational manifold over continuous $\\mathrm{SU}(3)$ gauge degrees of freedom. We demonstrate for the first time systematically controlled NQS parametrisations of $3+1$d $\\mathrm{SU}(3)$ lattice gauge theory and present a pathway towards Hamiltonian calculations of $θ$-dependent physical quantities.",
-      "authors": [
-        "Joshua Lin",
-        "Jane Kim",
-        "Alessandro Lovato",
-        "Yong Zhao"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.29381v1",
-      "link": "https://arxiv.org/abs/2612.29381v1",
-      "published": "2026-12-17T18:49:27Z",
-      "categories": [
-        "hep-lat",
-        "hep-ph",
-        "quant-ph"
-      ],
-      "inspire": {
-        "control_number": "3244632",
-        "inspire_url": "https://inspirehep.net/literature/3244632",
-        "publication_info": [
-          {}
-        ],
-        "citation_count": 1
       }
     }
   ]
