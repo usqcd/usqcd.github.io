@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T13:02:57.089572+00:00Z",
-  "count": 232,
+  "generated": "2026-12-28T16:04:24.031114+00:00Z",
+  "count": 238,
   "publications": [
     {
       "id": "2612.41414v1",
@@ -19,6 +19,29 @@
       "inspire": {
         "control_number": "3247931",
         "inspire_url": "https://inspirehep.net/literature/3247931",
+        "citation_count": 0
+      }
+    },
+    {
+      "id": "2612.37505v1",
+      "title": "Robust estimation of energy eigenvalues from the Hamiltonian",
+      "summary": "The computation of energy eigenvalues remains a non-trivial task for numerical methods like lattice field theory. One conventional approach to this task requires the estimation of two-point correlation functions using Monte Carlo techniques. These stochastic estimators commonly exhibit excited state contamination at early Euclidean times, and an exponentially bad signal-to-noise ratio at large Euclidean times. These features therefore pose challenges for robust extraction of information about low-lying energy eigenstates. In this work, we employ the variational Monte Carlo approach to determine the low-lying energy eigenvalues of the Hamiltonian. The low-energy eigenstates are represented using neural quantum states, which provide a flexible variational parameterization of the field-theory wave functional, and are optimized directly through the Hamiltonian expectation value. In this approach, the statistical uncertainty and excited state contamination can both be reduced simultaneously. Moreover, rigorous two-sided bounds on the locations of energy eigenvalues can be computed directly from the numerical data. This ensures that estimated energies are agnostic to the chosen ansatz. We verify this approach in a solvable field theory where certain two-point correlators exhibit excited state contamination and a signal-to-noise problem qualitatively similar to that encountered in quantum chromodynamics (QCD).",
+      "authors": [
+        "Martí Rovira",
+        "Assumpta Parreño",
+        "Robert J. Perry"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.37505v1",
+      "link": "https://arxiv.org/abs/2612.37505v1",
+      "published": "2026-12-22T17:15:07Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph",
+        "nucl-th"
+      ],
+      "inspire": {
+        "control_number": "3247335",
+        "inspire_url": "https://inspirehep.net/literature/3247335",
         "citation_count": 0
       }
     },
@@ -142,6 +165,29 @@
       "inspire": {
         "control_number": "3243839",
         "inspire_url": "https://inspirehep.net/literature/3243839",
+        "citation_count": 0
+      }
+    },
+    {
+      "id": "2612.25310v1",
+      "title": "Determination of the $Nπ$ scattering lengths in the $I=\\frac{1}{2}$ and $I=\\frac{3}{2}$ channels with lattice QCD at physical pion mass",
+      "summary": "We present a lattice QCD determination of the $S$-wave pion--nucleon scattering lengths in both the $I=\\tfrac12$ and $I=\\tfrac32$ channels. These threshold observables test low-energy QCD and provide input to dispersive analyses of the pion--nucleon sigma term. We use a gauge ensemble generated at approximately physical pion mass by the MILC Collaboration with highly improved staggered sea quarks and employ Wilson--clover valence quarks. We extract the interaction energy shifts from correlated fits to ratios of two-hadron and single-hadron correlation functions and convert them into scattering lengths through the near-threshold finite-volume expansion. Complementary simultaneous fits incorporate single-hadron excitations and finite-temporal-extent contributions to investigate effects that may be concealed by cancellations in the ratio. Determining both isospin channels constrains the isoscalar scattering length and allows us to assess the statistical precision required for a pion--nucleon sigma-term determination through the Roy--Steiner relation.",
+      "authors": [
+        "Constantia Alexandrou",
+        "Giannis Koutsou",
+        "Yan Li",
+        "Srijit Paul",
+        "Ferenc Pittler"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.25310v1",
+      "link": "https://arxiv.org/abs/2612.25310v1",
+      "published": "2026-12-15T19:00:04Z",
+      "categories": [
+        "hep-lat"
+      ],
+      "inspire": {
+        "control_number": "3243540",
+        "inspire_url": "https://inspirehep.net/literature/3243540",
         "citation_count": 0
       }
     },
@@ -536,6 +582,30 @@
       }
     },
     {
+      "id": "2612.01827v1",
+      "title": "A Variational Approach to Quantum Field Theory",
+      "summary": "In strongly coupled field theories, perturbation theory cannot be employed to study the low-energy spectrum. Thus, non-perturbative techniques are required. We employ the variational method, a rigorous, non-perturbative approach which provides variational upper bounds on the energy eigenstates of the theory. An essential step in the variational method is the choice of trial wave function. In this work, we study the viability of employing a neural network as our variational ansatz. As a first step towards phenomenologically interesting strongly coupled theories like quantum chromodynamics, we study scalar field theories with quartic couplings.",
+      "authors": [
+        "Martí Rovira",
+        "Vincenzo Greco",
+        "Robert Perry",
+        "Assumpta Parreño"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.01827v1",
+      "link": "https://arxiv.org/abs/2612.01827v1",
+      "published": "2026-12-01T13:53:27Z",
+      "categories": [
+        "hep-th",
+        "hep-lat",
+        "nucl-th"
+      ],
+      "inspire": {
+        "control_number": "3236481",
+        "inspire_url": "https://inspirehep.net/literature/3236481",
+        "citation_count": 1
+      }
+    },
+    {
       "id": "2612.00467v1",
       "title": "Higher partial waves and the tensor force in two-nucleon scattering at a heavy SU(3) flavor-symmetric point",
       "summary": "We present a lattice QCD determination of the isosinglet two-nucleon partial waves beyond the $S$ wave at an SU(3) flavor-symmetric point with $m_π= m_K \\approx 714$ MeV. Working with the Lüscher quantization condition for coupled partial waves across several non-zero total momenta, we separate the measured levels into the two isosinglet parity sectors, the even-parity spin-triplet sector (${}^3S_1$-${}^3D_1$, ${}^3D_2$, ${}^3D_3$) and the odd-parity spin-singlet sector (${}^1P_1$, ${}^1F_3$), and fit each with a family of $K$-matrix parametrizations. The $J=1$ mixing angle in the Blatt-Biedenharn convention is determined to be $ε_1 = h p^{*2}/m_N^2$ with $h = 7.6(1.8)$. The ${}^3S_1$ channel is attractive but does not bind, with a virtual state at $E^* - 2m_N = -7.5^{+1.6}_{-2.2}$ MeV, corresponding to a scattering length $a({}^3S_1) = -1.35^{+0.15}_{-0.17}$ fm. The $D$ waves are weak, below $10^\\circ$ over the fitted range. In the odd-parity sector ${}^1P_1$ is repulsive, reaching $δ\\approx -66^\\circ$ at the top of the fitted range, while the ${}^1F_3$ wave is consistent with zero, with $|δ({}^1F_3)| < 3.1^\\circ$ at the top of the fitted range.",
@@ -870,6 +940,33 @@
         "control_number": "3229358",
         "inspire_url": "https://inspirehep.net/literature/3229358",
         "citation_count": 1
+      }
+    },
+    {
+      "id": "2611.14103v1",
+      "title": "Nucleon sigma terms in lattice QCD at physical pion mass and in the continuum",
+      "summary": "We determine the light, strange and charm $σ$-terms of the nucleon in lattice QCD using four $N_f=2+1+1$ twisted-mass gauge ensembles simulated at physical pion masses and with approximately the same spatial volumes. The four lattice spacings ranging from $0.080$ fm to $0.049$ fm, with an action that has O(a) improvement, enable extrapolating the results to the continuum limit. Both valence and sea quark contributions are analysed accounting for excited-state contamination from low-lying multihadron states. We perform global fits to all ensembles, that yield $σ_{πN}=53.0(7.4)(1.6)$ MeV, $σ_s=58.2(17.0)(2.1)$ MeV and $σ_c=112(28)(25)$ MeV, with statistical and systematic uncertainties, respectively.",
+      "authors": [
+        "Constantia Alexandrou",
+        "Christos Iona",
+        "Giannis Koutsou",
+        "Yan Li",
+        "Srijit Paul",
+        "Ferenc Pittler"
+      ],
+      "pdf": "https://arxiv.org/pdf/2611.14103v1",
+      "link": "https://arxiv.org/abs/2611.14103v1",
+      "published": "2026-11-10T13:57:35Z",
+      "categories": [
+        "hep-lat",
+        "hep-ex",
+        "hep-ph",
+        "nucl-th"
+      ],
+      "inspire": {
+        "control_number": "3227222",
+        "inspire_url": "https://inspirehep.net/literature/3227222",
+        "citation_count": 0
       }
     },
     {
@@ -1408,6 +1505,31 @@
         "control_number": "3215890",
         "inspire_url": "https://inspirehep.net/literature/3215890",
         "citation_count": 6
+      }
+    },
+    {
+      "id": "2610.20362v1",
+      "title": "Excited-State Effects in Nucleon Sigma Terms from a Variational Analysis",
+      "summary": "We investigate excited-state effects in nucleon sigma-terms in lattice QCD using twisted-mass clover-improved fermion ensembles. We study correlation functions with nucleon and multihadron nucleon-$σ$-meson interpolating operators. The analysis is performed using three gauge ensembles, including one ensemble simulated with two degenerate light, a strange, and a charm quark with quark masses tuned to approximately their physical value. We solve the generalized eigenvalue problem that arises from the matrix of correlators and show that the three-point function for the light sigma-term obtained using the optimal linear combination of interpolating operators has substantially reduced time dependence without loss of statistical precision. We apply Laplace filtering and investigate residual excited-state contributions in the extraction of $σ_{πN}$. Using the same optimal linear combination of correlators as for $σ_{πN}$ for the strange sigma-term we also observe suppressed excited state contributions over an extended range of source--sink time separations. For the charm sigma-term, we observe negligible time dependence within the large statistical uncertainties, and these improvements show no significant effect.",
+      "authors": [
+        "Constantia Alexandrou",
+        "Giannis Koutsou",
+        "Yan Li",
+        "Srijit Paul",
+        "Ferenc Pittler"
+      ],
+      "pdf": "https://arxiv.org/pdf/2610.20362v1",
+      "link": "https://arxiv.org/abs/2610.20362v1",
+      "published": "2026-10-14T15:37:26Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph",
+        "nucl-th"
+      ],
+      "inspire": {
+        "control_number": "3215197",
+        "inspire_url": "https://inspirehep.net/literature/3215197",
+        "citation_count": 1
       }
     },
     {
@@ -2051,6 +2173,33 @@
       }
     },
     {
+      "id": "2608.30737v1",
+      "title": "$D \\to (K π)_{\\mathbf{27}}$ at the SU(3)-flavour-symmetric point I: Methodology and strong phase determination",
+      "summary": "We present part one of an SU(3)-flavour-symmetric lattice QCD calculation of the amplitude for a $D$-meson decaying to a $Kπ$ final state in the 27-dimensional irreducible representation of the flavour symmetry group, denoted $(Kπ)_{\\mathbf{27}}$. The Wilson--clover gauge ensembles used in this work, generated by the OpenLat collaboration, are tuned such that $M_π= M_K \\approx 410\\,\\mathrm{MeV}$. Using the distillation framework, we construct a matrix of Euclidean correlation functions from pairs of single-hadron operators projected to definite spatial momentum. Solving a generalised eigenvalue problem yields the finite-volume energy spectrum that is used to determine the scattering phase shift from threshold up to $4 M_π\\approx 1640 \\,\\mathrm{MeV}$, which sits below but plausibly within reach of $M_D^{\\rm SU(3)} \\simeq 1900\\,\\mathrm{MeV}$. The calculation is performed across three lattice spacings, and we apply two strategies in which the continuum limit is taken at different stages of the computation: (i) on the extracted scattering parameters and (ii) on the finite-volume energies at fixed physical volume before extracting the scattering parameters. We find consistent results across these methods for the scattering phase shift as a function of the centre-of-mass energy, $δ_{\\mathbf{27}}(E_{\\sf cm})$. Taking a scattering-length-only parametrisation, we infer a value for the strong phase of the weak decay, $δ_{\\mathbf{27}}(M_D^{\\rm SU(3)})=-38.4(2.4)^\\circ$. We further describe the methodology for using the same operator basis to compute three-point correlation functions to extract $\\langle (Kπ)_{\\mathbf{27}}| H_W| D\\rangle$, for the tree-level effective weak Hamiltonian $H_W$, and for relating such finite-volume matrix elements to the full decay amplitude. The complete analysis leading to the latter will be presented in a forthcoming manuscript.",
+      "authors": [
+        "Matthew Black",
+        "Felix Erben",
+        "Maxwell T. Hansen",
+        "Fabian Joswig",
+        "Nelson Pitanga Lachini",
+        "Rajnandini Mukherjee",
+        "Srijit Paul",
+        "Antonin Portelli"
+      ],
+      "pdf": "https://arxiv.org/pdf/2608.30737v1",
+      "link": "https://arxiv.org/abs/2608.30737v1",
+      "published": "2026-08-31T13:06:09Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph"
+      ],
+      "inspire": {
+        "control_number": "3198201",
+        "inspire_url": "https://inspirehep.net/literature/3198201",
+        "citation_count": 0
+      }
+    },
+    {
       "id": "2608.28581v2",
       "title": "Renormalization-guided cascade upscaling for lattice field generation",
       "summary": "We introduce a renormalization-group (RG) guided machine-learning algorithm for lattice field generation based on approximate inversion of an RG transformation. A ``perfect blocking'' construction supplies equilibrated long-distance modes, while a conditional normalizing flow reconstructs short-distance details and brief rethermalization removes residual errors. In 2D $φ^4$ theory at criticality, a flow trained at $L\\le32$ is reused recursively in cascades reaching $L=2048$ with correct long-distance physics.",
@@ -2092,29 +2241,6 @@
         "control_number": "3197552",
         "inspire_url": "https://inspirehep.net/literature/3197552",
         "citation_count": 8
-      }
-    },
-    {
-      "id": "2608.25143v2",
-      "title": "Anomalous behavior of Wilson fermions in the presence of monopoles",
-      "summary": "Three dimensional compact U(1) gauge theory supports a finite density of monopoles at a fixed lattice gauge coupling. After showing evidence for the expected dependence on the lattice coupling of the density of monopoles, we establish an empirical relation between the action density and the density of monopoles. We also provide evidence for a dilute gas description of the monopoles with a microscopic attraction between monopoles and anti-monopoles and a microscopic repulsion between (anti)monopoles. We proceed to study the low lying spectrum of two flavors of two-component Wilson fermions as a function of the bare Wilson mass. The Wilson-Dirac operator that realizes the two flavors are hermitian conjugate of each other to restore parity invariance and the commutativity of the two operators expected in the typical continuum limit is not the case in the presence of monopoles for all values of the lattice gauge coupling. This results in an anomalous behavior where we see clear evidence for the presence of very small eigenvalues for a wide range of a particular sign of the bare Wilson mass. The spectrum associated with these modes are separated by a gap from the bulk and the density of these eigenmodes is found to be equal to the density of monopoles as defined by the gauge field within statistical errors. This behavior will affect any future study of compact U(1) gauge theory with dynamical fermions whether we use Wilson fermions or overlap fermions.",
-      "authors": [
-        "Manuel Cortina",
-        "Rajamani Narayanan",
-        "Ray Romero"
-      ],
-      "pdf": "https://arxiv.org/pdf/2608.25143v2",
-      "link": "https://arxiv.org/abs/2608.25143v2",
-      "published": "2026-08-25T20:48:13Z",
-      "categories": [
-        "hep-lat",
-        "cond-mat.str-el",
-        "hep-th"
-      ],
-      "inspire": {
-        "control_number": "3196217",
-        "inspire_url": "https://inspirehep.net/literature/3196217",
-        "citation_count": 0
       }
     },
     {
@@ -5628,6 +5754,38 @@
         ],
         "citation_count": 0,
         "journal_ref": "PoS, LATTICE2025, artid 157, p. 157, 2026"
+      }
+    },
+    {
+      "id": "2603.01259v2",
+      "title": "$T_{cc}$ pole trajectory",
+      "summary": "We investigate the spectrum of doubly charmed tetraquark $T_{cc}$ with quantum number $I(J^P) = 0(1^+)$ using MILC's $N_f = 2+1+1$ HISQ gauge ensembles at two lattice spacings. We have included diquark-antidiquark operator together with molecular and scattering operators in our analysis and varied both the heavy and light quark masses. We employ the anisotropic Clover action for heavy quarks, and $O(a)$-improved Wilson--Clover action for the light (up/down) quarks. In order to handle the non-analyticity near the Left Hand Cut we use modified Lüschers method when close to it.",
+      "authors": [
+        "Protick Mohanta",
+        "Srijit Paul",
+        "Subhasish Basak"
+      ],
+      "pdf": "https://arxiv.org/pdf/2603.01259v2",
+      "link": "https://arxiv.org/abs/2603.01259v2",
+      "published": "2026-03-01T20:31:13Z",
+      "categories": [
+        "hep-lat"
+      ],
+      "inspire": {
+        "control_number": "3124604",
+        "inspire_url": "https://inspirehep.net/literature/3124604",
+        "doi": "10.22323/1.518.0066",
+        "publication_info": [
+          {
+            "journal_title": "PoS",
+            "journal_volume": "LATTICE2025",
+            "page_start": "066",
+            "artid": "066",
+            "year": 2026
+          }
+        ],
+        "citation_count": 1,
+        "journal_ref": "PoS, LATTICE2025, artid 066, p. 066, 2026"
       }
     },
     {
