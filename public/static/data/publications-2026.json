@@ -1,7 +1,23 @@
 {
-  "generated": "2026-12-28T16:04:24.031114+00:00Z",
-  "count": 238,
+  "generated": "2026-12-29T14:52:42.217911+00:00Z",
+  "count": 240,
   "publications": [
+    {
+      "id": "2612.45203v1",
+      "title": "Unpolarized gluon GPDs from quasi- and pseudo-distributions at one loop: matching at nonzero skewness in all singlet channels",
+      "summary": "Generalized parton distributions (GPDs) encode the 3D partonic structure of hadrons. Without direct measurements of gluon GPDs, lattice QCD offers a first-principles route requiring perturbative matching in $\\overline{\\mathrm{MS}}$, ratio, and hybrid schemes, not yet derived for off-forward gluons. We compute one-loop leading-power matching kernels in collinear kinematics for $O^{(3)}$ ($G^{0i}WG^{i0}+G^{ji}WG^{ij}$, transverse $i,j$, with no index along the Wilson-line direction) and the unpolarized quark operator across all singlet channels, plus five auxiliary collinear gluon-in-gluon structures in $\\overline{\\mathrm{MS}}$. We give single-integral coordinate-space kernels for pseudo-generalized Ioffe-time distributions and momentum-space pseudo- and quasi-GPD kernels for $0<ξ<1$ and $ξ>1$. Our $\\overline{\\mathrm{MS}}$ kernels reproduce our forward $O^{(3)}$ results as $ξ\\to 0$ and match published off-forward results where they overlap, while retaining the $x=\\pm\\infty$ boundary distributions.\n  In $\\overline{\\mathrm{MS}}$, nonzero skewness modifies the momentum-space kernels across DGLAP, ERBL, and exterior regions without discontinuities or $δ$-function terms at $x=\\pmξ$, leaving the $O^{(3)}$ $x=\\pm 1$ contact terms, $1/|x|$ tail coefficients, and $x=\\pm\\infty$ boundary distributions unchanged from $ξ=0$. In the gluon ratio and hybrid schemes, however, forward cancellations break down: normalizing by the forward zero-momentum correlator leaves a singlet-mixing remainder when the target's quark-to-gluon energy-momentum (spin-2) moment ratio at $(ξ,t)$ differs from its forward value, giving a short-distance logarithm at vanishing Ioffe time in the ratio scheme and a residual $1/|x|$ tail and $x=\\pm\\infty$ boundary weight in the hybrid scheme. We derive explicit hadronic ratio and hybrid matching rules and supply all kernels in a Mathematica ancillary file.",
+      "authors": [
+        "Christopher Monahan",
+        "Tobias Neumann"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.45203v1",
+      "link": "https://arxiv.org/abs/2612.45203v1",
+      "published": "2026-12-28T17:31:57Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph"
+      ]
+    },
     {
       "id": "2612.41414v1",
       "title": "2N-storage Runge-Kutta methods: Relation to commutator-free Lie group methods at any order",
@@ -165,7 +181,7 @@
       "inspire": {
         "control_number": "3243839",
         "inspire_url": "https://inspirehep.net/literature/3243839",
-        "citation_count": 0
+        "citation_count": 1
       }
     },
     {
@@ -557,7 +573,7 @@
       "inspire": {
         "control_number": "3237037",
         "inspire_url": "https://inspirehep.net/literature/3237037",
-        "citation_count": 1
+        "citation_count": 2
       }
     },
     {
@@ -660,7 +676,7 @@
       "inspire": {
         "control_number": "3235386",
         "inspire_url": "https://inspirehep.net/literature/3235386",
-        "citation_count": 2
+        "citation_count": 3
       }
     },
     {
@@ -1008,7 +1024,7 @@
       "inspire": {
         "control_number": "3226693",
         "inspire_url": "https://inspirehep.net/literature/3226693",
-        "citation_count": 1
+        "citation_count": 2
       }
     },
     {
@@ -2244,6 +2260,29 @@
       }
     },
     {
+      "id": "2608.25143v2",
+      "title": "Anomalous behavior of Wilson fermions in the presence of monopoles",
+      "summary": "Three dimensional compact U(1) gauge theory supports a finite density of monopoles at a fixed lattice gauge coupling. After showing evidence for the expected dependence on the lattice coupling of the density of monopoles, we establish an empirical relation between the action density and the density of monopoles. We also provide evidence for a dilute gas description of the monopoles with a microscopic attraction between monopoles and anti-monopoles and a microscopic repulsion between (anti)monopoles. We proceed to study the low lying spectrum of two flavors of two-component Wilson fermions as a function of the bare Wilson mass. The Wilson-Dirac operator that realizes the two flavors are hermitian conjugate of each other to restore parity invariance and the commutativity of the two operators expected in the typical continuum limit is not the case in the presence of monopoles for all values of the lattice gauge coupling. This results in an anomalous behavior where we see clear evidence for the presence of very small eigenvalues for a wide range of a particular sign of the bare Wilson mass. The spectrum associated with these modes are separated by a gap from the bulk and the density of these eigenmodes is found to be equal to the density of monopoles as defined by the gauge field within statistical errors. This behavior will affect any future study of compact U(1) gauge theory with dynamical fermions whether we use Wilson fermions or overlap fermions.",
+      "authors": [
+        "Manuel Cortina",
+        "Rajamani Narayanan",
+        "Ray Romero"
+      ],
+      "pdf": "https://arxiv.org/pdf/2608.25143v2",
+      "link": "https://arxiv.org/abs/2608.25143v2",
+      "published": "2026-08-25T20:48:13Z",
+      "categories": [
+        "hep-lat",
+        "cond-mat.str-el",
+        "hep-th"
+      ],
+      "inspire": {
+        "control_number": "3196217",
+        "inspire_url": "https://inspirehep.net/literature/3196217",
+        "citation_count": 0
+      }
+    },
+    {
       "id": "2608.23737v1",
       "title": "Femtoscale imaging of the proton with Ioffe-time distributions",
       "summary": "Mapping how strongly interacting constituents are distributed within protons is a key goal of nuclear physics and a major direction of the future Electron Ion Collider program. We propose a novel space-time description of hadron structure in terms of impact-parameter Ioffe-time distributions, relating spatial density in the plane transverse to the proton momentum and the time between the probe's absorption and the product's emission in the longitudinal direction. Using lattice Quantum Chromodynamics, we perform the first calculation of the Ioffe-time-dependent mean squared proton radii and compare our results with estimates in the Goloskokov-Kroll model. We derive a relationship between the experimentally measurable Compton form factor and the generalized Ioffe-time distribution, which allows us to perform the first extraction of the Compton form factor from lattice calculations.",
@@ -2578,7 +2617,7 @@
             "year": 2027
           }
         ],
-        "citation_count": 2,
+        "citation_count": 3,
         "journal_ref": "Phys.Lett.B, 884, artid 141210, 2027"
       }
     },
@@ -3513,7 +3552,7 @@
       "inspire": {
         "control_number": "3170820",
         "inspire_url": "https://inspirehep.net/literature/3170820",
-        "citation_count": 3
+        "citation_count": 4
       }
     },
     {
@@ -4411,7 +4450,7 @@
             "journal_issue": "7"
           }
         ],
-        "citation_count": 4,
+        "citation_count": 5,
         "journal_ref": "Phys.Rev.D, 114, artid 074516, 2026"
       }
     },

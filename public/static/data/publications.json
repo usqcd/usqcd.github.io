@@ -1,7 +1,23 @@
 {
-  "generated": "2026-12-28T16:04:24.077071+00:00Z",
-  "count": 238,
+  "generated": "2026-12-29T14:52:42.280533+00:00Z",
+  "count": 240,
   "publications": [
+    {
+      "id": "2612.45203v1",
+      "title": "Unpolarized gluon GPDs from quasi- and pseudo-distributions at one loop: matching at nonzero skewness in all singlet channels",
+      "summary": "Generalized parton distributions (GPDs) encode the 3D partonic structure of hadrons. Without direct measurements of gluon GPDs, lattice QCD offers a first-principles route requiring perturbative matching in $\\overline{\\mathrm{MS}}$, ratio, and hybrid schemes, not yet derived for off-forward gluons. We compute one-loop leading-power matching kernels in collinear kinematics for $O^{(3)}$ ($G^{0i}WG^{i0}+G^{ji}WG^{ij}$, transverse $i,j$, with no index along the Wilson-line direction) and the unpolarized quark operator across all singlet channels, plus five auxiliary collinear gluon-in-gluon structures in $\\overline{\\mathrm{MS}}$. We give single-integral coordinate-space kernels for pseudo-generalized Ioffe-time distributions and momentum-space pseudo- and quasi-GPD kernels for $0<ξ<1$ and $ξ>1$. Our $\\overline{\\mathrm{MS}}$ kernels reproduce our forward $O^{(3)}$ results as $ξ\\to 0$ and match published off-forward results where they overlap, while retaining the $x=\\pm\\infty$ boundary distributions.\n  In $\\overline{\\mathrm{MS}}$, nonzero skewness modifies the momentum-space kernels across DGLAP, ERBL, and exterior regions without discontinuities or $δ$-function terms at $x=\\pmξ$, leaving the $O^{(3)}$ $x=\\pm 1$ contact terms, $1/|x|$ tail coefficients, and $x=\\pm\\infty$ boundary distributions unchanged from $ξ=0$. In the gluon ratio and hybrid schemes, however, forward cancellations break down: normalizing by the forward zero-momentum correlator leaves a singlet-mixing remainder when the target's quark-to-gluon energy-momentum (spin-2) moment ratio at $(ξ,t)$ differs from its forward value, giving a short-distance logarithm at vanishing Ioffe time in the ratio scheme and a residual $1/|x|$ tail and $x=\\pm\\infty$ boundary weight in the hybrid scheme. We derive explicit hadronic ratio and hybrid matching rules and supply all kernels in a Mathematica ancillary file.",
+      "authors": [
+        "Christopher Monahan",
+        "Tobias Neumann"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.45203v1",
+      "link": "https://arxiv.org/abs/2612.45203v1",
+      "published": "2026-12-28T17:31:57Z",
+      "categories": [
+        "hep-lat",
+        "hep-ph"
+      ]
+    },
     {
       "id": "2612.41414v1",
       "title": "2N-storage Runge-Kutta methods: Relation to commutator-free Lie group methods at any order",
@@ -94,28 +110,6 @@
         "control_number": "3246267",
         "inspire_url": "https://inspirehep.net/literature/3246267",
         "citation_count": 2
-      }
-    },
-    {
-      "id": "2612.31274v1",
-      "title": "Primitive Gates for $Σ(36\\times 3)$ on a Heterogeneous Qudit Architecture",
-      "summary": "We construct the primitive gates for simulations of pure SU(3) gauge theory with the 108-element discrete subgroup $Σ(36\\times3)$ on a register of a quheptacosadit ($d=27$) and a ququart ($d=4$). As native gates we take SNAP and displacement gates on each bosonic mode and, as the entangling gate, a joint SNAP gate on two modes. The multiplication gate needs this gate on two $d=27$ modes, which has not been demonstrated. We compile every piece into layers of these gates, with fidelities evaluated on 120 Fock levels. One Trotter step of a single plaquette then requires 2437 layers when the total infidelity of the compiled pieces is at most $10^{-3}$. These numbers set targets for hardware. With the fastest measured SNAP gates one Trotter step takes milliseconds, and a total error of 1\\% per step requires a hardware error per layer of about $4\\times10^{-6}$. For photon loss alone in the register that is acted on, this means a cavity lifetime of about 5~s at a layer time of $1.55~μ$s, which assumes a simulated fast SNAP gate, and about 20~s if the idle registers lose photons at the same rate.",
-      "authors": [
-        "Denis Bitnaya",
-        "Henry Lamm",
-        "Edison M. Murairi"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.31274v1",
-      "link": "https://arxiv.org/abs/2612.31274v1",
-      "published": "2026-12-18T18:20:41Z",
-      "categories": [
-        "hep-lat",
-        "quant-ph"
-      ],
-      "inspire": {
-        "control_number": "3245984",
-        "inspire_url": "https://inspirehep.net/literature/3245984",
-        "citation_count": 0
       }
     }
   ]
