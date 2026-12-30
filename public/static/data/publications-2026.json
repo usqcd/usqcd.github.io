@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-29T14:52:42.217911+00:00Z",
-  "count": 240,
+  "generated": "2026-12-30T14:00:11.277501+00:00Z",
+  "count": 241,
   "publications": [
+    {
+      "id": "2612.46835v1",
+      "title": "Quantum simulation of atomic nuclei with near-optimal algorithms",
+      "summary": "We develop and cost end-to-end quantum-simulation algorithms for nuclear lattice effective field theories (EFTs) in second quantization using qubitization-based algorithms. By extending techniques from quantum chemistry and lattice field theory, we construct optimized circuits for block encoding EFT Hamiltonians within pionless and chiral EFTs with static and dynamical pions. The circuits developed are used as building blocks for time evolution, phase estimation, and eigenstate filtering, hence enabling an end-to-end simulation-cost analysis, i.e., from state preparation to dynamics to spectroscopy. Our results generally yield great resource reductions compared with product-formula methods. For the static-pion chiral EFT, our methods reduce the T-gate cost of time evolution on an $8\\times 8\\times 8$ lattice with $10\\%$ error by thirteen orders of magnitude relative to previous product-formula estimates. For the dynamical-pion chiral EFT, the improvements come along two axes. First, our improved boson-truncation error bounds reduce the cost of existing product-formula methods and our qubitization-based methods on the same lattice by five and three orders of magnitude, respectively. Second, at fixed (improved) truncation error, our qubitization-based approach reduces the T-gate cost by a further fifteen orders of magnitude relative to product-formula estimates. Our results demonstrate that time evolution for system sizes needed for phenomenologically relevant nuclear systems---such as medium-mass nuclei with the static-pion chiral EFT Hamiltonian---can be implemented using $\\sim 10^3-10^4$ logical qubits and $\\sim10^{10}-10^{12}$ T gates.",
+      "authors": [
+        "Christopher F. Kane",
+        "Zhi-Yuan Wei",
+        "Andrew M. Childs",
+        "Alexey V. Gorshkov",
+        "Zohreh Davoudi"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.46835v1",
+      "link": "https://arxiv.org/abs/2612.46835v1",
+      "published": "2026-12-29T15:48:55Z",
+      "categories": [
+        "quant-ph",
+        "hep-lat",
+        "nucl-th"
+      ],
+      "inspire": {
+        "control_number": "3249256",
+        "inspire_url": "https://inspirehep.net/literature/3249256",
+        "citation_count": 0
+      }
+    },
     {
       "id": "2612.45203v1",
       "title": "Unpolarized gluon GPDs from quasi- and pseudo-distributions at one loop: matching at nonzero skewness in all singlet channels",
@@ -16,7 +41,12 @@
       "categories": [
         "hep-lat",
         "hep-ph"
-      ]
+      ],
+      "inspire": {
+        "control_number": "3248935",
+        "inspire_url": "https://inspirehep.net/literature/3248935",
+        "citation_count": 0
+      }
     },
     {
       "id": "2612.41414v1",
@@ -272,7 +302,7 @@
       "inspire": {
         "control_number": "3242900",
         "inspire_url": "https://inspirehep.net/literature/3242900",
-        "citation_count": 2
+        "citation_count": 3
       }
     },
     {
@@ -421,7 +451,7 @@
       "inspire": {
         "control_number": "3239605",
         "inspire_url": "https://inspirehep.net/literature/3239605",
-        "citation_count": 1
+        "citation_count": 2
       }
     },
     {
@@ -862,7 +892,7 @@
             "year": 2026
           }
         ],
-        "citation_count": 1,
+        "citation_count": 2,
         "journal_ref": "Particles, 9, artid 104, p. 104, 2026"
       }
     },
@@ -1339,7 +1369,18 @@
       "inspire": {
         "control_number": "3218938",
         "inspire_url": "https://inspirehep.net/literature/3218938",
-        "citation_count": 2
+        "doi": "10.1103/8klv-s9d1",
+        "publication_info": [
+          {
+            "journal_title": "Phys.Rev.D",
+            "journal_volume": "114",
+            "artid": "114515",
+            "year": 2026,
+            "journal_issue": "11"
+          }
+        ],
+        "citation_count": 2,
+        "journal_ref": "Phys.Rev.D, 114, artid 114515, 2026"
       }
     },
     {
@@ -1738,7 +1779,7 @@
       "inspire": {
         "control_number": "3210053",
         "inspire_url": "https://inspirehep.net/literature/3210053",
-        "citation_count": 4
+        "citation_count": 5
       }
     },
     {
@@ -1893,7 +1934,7 @@
       "inspire": {
         "control_number": "3208480",
         "inspire_url": "https://inspirehep.net/literature/3208480",
-        "citation_count": 3
+        "citation_count": 4
       }
     },
     {
@@ -2000,7 +2041,7 @@
       "inspire": {
         "control_number": "3204867",
         "inspire_url": "https://inspirehep.net/literature/3204867",
-        "citation_count": 14
+        "citation_count": 16
       }
     },
     {
@@ -2700,7 +2741,7 @@
       "inspire": {
         "control_number": "3186862",
         "inspire_url": "https://inspirehep.net/literature/3186862",
-        "citation_count": 7
+        "citation_count": 8
       }
     },
     {
@@ -2723,7 +2764,7 @@
       "inspire": {
         "control_number": "3185267",
         "inspire_url": "https://inspirehep.net/literature/3185267",
-        "citation_count": 8
+        "citation_count": 10
       }
     },
     {
@@ -2939,7 +2980,7 @@
       "inspire": {
         "control_number": "3183666",
         "inspire_url": "https://inspirehep.net/literature/3183666",
-        "citation_count": 5
+        "citation_count": 6
       }
     },
     {
@@ -3867,7 +3908,7 @@
       "inspire": {
         "control_number": "3162360",
         "inspire_url": "https://inspirehep.net/literature/3162360",
-        "citation_count": 2
+        "citation_count": 3
       }
     },
     {
@@ -3972,7 +4013,7 @@
           },
           {}
         ],
-        "citation_count": 7,
+        "citation_count": 8,
         "journal_ref": "PoS, LATTICE2025, artid 018, p. 018, 2026"
       }
     },
@@ -4547,7 +4588,7 @@
             "journal_issue": "4"
           }
         ],
-        "citation_count": 15,
+        "citation_count": 16,
         "journal_ref": "Phys.Rev.X, 16, artid 041054, 2026"
       }
     },
@@ -5018,7 +5059,7 @@
       "inspire": {
         "control_number": "3136536",
         "inspire_url": "https://inspirehep.net/literature/3136536",
-        "citation_count": 25
+        "citation_count": 26
       }
     },
     {
@@ -5754,7 +5795,7 @@
             "journal_issue": "1"
           }
         ],
-        "citation_count": 21,
+        "citation_count": 22,
         "journal_ref": "Phys.Rev.D, 114, artid 014513, 2026"
       }
     },

@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-29T14:52:42.280533+00:00Z",
-  "count": 240,
+  "generated": "2026-12-30T14:00:11.326102+00:00Z",
+  "count": 241,
   "publications": [
+    {
+      "id": "2612.46835v1",
+      "title": "Quantum simulation of atomic nuclei with near-optimal algorithms",
+      "summary": "We develop and cost end-to-end quantum-simulation algorithms for nuclear lattice effective field theories (EFTs) in second quantization using qubitization-based algorithms. By extending techniques from quantum chemistry and lattice field theory, we construct optimized circuits for block encoding EFT Hamiltonians within pionless and chiral EFTs with static and dynamical pions. The circuits developed are used as building blocks for time evolution, phase estimation, and eigenstate filtering, hence enabling an end-to-end simulation-cost analysis, i.e., from state preparation to dynamics to spectroscopy. Our results generally yield great resource reductions compared with product-formula methods. For the static-pion chiral EFT, our methods reduce the T-gate cost of time evolution on an $8\\times 8\\times 8$ lattice with $10\\%$ error by thirteen orders of magnitude relative to previous product-formula estimates. For the dynamical-pion chiral EFT, the improvements come along two axes. First, our improved boson-truncation error bounds reduce the cost of existing product-formula methods and our qubitization-based methods on the same lattice by five and three orders of magnitude, respectively. Second, at fixed (improved) truncation error, our qubitization-based approach reduces the T-gate cost by a further fifteen orders of magnitude relative to product-formula estimates. Our results demonstrate that time evolution for system sizes needed for phenomenologically relevant nuclear systems---such as medium-mass nuclei with the static-pion chiral EFT Hamiltonian---can be implemented using $\\sim 10^3-10^4$ logical qubits and $\\sim10^{10}-10^{12}$ T gates.",
+      "authors": [
+        "Christopher F. Kane",
+        "Zhi-Yuan Wei",
+        "Andrew M. Childs",
+        "Alexey V. Gorshkov",
+        "Zohreh Davoudi"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.46835v1",
+      "link": "https://arxiv.org/abs/2612.46835v1",
+      "published": "2026-12-29T15:48:55Z",
+      "categories": [
+        "quant-ph",
+        "hep-lat",
+        "nucl-th"
+      ],
+      "inspire": {
+        "control_number": "3249256",
+        "inspire_url": "https://inspirehep.net/literature/3249256",
+        "citation_count": 0
+      }
+    },
     {
       "id": "2612.45203v1",
       "title": "Unpolarized gluon GPDs from quasi- and pseudo-distributions at one loop: matching at nonzero skewness in all singlet channels",
@@ -16,7 +41,12 @@
       "categories": [
         "hep-lat",
         "hep-ph"
-      ]
+      ],
+      "inspire": {
+        "control_number": "3248935",
+        "inspire_url": "https://inspirehep.net/literature/3248935",
+        "citation_count": 0
+      }
     },
     {
       "id": "2612.41414v1",
@@ -80,36 +110,6 @@
         "control_number": "3247098",
         "inspire_url": "https://inspirehep.net/literature/3247098",
         "citation_count": 0
-      }
-    },
-    {
-      "id": "2612.31533v1",
-      "title": "Precise Determination of Pion and Kaon Distribution Amplitudes from Lattice QCD",
-      "summary": "We present a precision lattice-QCD determination of the $x$-dependent leading-twist pion and kaon light-cone distribution amplitudes (LCDAs) within large-momentum effective theory (LaMET). Operator selection based on LaMET power counting reduces statistical uncertainties in the correlator ratio by a factor of 5 to 6, enabling systematic control of excited-state contamination. Combining Wilson-line self-renormalization, leading-renormalon resummation, next-to-next-to-leading-order (NNLO) matching, and asymptotic long-distance continuation yields better control on the systematic uncertainties and then the most precise lattice determinations of these LCDAs to date. By replacing the first and second moments of the LCDA with values obtained from local operators that are consistent within uncertainties but more precise, our LCDA predictions are further improved. NNLO predictions for pion and kaon electromagnetic form factors demonstrate the importance of LCDA shape information beyond the lowest moments and the potential of our precision LCDAs to improve predictions for hard exclusive processes.",
-      "authors": [
-        " Lattice Parton Collaboration",
-        "Ji-Hao Wang",
-        "Mengchu Cai",
-        "Jun Hua",
-        "Xiangdong Ji",
-        "Jian Liang",
-        "Andreas Schäfer",
-        "Wei Wang",
-        "Yi-Bo Yang",
-        "Jian-Hui Zhang",
-        "Qi-An Zhang"
-      ],
-      "pdf": "https://arxiv.org/pdf/2612.31533v1",
-      "link": "https://arxiv.org/abs/2612.31533v1",
-      "published": "2026-12-18T19:24:27Z",
-      "categories": [
-        "hep-lat",
-        "hep-ph"
-      ],
-      "inspire": {
-        "control_number": "3246267",
-        "inspire_url": "https://inspirehep.net/literature/3246267",
-        "citation_count": 2
       }
     }
   ]
